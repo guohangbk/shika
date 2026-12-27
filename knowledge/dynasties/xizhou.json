@@ -1,0 +1,630 @@
+{
+  "dynasty": "西周",
+  "slug": "xizhou",
+  "start": -1046,
+  "end": -771,
+  "cards": [
+    {
+      "id": "wuwang-jianzhou--1046",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1046,
+      "era_name": "",
+      "title": "武王建周",
+      "subtitle": "牧野之后定鼎镐京",
+      "back": "武王灭商后定都镐京，封诸侯、建周朝。两年后武王病逝，幼子成王继位，周公摄政。",
+      "hook": "灭商易，守业难",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "周武王",
+        "姜尚"
+      ],
+      "place": "镐京",
+      "cause": "武王灭商得天下",
+      "consequence": "西周建立",
+      "question": "西周的建立者与都城分别是什么？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "西周",
+        "周武王",
+        "姜尚",
+        "镐京"
+      ]
+    },
+    {
+      "id": "fenfengzhi--1045",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1045,
+      "era_name": "",
+      "title": "分封制",
+      "subtitle": "封邦建国，屏藩周室",
+      "back": "周王将土地人民分封给同姓子弟与功臣，建立诸侯国，如齐、鲁、晋、燕。诸侯有朝贡、出兵义务。",
+      "hook": "把天下分给亲戚功臣",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "周公",
+        "周成王"
+      ],
+      "place": "镐京",
+      "cause": "疆域辽阔难以直接统治",
+      "consequence": "周的统治扩展到各地",
+      "question": "分封制下诸侯对周王负有什么义务？",
+      "source": "《左传·定公四年》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "西周",
+        "周公",
+        "周成王",
+        "镐京"
+      ]
+    },
+    {
+      "id": "zongfazhi--1045",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1045,
+      "era_name": "",
+      "title": "宗法制",
+      "subtitle": "嫡长子继承，大小宗",
+      "back": "以血缘亲疏定继承与等级，嫡长子为大宗，余子为小宗。宗法与分封结合，构成西周政治骨架。",
+      "hook": "长子当家，弟弟分家",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "周公"
+      ],
+      "place": "镐京",
+      "cause": "需明确王位与爵位继承",
+      "consequence": "等级秩序与血缘绑定",
+      "question": "宗法制的核心原则是什么？",
+      "source": "《礼记·大传》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "西周",
+        "周公",
+        "镐京"
+      ]
+    },
+    {
+      "id": "jingtianzhi--1045",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1045,
+      "era_name": "",
+      "title": "井田制",
+      "subtitle": "公田私田，劳役地租",
+      "back": "土地划为井字形，中间公田由农夫共耕，周围私田归各家。井田制是西周土地与赋役制度基础。",
+      "hook": "土地像个井字",
+      "type": "经济",
+      "level": "重要",
+      "people": [
+        "周成王"
+      ],
+      "place": "镐京",
+      "cause": "王室需保证赋税与劳役",
+      "consequence": "农夫以劳役形式纳税",
+      "question": "井田制中公田与私田如何耕种？",
+      "source": "《孟子·滕文公上》",
+      "disputed": true,
+      "tags": [
+        "经济",
+        "西周",
+        "周成王",
+        "镐京"
+      ]
+    },
+    {
+      "id": "sanjian-zhiluan--1045",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou",
+        "shang"
+      ],
+      "period": "西周",
+      "year": -1045,
+      "era_name": "",
+      "title": "三监之乱",
+      "subtitle": "武庚联合管蔡叛乱",
+      "back": "武王死后，管叔、蔡叔勾结商遗民武庚叛乱，东方诸侯响应。周公率军东征平叛。",
+      "hook": "亲兄弟带头造反",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "管叔",
+        "蔡叔",
+        "武庚",
+        "周公"
+      ],
+      "place": "朝歌",
+      "cause": "周公摄政引发管蔡猜忌",
+      "consequence": "周公东征平叛",
+      "question": "三监之乱的参与者有哪些？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "西周",
+        "管叔",
+        "蔡叔",
+        "武庚",
+        "周公",
+        "朝歌"
+      ]
+    },
+    {
+      "id": "zhougong-dongzheng--1044",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1044,
+      "era_name": "",
+      "title": "周公东征",
+      "subtitle": "三年平叛，营建洛邑",
+      "back": "周公东征三年平定三监与东方叛乱，营建洛邑为东都，加强对东方的控制。",
+      "hook": "三年东征稳天下",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "周公",
+        "周成王"
+      ],
+      "place": "洛邑",
+      "cause": "三监之乱威胁周统治",
+      "consequence": "周的统治稳固，东都建成",
+      "question": "周公东征后营建的东都是哪里？",
+      "source": "《尚书·洛诰》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "西周",
+        "周公",
+        "周成王",
+        "洛邑"
+      ]
+    },
+    {
+      "id": "zhili-zuoyue--1040",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1040,
+      "era_name": "",
+      "title": "制礼作乐",
+      "subtitle": "礼乐制度定秩序",
+      "back": "周公制礼作乐，以礼定等级名分，以乐陶冶性情。礼乐成为此后中国政治文化的重要传统。",
+      "hook": "用礼乐管天下",
+      "type": "文化",
+      "level": "核心",
+      "people": [
+        "周公"
+      ],
+      "place": "镐京",
+      "cause": "需以制度规范等级秩序",
+      "consequence": "礼乐文明影响深远",
+      "question": "制礼作乐的主持者是谁？",
+      "source": "《礼记·明堂位》",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "西周",
+        "周公",
+        "镐京"
+      ]
+    },
+    {
+      "id": "cheng-kang-zhizhi--1020",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -1020,
+      "era_name": "",
+      "title": "成康之治",
+      "subtitle": "刑措四十余年不用",
+      "back": "成王、康王时期政治清明、百姓安居，传刑罚搁置四十余年不用，为西周鼎盛期。",
+      "hook": "四十年不用刑罚",
+      "type": "制度",
+      "level": "重要",
+      "people": [
+        "周成王",
+        "周康王"
+      ],
+      "place": "镐京",
+      "cause": "周公辅政奠定制度",
+      "consequence": "西周进入鼎盛",
+      "question": "成康之治指哪两位周王在位时期？",
+      "source": "《史记·周本纪》",
+      "disputed": true,
+      "tags": [
+        "制度",
+        "西周",
+        "周成王",
+        "周康王",
+        "镐京"
+      ]
+    },
+    {
+      "id": "zhaowang-nanzheng--977",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -977,
+      "era_name": "",
+      "title": "昭王南征",
+      "subtitle": "南征楚国，溺死汉水",
+      "back": "昭王多次南征荆楚，最后一次渡汉水时船沉溺亡，周六师尽丧。周势由盛转衰。",
+      "hook": "君王淹死在汉水",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "周昭王"
+      ],
+      "place": "汉水",
+      "cause": "周欲控制南方铜矿与楚地",
+      "consequence": "周军大败，国势转衰",
+      "question": "周昭王南征死于哪条河流？",
+      "source": "《史记·周本纪》",
+      "disputed": true,
+      "tags": [
+        "战争",
+        "西周",
+        "周昭王",
+        "汉水"
+      ]
+    },
+    {
+      "id": "muwang-xizheng--960",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -960,
+      "era_name": "",
+      "title": "穆王西征",
+      "subtitle": "征犬戎，会西王母",
+      "back": "穆王西征犬戎，获四白狼四白鹿；传其巡游至昆仑会西王母。西征使荒服不至，周边关系紧张。",
+      "hook": "周游天下的天子",
+      "type": "外交",
+      "level": "重要",
+      "people": [
+        "周穆王",
+        "祭公谋父"
+      ],
+      "place": "犬戎之地",
+      "cause": "穆王欲耀武于远方",
+      "consequence": "荒服诸侯不再朝贡",
+      "question": "劝谏穆王不要西征犬戎的大臣是谁？",
+      "source": "《国语·周语上》",
+      "disputed": true,
+      "tags": [
+        "外交",
+        "西周",
+        "周穆王",
+        "祭公谋父",
+        "犬戎之地"
+      ]
+    },
+    {
+      "id": "yiwang-shuaiwei--900",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -900,
+      "era_name": "",
+      "title": "懿王以后衰落",
+      "subtitle": "王室渐衰，诸侯坐大",
+      "back": "懿王、孝王、夷王时期王室衰微，诸侯势力渐长，夷王甚至下堂见诸侯。周天子威望下降。",
+      "hook": "天子下堂见诸侯",
+      "type": "制度",
+      "level": "了解",
+      "people": [
+        "周夷王"
+      ],
+      "place": "镐京",
+      "cause": "王室财政与军力衰退",
+      "consequence": "诸侯势力逐渐坐大",
+      "question": "哪位周王曾下堂接见诸侯？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "西周",
+        "周夷王",
+        "镐京"
+      ]
+    },
+    {
+      "id": "liwang-baozheng--850",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -850,
+      "era_name": "",
+      "title": "厉王暴政",
+      "subtitle": "专利山林，监谤止谤",
+      "back": "厉王任荣夷公专利，垄断山林川泽之利，又派卫巫监视国人言论，道路以目。民怨沸腾。",
+      "hook": "连说话都要被监视",
+      "type": "灾变",
+      "level": "重要",
+      "people": [
+        "周厉王",
+        "荣夷公"
+      ],
+      "place": "镐京",
+      "cause": "厉王贪利且钳制舆论",
+      "consequence": "国人怨恨，危机爆发",
+      "question": "厉王派谁监视国人的言论？",
+      "source": "《国语·周语上》",
+      "disputed": false,
+      "tags": [
+        "灾变",
+        "西周",
+        "周厉王",
+        "荣夷公",
+        "镐京"
+      ]
+    },
+    {
+      "id": "fangmin-zhikou--845",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -845,
+      "era_name": "",
+      "title": "防民之口",
+      "subtitle": "召公谏厉王",
+      "back": "召公劝厉王：防民之口甚于防川，堵不如疏。厉王不听，三年后国人暴动将其流放。",
+      "hook": "堵嘴不如疏导",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "召公",
+        "周厉王"
+      ],
+      "place": "镐京",
+      "cause": "厉王监谤引发不满",
+      "consequence": "厉王不听劝谏终被流放",
+      "question": "防民之口甚于防川是谁劝谏谁的话？",
+      "source": "《国语·周语上》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "西周",
+        "召公",
+        "周厉王",
+        "镐京"
+      ]
+    },
+    {
+      "id": "guoren-baodong--841",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -841,
+      "era_name": "",
+      "title": "国人暴动",
+      "subtitle": "厉王被流放彘地",
+      "back": "国人暴动攻入王宫，厉王逃奔彘地，太子静藏于召穆公家。这是中国历史确切纪年的开始。",
+      "hook": "百姓赶走天子",
+      "type": "灾变",
+      "level": "核心",
+      "people": [
+        "周厉王",
+        "召穆公"
+      ],
+      "place": "镐京",
+      "cause": "厉王暴政积怨爆发",
+      "consequence": "厉王被流放，共和行政",
+      "question": "中国历史有确切纪年始于哪一年？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "灾变",
+        "西周",
+        "周厉王",
+        "镐京",
+        "召穆公"
+      ]
+    },
+    {
+      "id": "gonghe-xingzheng--841",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -841,
+      "era_name": "",
+      "title": "共和行政",
+      "subtitle": "周定公召穆公共同执政",
+      "back": "厉王被流放后，周定公、召穆公共同执政，号共和。共和元年即公元前841年，为确切纪年之始。",
+      "hook": "没有天子的十四年",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "周定公",
+        "召穆公"
+      ],
+      "place": "镐京",
+      "cause": "厉王流放后无人主政",
+      "consequence": "共和行政十四年",
+      "question": "共和行政由哪两位大臣主持？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "西周",
+        "镐京",
+        "周定公",
+        "召穆公"
+      ]
+    },
+    {
+      "id": "xuanwang-zhongxing--827",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -827,
+      "era_name": "",
+      "title": "宣王中兴",
+      "subtitle": "整顿内政，征伐四方",
+      "back": "宣王即位后任贤使能，征伐猃狁、荆楚，恢复周势。但晚年料民太原、干涉鲁政，中兴难继。",
+      "hook": "中兴天子晚节不保",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "周宣王"
+      ],
+      "place": "镐京",
+      "cause": "共和后宣王励精图治",
+      "consequence": "周势一度恢复",
+      "question": "宣王中兴后晚年犯了什么错误？",
+      "source": "《国语·周语上》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "西周",
+        "周宣王",
+        "镐京"
+      ]
+    },
+    {
+      "id": "youwang-jiwei--781",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -781,
+      "era_name": "",
+      "title": "幽王即位",
+      "subtitle": "宠褒姒，废申后",
+      "back": "幽王宠爱褒姒，废申后与太子宜臼，立褒姒子伯服。申侯联合犬戎攻周，危机埋下。",
+      "hook": "废后废太子埋祸根",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "周幽王",
+        "褒姒",
+        "申侯"
+      ],
+      "place": "镐京",
+      "cause": "幽王宠褒姒废嫡立庶",
+      "consequence": "申侯与周王室决裂",
+      "question": "周幽王废掉的王后与太子是谁？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "西周",
+        "周幽王",
+        "褒姒",
+        "申侯",
+        "镐京"
+      ]
+    },
+    {
+      "id": "fenghuo-xizhuhou--780",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -780,
+      "era_name": "",
+      "title": "烽火戏诸侯",
+      "subtitle": "为博一笑失信诸侯",
+      "back": "传幽王为逗褒姒一笑点燃烽火，诸侯赶来却无敌情。故事或经后世加工，但失信诸侯的教训流传至今。",
+      "hook": "一笑失信天下",
+      "type": "灾变",
+      "level": "重要",
+      "people": [
+        "周幽王",
+        "褒姒"
+      ],
+      "place": "骊山",
+      "cause": "幽王欲博褒姒一笑",
+      "consequence": "诸侯不再信任烽火信号",
+      "question": "烽火戏诸侯的目的是什么？",
+      "source": "《史记·周本纪》",
+      "disputed": true,
+      "tags": [
+        "灾变",
+        "西周",
+        "周幽王",
+        "褒姒",
+        "骊山"
+      ]
+    },
+    {
+      "id": "quanrong-gonghao--771",
+      "dynasty": "西周",
+      "regime": [
+        "xizhou"
+      ],
+      "period": "西周",
+      "year": -771,
+      "era_name": "",
+      "title": "犬戎攻破镐京",
+      "subtitle": "幽王被杀，西周灭亡",
+      "back": "申侯联合犬戎攻入镐京，幽王被杀于骊山下，褒姒被掳。西周灭亡，周平王东迁。",
+      "hook": "西周终结于骊山",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "周幽王",
+        "申侯"
+      ],
+      "place": "镐京",
+      "cause": "废嫡立庶引发申侯叛乱",
+      "consequence": "西周灭亡，东周开始",
+      "question": "西周灭亡的直接原因是什么？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "西周",
+        "周幽王",
+        "申侯",
+        "镐京"
+      ]
+    }
+  ]
+}

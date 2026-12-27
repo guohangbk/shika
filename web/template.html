@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ecdfc0">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+<title>史卡</title>
+<style>
+  :root{
+    --paper:#ecdfc0; --surface:#f9f1dc; --ink:#2b2118; --ink-2:#5c4c38; --ink-3:#8a775c;
+    --seal:#b03a2a; --seal-dark:#8e2c20; --line:rgba(43,33,24,.16);
+    --shadow:0 8px 24px rgba(43,33,24,.12);
+    --serif:"Noto Serif SC","Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+    --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",-apple-system,sans-serif;
+    --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.40 0 0 0 0 0.30 0 0 0 0 0.14 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
+    --fiber:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.42' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.45 0 0 0 0 0.34 0 0 0 0 0.16 0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url(%23f)'/%3E%3C/svg%3E");
+    --tone:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.011' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.52 0 0 0 0 0.40 0 0 0 0 0.18 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='640' height='640' filter='url(%23t)'/%3E%3C/svg%3E");
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;background:var(--paper)}
+  body{font-family:var(--sans);color:var(--ink);line-height:1.6;background-color:var(--paper);
+    background-image:var(--grain),var(--fiber),var(--tone);
+    background-size:300px 300px,360px 360px,640px 640px;
+    font-variant-numeric:tabular-nums;line-break:strict;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,input{min-height:36px}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .flip-inner{transition:none}
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px 64px}
+  button{font-family:inherit;color:inherit}
+  button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+
+  header{padding:48px 0 8px}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand-seal{width:52px;height:52px;background:var(--seal);color:#fdf3e3;border-radius:8px;flex:none;
+    font-family:var(--serif);font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  h1{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1.1}
+  .tagline{color:var(--ink-2);font-size:16px;margin-top:12px}
+  nav{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  nav a{color:var(--ink-2);text-decoration:none;font-size:14px;padding:8px 0}
+  nav a:hover{color:var(--seal-dark)}
+
+  section{margin-top:64px;scroll-margin-top:16px}
+  h2{font-family:var(--serif);font-size:24px;font-weight:700;margin-bottom:24px;text-wrap:balance}
+  h3.group{font-family:var(--serif);font-size:17px;font-weight:700;margin:28px 0 14px}
+  h3.group:first-of-type{margin-top:0}
+  .empty{color:var(--ink-2);font-size:14px}
+  .count-line{color:var(--ink-3);font-size:13px;margin-bottom:14px}
+
+  /* 表单 */
+  .query-form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .query-form input{font-family:var(--serif);font-size:20px;padding:8px 12px;
+    border:1px solid var(--line);border-radius:8px;background-color:var(--surface);
+    background-image:var(--grain);background-size:300px 300px;color:var(--ink)}
+  .year-input{width:140px;text-align:center}
+  .search-input{width:min(320px,100%)}
+  .btn{font-size:15px;padding:10px 20px;border:none;border-radius:8px;cursor:pointer;
+    background:var(--seal);color:#fdf3e3;transition:background .15s ease-out}
+  .btn:hover{background:var(--seal-dark)}
+  .btn.ghost{background:transparent;color:var(--seal-dark);border:1px solid var(--line)}
+  .btn.ghost:hover{border-color:var(--seal)}
+  .chip{font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;
+    cursor:pointer;color:var(--ink-2)}
+  .chip:hover{border-color:var(--seal);color:var(--seal-dark)}
+  .chip.on{border-color:var(--seal);color:var(--seal-dark);font-weight:700;background:rgba(176,58,42,.08)}
+
+  /* 年份结果 */
+  .result{margin-top:24px}
+  .regimes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+  .regime{text-align:left;background-color:var(--surface);background-image:var(--grain);background-size:300px 300px;
+    border:1px solid var(--line);border-radius:12px;padding:20px;cursor:pointer;min-width:0;
+    transition:border-color .15s ease-out}
+  .regime:hover{border-color:var(--seal)}
+  .regime .r-tag{font-size:12px;color:var(--ink-3)}
+  .regime.main{border-color:rgba(176,58,42,.55)}
+  .regime.main .r-tag{color:var(--seal)}
+  .regime h4{font-family:var(--serif);font-size:28px;font-weight:700;margin:4px 0 6px;line-height:1.2}
+  .regime p{font-size:14px;color:var(--ink-2)}
+  .regime .r-near{margin-top:10px;font-size:13px;color:var(--ink-3)}
+  .near{margin-top:32px}
+  .near h4{font-size:13px;font-weight:400;color:var(--ink-3);margin-bottom:12px}
+  .mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .mini{text-align:left;background:transparent;border:none;border-top:2px solid var(--line);
+    padding:12px 0 0;cursor:pointer;min-width:0;transition:border-color .15s ease-out}
+  .mini:hover{border-top-color:var(--seal)}
+  .mini .y{font-family:var(--serif);font-size:15px;color:var(--seal-dark)}
+  .mini .t{display:block;font-family:var(--serif);font-size:18px;font-weight:700;margin:2px 0 4px}
+  .mini p{font-size:13px;color:var(--ink-2)}
+  .more-row{margin-top:20px}
+
+  /* 朝代墙 */
+  .dyn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+  .dyn-tile{display:flex;align-items:center;gap:12px;text-align:left;cursor:pointer;min-width:0;
+    background-color:var(--surface);background-image:var(--grain);background-size:300px 300px;
+    border:1px solid var(--line);border-radius:12px;padding:14px;transition:border-color .15s ease-out}
+  .dyn-tile:hover{border-color:var(--seal)}
+  .dyn-tile.on{border-color:var(--seal);box-shadow:inset 0 0 0 1px var(--seal)}
+  .dyn-seal{width:40px;height:40px;border-radius:6px;flex:none;display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:20px;font-weight:700}
+  .dyn-meta{min-width:0}
+  .dyn-name{display:block;font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.25}
+  .dyn-sub{display:block;font-size:12px;color:var(--ink-3);margin-top:2px}
+
+  /* 泳道 */
+  .lanes{margin-top:40px}
+  .lanes h3{font-family:var(--serif);font-size:20px;font-weight:700;margin-bottom:20px}
+  .lanes h3 .span{font-size:14px;font-weight:400;color:var(--ink-3);margin-left:10px}
+  .lane{display:grid;grid-template-columns:64px 1fr;align-items:center;gap:12px;margin-bottom:12px;width:100%;
+    background:none;border:none;padding:0;cursor:pointer;text-align:left}
+  .lane-name{font-family:var(--serif);font-size:15px;text-align:right}
+  .track{position:relative;height:32px;background:rgba(43,33,24,.07);border-radius:6px;min-width:0}
+  .bar{position:absolute;top:4px;bottom:4px;border-radius:4px;display:flex;align-items:center;
+    padding:0 10px;font-size:12px;white-space:nowrap;overflow:hidden}
+  .marker{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--seal);z-index:2}
+  .marker span{position:absolute;top:-24px;left:50%;transform:translateX(-50%);font-size:12px;
+    color:var(--seal);font-weight:700;white-space:nowrap}
+  .axis{display:grid;grid-template-columns:64px 1fr;gap:12px}
+  .axis-scale{position:relative;height:20px;font-size:12px;color:var(--ink-3)}
+  .axis-scale span{position:absolute;transform:translateX(-50%)}
+  .axis-scale span:first-child{transform:none}
+  .axis-scale span:last-child{transform:translateX(-100%)}
+
+  /* 卡片 */
+  .flip{display:block;width:100%;max-width:340px;margin:0 auto;min-width:0;perspective:1200px;
+    aspect-ratio:4/5;cursor:pointer;background:none;border:none;padding:0;text-align:left}
+  .flip-inner{display:block;position:relative;width:100%;height:100%;
+    transition:transform .55s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+  .flip.flipped .flip-inner{transform:rotateY(180deg)}
+  .face{position:absolute;inset:0;border-radius:16px;padding:24px;backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--shadow)}
+  .face.back{transform:rotateY(180deg)}
+  .face{transition:visibility 0s linear .28s}
+  .flip:not(.flipped) .face.back{visibility:hidden}
+  .flip.flipped .face.front{visibility:hidden}
+  @media (prefers-reduced-motion:reduce){ .face{transition:none} }
+  .face .frame{position:absolute;inset:10px;border:1px solid currentColor;opacity:.3;border-radius:10px;pointer-events:none}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .card-dyn{font-family:var(--serif);font-size:16px}
+  .seal{width:40px;height:40px;border-radius:6px;display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:21px;font-weight:700;flex:none}
+  .card-year{font-family:var(--serif);font-size:32px;font-weight:700;margin-top:44px;line-height:1.15}
+  .card-era{font-size:14px;opacity:.75;margin-top:4px}
+  .card-title{font-family:var(--serif);font-size:29px;font-weight:700;margin-top:16px;line-height:1.3;text-wrap:balance}
+  .card-sub{font-size:15px;margin-top:12px;opacity:.88}
+  .tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
+  .tag{font-family:inherit;font-size:12.5px;line-height:1;padding:7px 11px;min-height:0;
+    border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 42%,transparent);
+    border-radius:6px;background:transparent;
+    background:color-mix(in srgb,currentColor 7%,transparent);
+    color:inherit;cursor:pointer;white-space:nowrap;
+    transition:background .15s ease-out,border-color .15s ease-out}
+  .tag::before{content:"#";opacity:.5;margin-right:2px}
+  .tag:hover{border-color:color-mix(in srgb,currentColor 75%,transparent);
+    background:color-mix(in srgb,currentColor 15%,transparent)}
+  .tag:focus-visible,.flip:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+  .back h4{font-family:var(--serif);font-size:21px;font-weight:700;margin:14px 0 10px}
+  .back-body{overflow-y:auto;min-height:0;scrollbar-width:thin}
+  .back p{font-size:14.5px;line-height:1.65}
+  .back .src{margin-top:12px;font-size:12px;opacity:.7}
+  .hook{margin-top:14px;padding-left:12px;border-left:2px solid currentColor;
+    font-family:var(--serif);font-size:15px;display:block}
+  .cause-line{margin-bottom:12px}
+  .cause-line b{font-family:var(--serif);margin-right:8px}
+  .person-events{display:flex;flex-direction:column;gap:2px}
+  .person-event{display:flex;gap:10px;align-items:baseline;background:none;border:none;cursor:pointer;
+    color:inherit;text-align:left;padding:6px 0;font-size:14px;min-height:0}
+  .person-event .py{font-family:var(--serif);opacity:.75;flex:none}
+  .person-event:hover{text-decoration:underline}
+
+  /* 通用卡片页 */
+  .ctx{margin-bottom:24px}
+  .ctx-entry{font-size:13px;color:var(--ink-3)}
+  .ctx-title{font-family:var(--serif);font-size:28px;font-weight:700;margin-top:4px;line-height:1.25}
+  .ctx-title .era{font-size:16px;font-weight:400;color:var(--ink-2);margin-left:12px}
+  .ctx-title .yr{font-size:16px;font-weight:400;color:var(--ink-3);margin-left:12px}
+  .controls{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;margin-bottom:28px}
+  .dim-btns{display:flex;flex-wrap:wrap}
+  .dim-btn{cursor:pointer;border:none;border-bottom:2px solid var(--line);
+    background:none;padding:8px 14px;font-family:var(--serif);font-size:17px;color:var(--ink-2);
+    transition:color .15s ease-out,border-color .15s ease-out}
+  .dim-btn:hover{color:var(--ink)}
+  .dim-btn.on{border-bottom-color:var(--seal);color:var(--seal-dark);font-weight:700}
+  .level-btns{display:flex;gap:8px;flex-wrap:wrap}
+  .stage{display:grid;grid-template-columns:52px minmax(0,1fr) 52px;align-items:center;gap:8px;max-width:560px;margin:0 auto}
+  .nav-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:transparent;
+    cursor:pointer;font-size:20px;color:var(--ink-2);justify-self:center}
+  .nav-btn:hover{border-color:var(--seal);color:var(--seal-dark)}
+  .pos{text-align:center;color:var(--ink-3);font-size:13px;margin-top:16px}
+  .stage-empty{text-align:center;color:var(--ink-2);font-size:15px;padding:48px 0}
+
+  /* 卡片墙 */
+  .wall{margin-top:56px}
+  .wall h3{font-family:var(--serif);font-size:20px;font-weight:700}
+  .wall-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
+  .wall-card{position:relative;aspect-ratio:4/5;border:none;border-radius:12px;cursor:pointer;text-align:left;
+    padding:16px;display:flex;flex-direction:column;overflow:hidden;min-width:0;
+    box-shadow:0 4px 14px rgba(43,33,24,.10);transition:box-shadow .15s ease-out}
+  .wall-card .frame{position:absolute;inset:7px;border:1px solid currentColor;opacity:.3;border-radius:8px;pointer-events:none}
+  .wall-card:hover{box-shadow:0 6px 20px rgba(43,33,24,.18)}
+  .wall-card.on{box-shadow:0 0 0 2px var(--seal),0 6px 20px rgba(43,33,24,.18)}
+  .wall-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .wall-dyn{font-family:var(--serif);font-size:13px}
+  .wall-seal{width:28px;height:28px;border-radius:5px;display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:15px;font-weight:700;flex:none}
+  .wall-year{font-family:var(--serif);font-size:19px;font-weight:700;margin-top:22px;line-height:1.2}
+  .wall-era{font-size:11.5px;opacity:.75;margin-top:2px}
+  .wall-title{font-family:var(--serif);font-size:18px;font-weight:700;margin-top:8px;line-height:1.3}
+  .wall-sub{font-size:12.5px;margin-top:6px;opacity:.88;line-height:1.5}
+  .wall-tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:10px}
+  .wall-tag{font-size:11px;line-height:1;padding:5px 8px;border-radius:5px;
+    border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 42%,transparent);
+    background:color-mix(in srgb,currentColor 7%,transparent);white-space:nowrap}
+  .wall-tag::before{content:"#";opacity:.5;margin-right:2px}
+
+  footer{margin-top:72px;border-top:1px solid var(--line);padding-top:20px;
+    display:flex;align-items:center;gap:12px;color:var(--ink-3);font-size:12px}
+  footer .f-seal{width:28px;height:28px;background:var(--seal);color:#fdf3e3;border-radius:5px;flex:none;
+    display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:14px}
+  footer a{color:var(--ink-3)}
+
+  @media (max-width:820px){
+    .wrap{padding:0 16px 48px}
+    h1{font-size:36px}
+    section{margin-top:48px}
+    .mini-grid{grid-template-columns:1fr}
+    .wall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .dyn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .lane,.axis{grid-template-columns:48px 1fr}
+    .stage{grid-template-columns:40px minmax(0,1fr) 40px}
+    .nav-btn{width:38px;height:38px}
+    .card-title{font-size:26px}
+    .wall-title{font-size:16px}
+    .wall-year{font-size:17px;margin-top:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand"><div class="brand-seal">史</div><h1>史卡</h1></div>
+  <p class="tagline">一张卡，一个大节点。夏到民国 <span id="totalCards"></span> 张卡。</p>
+  <nav>
+    <a href="#year">年份</a><a href="#dynasty">朝代</a><a href="#search">搜索</a><a href="#cardpage">卡片</a>
+  </nav>
+</header>
+
+<section id="year">
+  <h2>这一年是谁的天下</h2>
+  <form class="query-form" id="yearForm">
+    <input class="year-input" id="yearInput" type="text" inputmode="numeric" value="1100" aria-label="年份">
+    <button class="btn" type="submit">查</button>
+    <button class="chip" type="button" data-year-chip="1100">1100</button>
+    <button class="chip" type="button" data-year-chip="1449">1449</button>
+    <button class="chip" type="button" data-year-chip="1069">1069</button>
+    <button class="chip" type="button" data-year-chip="618">618</button>
+    <button class="chip" type="button" data-year-chip="-221">前221</button>
+  </form>
+  <div class="result" id="yearResult"></div>
+</section>
+
+<section id="dynasty">
+  <h2>朝代墙</h2>
+  <div id="dynWall"></div>
+  <div class="lanes" id="lanes"></div>
+</section>
+
+<section id="search">
+  <h2>搜索</h2>
+  <form class="query-form" id="searchForm">
+    <input class="search-input" id="searchInput" type="search" placeholder="事件、人物、地点、年份" aria-label="搜索">
+    <button class="btn" type="submit">搜</button>
+    <button class="chip" type="button" data-search-chip="于谦">于谦</button>
+    <button class="chip" type="button" data-search-chip="咸阳">咸阳</button>
+    <button class="chip" type="button" data-search-chip="北京保卫战">北京保卫战</button>
+    <button class="chip" type="button" data-search-chip="1449">1449</button>
+  </form>
+  <div class="result" id="searchResult"></div>
+</section>
+
+<section id="cardpage">
+  <div class="ctx">
+    <div class="ctx-entry" id="ctxEntry"></div>
+    <div class="ctx-title" id="ctxTitle"></div>
+  </div>
+  <div class="controls">
+    <div class="dim-btns" id="dimBtns">
+      <button class="dim-btn on" data-dim="event">大事记</button>
+      <button class="dim-btn" data-dim="year">年份</button>
+      <button class="dim-btn" data-dim="quiz">考题</button>
+      <button class="dim-btn" data-dim="person">人物</button>
+      <button class="dim-btn" data-dim="cause">因果</button>
+    </div>
+    <div class="level-btns" id="levelBtns">
+      <button class="chip on" data-level="全部">全部</button>
+      <button class="chip" data-level="核心">核心</button>
+      <button class="chip" data-level="重要">重要</button>
+      <button class="chip" data-level="了解">了解</button>
+    </div>
+  </div>
+  <div class="stage">
+    <button class="nav-btn" id="prevBtn" aria-label="上一张">‹</button>
+    <div id="stageCard"></div>
+    <button class="nav-btn" id="nextBtn" aria-label="下一张">›</button>
+  </div>
+  <div class="pos" id="posLine"></div>
+  <div class="wall">
+    <h3 id="wallTitle"></h3>
+    <div class="wall-grid" id="wallGrid"></div>
+    <div class="more-row" id="wallMore"></div>
+  </div>
+</section>
+
+<footer>
+  <span class="f-seal">史</span>
+  <span>史卡　界面方法参考 <a href="https://github.com/heydamir/unslop">unslop</a> by Damir Sokolovsky，CC BY 4.0</span>
+</footer>
+
+</div>
+<script>
+"use strict";
+/* 数据由 web/build.py 从 knowledge/ 正本注入，勿手改 */
+var REGIMES = /*__REGIMES__*/[];
+var ROWS = /*__ROWS__*/[];
+
+/* 朝代主题色：[卡面底, 卡面字, 印章底, 印章字, 印章字形] */
+var THEMES = {
+  xia:      ["#6b4a2f","#f3e5cd","#b03a2a","#fdf3e3","夏"],
+  shang:    ["#4a3b2c","#ecdcbc","#c9a227","#241c10","商"],
+  xizhou:   ["#7a5c33","#f7ecd2","#f7ecd2","#7a5c33","周"],
+  dongzhou: ["#556b4f","#eef2e2","#b03a2a","#fdf3e3","周"],
+  qin:      ["#1d1913","#e8d9ae","#c9a227","#1c180f","秦"],
+  xihan:    ["#7c2d26","#f7e8c8","#f7e8c8","#7c2d26","汉"],
+  xin:      ["#5d5a3a","#f0ecd4","#b03a2a","#fdf3e3","新"],
+  donghan:  ["#93502f","#f9ecd8","#f9ecd8","#93502f","汉"],
+  sanguo:   ["#3e4a5a","#e3e9ef","#c9a227","#1c180f","三"],
+  xijin:    ["#6a5a6e","#efe8f0","#efe8f0","#6a5a6e","晋"],
+  dongjin:  ["#4f6355","#e9f0e6","#b03a2a","#fdf3e3","晋"],
+  shiliuguo:["#75604a","#f3e9d6","#f3e9d6","#75604a","国"],
+  nanbeichao:["#5a6e64","#eaf1ec","#c9a227","#1c180f","朝"],
+  sui:      ["#94553a","#f9ecdc","#f9ecdc","#94553a","隋"],
+  tang:     ["#a63d2a","#f9e9c9","#c9a227","#2a1c08","唐"],
+  wudai:    ["#6e6257","#f1eadd","#f1eadd","#6e6257","代"],
+  beisong:  ["#dfe9dc","#2e4a3e","#b03a2a","#fdf3e3","宋"],
+  nansong:  ["#cfe0d2","#27443a","#b03a2a","#fdf3e3","宋"],
+  liao:     ["#3a2d1e","#ecd9b8","#b03a2a","#fdf3e3","辽"],
+  xixia:    ["#6b5129","#f7ecd2","#f7ecd2","#6b5129","夏"],
+  jin:      ["#5d434c","#f0e2e6","#c9a227","#241016","金"],
+  dali:     ["#47705f","#e6f0e8","#f7ecd2","#47705f","理"],
+  yuan:     ["#3f5a6b","#e2ebf0","#c9a227","#16222a","元"],
+  ming:     ["#8e2c20","#f7e8c8","#f7e8c8","#8e2c20","明"],
+  nanming:  ["#a34a38","#f9ecdc","#f9ecdc","#a34a38","明"],
+  qing:     ["#2f4a5e","#e4ecf2","#c9a227","#16222a","清"],
+  taiping:  ["#b07a2a","#fdf3da","#8e2c20","#fdf3e3","平"],
+  minguo:   ["#e6ddc8","#3a3226","#b03a2a","#fdf3e3","民"]
+};
+var FIELDS = ["id","dynasty","regime","period","year","era_name","title","subtitle","back","hook",
+  "type","level","people","place","cause","consequence","question","source","disputed","tags","shard"];
+var CARDS = ROWS.map(function(row){
+  var c = {};
+  FIELDS.forEach(function(f,i){ c[f] = row[i]; });
+  return c;
+});
+var cardById = {}, regimeBySlug = {}, cardsByShard = {}, cardsByPerson = {};
+REGIMES.forEach(function(r){ regimeBySlug[r.slug] = r; cardsByShard[r.slug] = []; });
+CARDS.forEach(function(c){
+  cardById[c.id] = c;
+  if (cardsByShard[c.shard]) cardsByShard[c.shard].push(c);
+  c.people.forEach(function(p){
+    (cardsByPerson[p] = cardsByPerson[p] || []).push(c);
+  });
+  c.search = [c.title, c.subtitle, c.dynasty, c.period, c.era_name, c.place, c.type, c.level,
+    String(c.year), c.people.join(" "), c.tags.join(" ")].join(" ");
+});
+Object.keys(cardsByShard).forEach(function(k){
+  cardsByShard[k].sort(function(a,b){ return a.year - b.year; });
+});
+Object.keys(cardsByPerson).forEach(function(k){
+  cardsByPerson[k].sort(function(a,b){ return a.year - b.year; });
+});
+var cardsByYear = CARDS.slice().sort(function(a,b){ return a.year - b.year; });
+
+function $(id){ return document.getElementById(id); }
+function el(tag, cls, text){
+  var n = document.createElement(tag);
+  if (cls) n.className = cls;
+  if (text != null) n.textContent = text;
+  return n;
+}
+function yearLabel(y){ return y < 0 ? "前" + (-y) + "年" : y + "年"; }
+function yearShort(y){ return y < 0 ? "前" + (-y) : String(y); }
+function spanLabel(r){ return yearShort(r.start) + "–" + yearShort(r.end); }
+function eraLabel(c){
+  if (c.era_name && c.era_name !== "无年号") return c.era_name;
+  return c.period && c.period !== c.dynasty ? c.period : "";
+}
+function theme(c){ return THEMES[c.shard] || THEMES.minguo; }
+function reduceMotion(){ return window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
+function scrollToCard(){
+  $("cardpage").scrollIntoView({behavior: reduceMotion() ? "auto" : "smooth", block: "start"});
+}
+
+/* ---------- 状态 ---------- */
+var state = {
+  list: [], listLabel: "", entry: "", ctxMain: "", ctxEra: "", ctxYear: "",
+  currentId: null, dim: "event", level: "全部", person: null,
+  wallShown: 24, selectedRegime: "beisong", year: 1100, flipped: false
+};
+function filteredList(){
+  var ids = state.level === "全部" ? state.list
+    : state.list.filter(function(id){ return cardById[id].level === state.level; });
+  return ids;
+}
+function currentCard(){
+  var ids = filteredList();
+  if (!ids.length) return null;
+  if (ids.indexOf(state.currentId) < 0) state.currentId = ids[0];
+  return cardById[state.currentId];
+}
+
+/* ---------- 通用卡片页 ---------- */
+function makeTag(text){
+  var b = el("button", "tag", text);
+  b.type = "button";
+  b.setAttribute("data-tag", text);
+  b.setAttribute("aria-label", "按标签「" + text + "」查看");
+  return b;
+}
+function cardFace(c, dim, person){
+  var t = theme(c);
+  var front = {top: yearLabel(c.year), era: eraLabel(c), title: c.title, sub: c.subtitle};
+  var backTitle = c.title, backNodes = [];
+  function p(text){ return el("p", null, text); }
+  if (dim === "year"){
+    front.title = "这一年发生了什么";
+    front.sub = "";
+    backNodes.push(p(c.back));
+  } else if (dim === "quiz"){
+    front.title = c.question;
+    front.sub = "";
+    backNodes.push(p(c.back));
+  } else if (dim === "cause"){
+    front.title = "为什么会发生「" + c.title + "」？";
+    front.sub = "";
+    var c1 = el("p", "cause-line"); c1.appendChild(el("b", null, "因")); c1.appendChild(document.createTextNode(c.cause));
+    var c2 = el("p", "cause-line"); c2.appendChild(el("b", null, "果")); c2.appendChild(document.createTextNode(c.consequence));
+    backNodes.push(c1, c2);
+  } else if (dim === "person"){
+    var name = person || c.people[0];
+    var events = cardsByPerson[name] || [c];
+    front.top = name;
+    front.era = c.dynasty;
+    front.title = "出现在 " + events.length + " 张卡里";
+    front.sub = c.title + "，" + yearLabel(c.year);
+    backTitle = name;
+    var list = el("div", "person-events");
+    events.forEach(function(ev){
+      var b = el("button", "person-event");
+      b.type = "button";
+      b.setAttribute("data-person-event", ev.id);
+      b.setAttribute("data-person-name", name);
+      b.appendChild(el("span", "py", yearShort(ev.year)));
+      b.appendChild(el("span", null, ev.title));
+      list.appendChild(b);
+    });
+    backNodes.push(list);
+  } else {
+    backNodes.push(p(c.back));
+  }
+  return {t: t, front: front, backTitle: backTitle, backNodes: backNodes};
+}
+function renderCard(){
+  var c = currentCard();
+  var stage = $("stageCard");
+  stage.innerHTML = "";
+  var ids = filteredList();
+  if (!c){
+    stage.appendChild(el("div", "stage-empty", "这一组里没有" + state.level + "级的卡。"));
+    $("posLine").textContent = "";
+    return;
+  }
+  var v = cardFace(c, state.dim, state.person);
+  var flip = el("div", "flip" + (state.flipped ? " flipped" : ""));
+  flip.tabIndex = 0;
+  flip.setAttribute("role", "button");
+  flip.setAttribute("aria-pressed", state.flipped ? "true" : "false");
+  flip.setAttribute("aria-label", c.title);
+  var inner = el("span", "flip-inner");
+
+  function face(isBack){
+    var f = el("span", "face" + (isBack ? " back" : ""));
+    f.style.background = v.t[0];
+    f.style.color = v.t[1];
+    f.appendChild(el("span", "frame"));
+    var top = el("span", "card-top");
+    top.appendChild(el("span", "card-dyn", c.dynasty));
+    var seal = el("span", "seal", v.t[4]);
+    seal.style.background = v.t[2];
+    seal.style.color = v.t[3];
+    top.appendChild(seal);
+    f.appendChild(top);
+    return f;
+  }
+  var front = face(false);
+  front.appendChild(el("span", "card-year", v.front.top));
+  if (v.front.era) front.appendChild(el("span", "card-era", v.front.era));
+  front.appendChild(el("span", "card-title", v.front.title));
+  if (v.front.sub) front.appendChild(el("span", "card-sub", v.front.sub));
+  var ftags = el("span", "tags");
+  ftags.appendChild(makeTag(c.type));
+  ftags.appendChild(makeTag(c.level));
+  front.appendChild(ftags);
+
+  var back = face(true);
+  back.appendChild(el("h4", null, v.backTitle));
+  var body = el("div", "back-body");
+  v.backNodes.forEach(function(n){ body.appendChild(n); });
+  if (c.hook) body.appendChild(el("span", "hook", c.hook));
+  var src = c.source + (c.disputed ? "　存疑" : "");
+  body.appendChild(el("p", "src", src));
+  back.appendChild(body);
+  var btags = el("span", "tags");
+  c.people.forEach(function(name){ btags.appendChild(makeTag(name)); });
+  if (c.place) btags.appendChild(makeTag(c.place));
+  back.appendChild(btags);
+
+  inner.appendChild(front);
+  inner.appendChild(back);
+  flip.appendChild(inner);
+  function toggle(){
+    state.flipped = !state.flipped;
+    flip.classList.toggle("flipped", state.flipped);
+    flip.setAttribute("aria-pressed", state.flipped ? "true" : "false");
+  }
+  flip.addEventListener("click", function(e){
+    if (e.target.closest(".tag") || e.target.closest(".person-event")) return;
+    toggle();
+  });
+  flip.addEventListener("keydown", function(e){
+    if (e.target !== flip) return;
+    if (e.key === "Enter" || e.key === " "){ e.preventDefault(); toggle(); }
+  });
+  stage.appendChild(flip);
+  $("posLine").textContent = (ids.indexOf(c.id) + 1) + " / " + ids.length;
+}
+function renderCtx(){
+  $("ctxEntry").textContent = state.entry;
+  var title = $("ctxTitle");
+  title.innerHTML = "";
+  title.appendChild(document.createTextNode(state.ctxMain));
+  if (state.ctxEra) title.appendChild(el("span", "era", state.ctxEra));
+  if (state.ctxYear) title.appendChild(el("span", "yr", state.ctxYear));
+  document.querySelectorAll(".dim-btn").forEach(function(b){
+    b.classList.toggle("on", b.getAttribute("data-dim") === state.dim);
+  });
+  document.querySelectorAll("#levelBtns .chip").forEach(function(b){
+    b.classList.toggle("on", b.getAttribute("data-level") === state.level);
+  });
+}
+function renderWall(){
+  var ids = filteredList();
+  $("wallTitle").textContent = state.listLabel + " " + ids.length + " 张";
+  var grid = $("wallGrid");
+  grid.innerHTML = "";
+  ids.slice(0, state.wallShown).forEach(function(id){
+    var c = cardById[id], t = theme(c);
+    var b = el("button", "wall-card" + (id === state.currentId ? " on" : ""));
+    b.type = "button";
+    b.style.background = t[0];
+    b.style.color = t[1];
+    b.setAttribute("aria-label", c.title);
+    b.appendChild(el("span", "frame"));
+    var top = el("span", "wall-top");
+    top.appendChild(el("span", "wall-dyn", c.dynasty));
+    var seal = el("span", "wall-seal", t[4]);
+    seal.style.background = t[2];
+    seal.style.color = t[3];
+    top.appendChild(seal);
+    b.appendChild(top);
+    b.appendChild(el("span", "wall-year", yearLabel(c.year)));
+    if (eraLabel(c)) b.appendChild(el("span", "wall-era", eraLabel(c)));
+    b.appendChild(el("span", "wall-title", c.title));
+    b.appendChild(el("span", "wall-sub", c.subtitle));
+    var tags = el("span", "wall-tags");
+    tags.appendChild(el("span", "wall-tag", c.type));
+    tags.appendChild(el("span", "wall-tag", c.level));
+    b.appendChild(tags);
+    b.addEventListener("click", function(){
+      state.currentId = id;
+      state.flipped = false;
+      if (state.dim === "person" && c.people.indexOf(state.person) < 0) state.person = c.people[0];
+      renderCard();
+      renderWall();
+      scrollToCard();
+    });
+    grid.appendChild(b);
+  });
+  var more = $("wallMore");
+  more.innerHTML = "";
+  if (ids.length > state.wallShown){
+    var btn = el("button", "btn ghost", "显示更多，还剩 " + (ids.length - state.wallShown) + " 张");
+    btn.type = "button";
+    btn.addEventListener("click", function(){
+      state.wallShown += 24;
+      renderWall();
+    });
+    more.appendChild(btn);
+  }
+}
+function renderCardPage(){
+  renderCtx();
+  renderCard();
+  renderWall();
+}
+function setContext(opts){
+  state.list = opts.list;
+  state.listLabel = opts.listLabel;
+  state.entry = opts.entry;
+  state.currentId = opts.currentId || opts.list[0];
+  state.dim = opts.dim || "event";
+  state.person = opts.person || null;
+  state.level = "全部";
+  state.wallShown = 24;
+  state.flipped = false;
+  var c = cardById[state.currentId];
+  state.ctxMain = opts.ctxMain || (c ? c.dynasty : "");
+  state.ctxEra = opts.ctxEra != null ? opts.ctxEra : (c ? eraLabel(c) : "");
+  state.ctxYear = opts.ctxYear != null ? opts.ctxYear : (c ? yearShort(c.year) : "");
+  renderCardPage();
+  if (opts.scroll !== false) scrollToCard();
+}
+function step(dir){
+  var ids = filteredList();
+  if (!ids.length) return;
+  var i = ids.indexOf(state.currentId);
+  i = (i + dir + ids.length) % ids.length;
+  state.currentId = ids[i];
+  state.flipped = false;
+  var c = cardById[state.currentId];
+  if (state.dim === "person" && c.people.indexOf(state.person) < 0) state.person = c.people[0];
+  renderCard();
+  renderWall();
+}
+
+/* ---------- 年份入口 ---------- */
+function parseYear(raw){
+  var s = String(raw).trim().replace(/\s+/g, "");
+  var neg = false;
+  if (/^(公元前|前)/.test(s)){ neg = true; s = s.replace(/^(公元前|前)/, ""); }
+  s = s.replace(/^公元/, "").replace(/年$/, "");
+  if (!/^-?\d+$/.test(s)) return null;
+  var y = parseInt(s, 10);
+  if (neg) y = -Math.abs(y);
+  if (y === 0 || y < -2100 || y > 1949) return null;
+  return y;
+}
+function nearestInRegime(slug, y){
+  var list = cardsByShard[slug] || [];
+  var best = null;
+  list.forEach(function(c){
+    if (!best || Math.abs(c.year - y) < Math.abs(best.year - y)) best = c;
+  });
+  return best;
+}
+function yearNeighborCards(y){
+  var exact = cardsByYear.filter(function(c){ return c.year === y; });
+  var before = cardsByYear.filter(function(c){ return c.year < y; }).slice(-3);
+  var after = cardsByYear.filter(function(c){ return c.year > y; }).slice(0, 3);
+  return {exact: exact, all: before.concat(exact, after)};
+}
+function miniCard(c, onClick){
+  var b = el("button", "mini");
+  b.type = "button";
+  b.appendChild(el("span", "y", yearShort(c.year)));
+  b.appendChild(el("span", "t", c.title));
+  b.appendChild(el("p", null, c.dynasty + "。" + c.subtitle));
+  b.addEventListener("click", onClick);
+  return b;
+}
+function renderYear(y){
+  state.year = y;
+  var box = $("yearResult");
+  box.innerHTML = "";
+  var regimes = REGIMES.filter(function(r){ return r.start <= y && y <= r.end; })
+    .sort(function(a, b){
+      if (a.mainline !== b.mainline) return a.mainline ? -1 : 1;
+      return a.start - b.start;
+    });
+  if (!regimes.length){
+    box.appendChild(el("p", "empty", yearLabel(y) + "不在夏到民国的范围内。"));
+  } else {
+    var grid = el("div", "regimes");
+    regimes.forEach(function(r){
+      var near = nearestInRegime(r.slug, y);
+      var exact = (cardsByShard[r.slug] || []).filter(function(c){ return c.year === y; })[0];
+      var b = el("button", "regime" + (r.mainline ? " main" : ""));
+      b.type = "button";
+      b.appendChild(el("span", "r-tag", r.mainline ? "主线" : "并立政权"));
+      b.appendChild(el("h4", null, r.name));
+      var line = spanLabel(r) + "，" + r.card_count + " 张卡";
+      if (exact && eraLabel(exact)) line = eraLabel(exact) + "。" + line;
+      b.appendChild(el("p", null, line));
+      if (near) b.appendChild(el("p", "r-near",
+        (near.year === y ? "当年的卡 " : "最近的卡 " + yearShort(near.year) + " ") + near.title));
+      b.addEventListener("click", function(){
+        state.selectedRegime = r.slug;
+        renderDynWall();
+        renderLanes();
+        setContext({
+          list: cardsByShard[r.slug].map(function(c){ return c.id; }),
+          listLabel: r.name,
+          entry: "年份 " + yearShort(y),
+          currentId: near ? near.id : null,
+          ctxMain: r.name,
+          ctxEra: near ? eraLabel(near) : "",
+          ctxYear: yearShort(y)
+        });
+      });
+      grid.appendChild(b);
+    });
+    box.appendChild(grid);
+  }
+  var nb = yearNeighborCards(y);
+  var nearBox = el("div", "near");
+  nearBox.appendChild(el("h4", null,
+    nb.exact.length ? yearLabel(y) + "的卡与邻近的卡" : yearLabel(y) + "没有卡，看邻近的"));
+  var mg = el("div", "mini-grid");
+  nb.all.forEach(function(c){
+    mg.appendChild(miniCard(c, function(){
+      setContext({
+        list: nb.all.map(function(x){ return x.id; }),
+        listLabel: yearLabel(y) + "前后",
+        entry: "年份 " + yearShort(y),
+        currentId: c.id
+      });
+    }));
+  });
+  nearBox.appendChild(mg);
+  box.appendChild(nearBox);
+}
+
+/* ---------- 朝代墙与泳道 ---------- */
+function dynTile(r){
+  var t = THEMES[r.slug];
+  var b = el("button", "dyn-tile" + (state.selectedRegime === r.slug ? " on" : ""));
+  b.type = "button";
+  var seal = el("span", "dyn-seal", t[4]);
+  seal.style.background = t[0];
+  seal.style.color = t[1];
+  b.appendChild(seal);
+  var meta = el("span", "dyn-meta");
+  meta.appendChild(el("span", "dyn-name", r.name));
+  meta.appendChild(el("span", "dyn-sub", spanLabel(r) + "，" + r.card_count + " 张"));
+  b.appendChild(meta);
+  b.addEventListener("click", function(){ openRegime(r.slug, "朝代"); });
+  return b;
+}
+function renderDynWall(){
+  var box = $("dynWall");
+  box.innerHTML = "";
+  [["主线", true], ["并立政权", false]].forEach(function(pair){
+    box.appendChild(el("h3", "group", pair[0]));
+    var grid = el("div", "dyn-grid");
+    REGIMES.filter(function(r){ return r.mainline === pair[1]; })
+      .forEach(function(r){ grid.appendChild(dynTile(r)); });
+    box.appendChild(grid);
+  });
+}
+function renderLanes(){
+  var sel = regimeBySlug[state.selectedRegime];
+  var box = $("lanes");
+  box.innerHTML = "";
+  var h = el("h3", null, sel.name);
+  h.appendChild(el("span", "span", spanLabel(sel) + "，" + sel.card_count + " 张卡"));
+  box.appendChild(h);
+  var overlapping = REGIMES.filter(function(r){
+    return r.start <= sel.end && sel.start <= r.end;
+  }).sort(function(a, b){
+    if (a.slug === sel.slug) return -1;
+    if (b.slug === sel.slug) return 1;
+    if (a.mainline !== b.mainline) return a.mainline ? -1 : 1;
+    return a.start - b.start;
+  });
+  var lo = sel.start, hi = sel.end, range = Math.max(hi - lo, 1);
+  overlapping.forEach(function(r){
+    var lane = el("button", "lane");
+    lane.type = "button";
+    lane.setAttribute("aria-label", r.name);
+    lane.appendChild(el("span", "lane-name", r.name));
+    var track = el("span", "track");
+    var left = Math.max(0, (r.start - lo) / range * 100);
+    var right = Math.min(100, (r.end - lo) / range * 100);
+    var width = Math.max(right - left, 0);
+    var bar = el("span", "bar", width > 18 ? spanLabel(r) : "");
+    bar.style.left = Math.min(left, 100) + "%";
+    bar.style.width = width + "%";
+    if (width < 0.5) bar.style.display = "none";
+    bar.style.background = THEMES[r.slug][0];
+    bar.style.color = THEMES[r.slug][1];
+    track.appendChild(bar);
+    if (state.year >= lo && state.year <= hi){
+      var marker = el("span", "marker");
+      marker.style.left = ((state.year - lo) / range * 100) + "%";
+      if (r.slug === sel.slug) marker.appendChild(el("span", null, yearShort(state.year)));
+      track.appendChild(marker);
+    }
+    lane.appendChild(track);
+    lane.addEventListener("click", function(){ openRegime(r.slug, "朝代"); });
+    box.appendChild(lane);
+  });
+  var axis = el("div", "axis");
+  axis.appendChild(el("span"));
+  var scale = el("span", "axis-scale");
+  [[lo, 0], [hi, 100]].forEach(function(pair){
+    var s = el("span", null, yearShort(pair[0]));
+    s.style.left = pair[1] + "%";
+    scale.appendChild(s);
+  });
+  axis.appendChild(scale);
+  box.appendChild(axis);
+}
+function openRegime(slug, entry){
+  var r = regimeBySlug[slug];
+  state.selectedRegime = slug;
+  renderDynWall();
+  renderLanes();
+  setContext({
+    list: cardsByShard[slug].map(function(c){ return c.id; }),
+    listLabel: r.name,
+    entry: entry,
+    ctxMain: r.name,
+    ctxEra: spanLabel(r),
+    ctxYear: r.card_count + " 张"
+  });
+}
+
+/* ---------- 搜索与标签 ---------- */
+function searchCards(q){
+  var scored = [];
+  CARDS.forEach(function(c){
+    var score = 0;
+    if (c.title === q || c.people.indexOf(q) >= 0 || c.tags.indexOf(q) >= 0) score = 100;
+    else if (String(c.year) === q || yearShort(c.year) === q) score = 90;
+    else if (c.title.indexOf(q) >= 0) score = 60;
+    else if (c.people.join(" ").indexOf(q) >= 0) score = 55;
+    else if (c.place.indexOf(q) >= 0 || c.type === q || c.level === q ||
+             c.dynasty.indexOf(q) >= 0 || c.tags.join(" ").indexOf(q) >= 0) score = 40;
+    else if (c.search.indexOf(q) >= 0) score = 25;
+    if (score) scored.push({c: c, score: score});
+  });
+  scored.sort(function(a, b){ return b.score - a.score || a.c.year - b.c.year; });
+  return scored.map(function(x){ return x.c; });
+}
+var searchShown = 30;
+function renderSearch(q){
+  var box = $("searchResult");
+  box.innerHTML = "";
+  if (!q) return;
+  var results = searchCards(q);
+  box.appendChild(el("p", "count-line", "「" + q + "」命中 " + results.length + " 张卡"));
+  if (!results.length){
+    box.appendChild(el("p", "empty", "没有找到。换个事件名、人物名或年份试试。"));
+    return;
+  }
+  var mg = el("div", "mini-grid");
+  results.slice(0, searchShown).forEach(function(c){
+    mg.appendChild(miniCard(c, function(){
+      var isPerson = c.people.indexOf(q) >= 0;
+      setContext({
+        list: results.map(function(x){ return x.id; }),
+        listLabel: "搜索「" + q + "」",
+        entry: "搜索「" + q + "」",
+        currentId: c.id,
+        dim: isPerson ? "person" : "event",
+        person: isPerson ? q : null
+      });
+    }));
+  });
+  box.appendChild(mg);
+  if (results.length > searchShown){
+    var row = el("div", "more-row");
+    var btn = el("button", "btn ghost", "显示更多，还剩 " + (results.length - searchShown) + " 张");
+    btn.type = "button";
+    btn.addEventListener("click", function(){
+      searchShown += 30;
+      renderSearch(q);
+    });
+    row.appendChild(btn);
+    box.appendChild(row);
+  }
+}
+function openTag(tag){
+  var list = CARDS.filter(function(c){
+    return c.tags.indexOf(tag) >= 0 || c.people.indexOf(tag) >= 0 ||
+      c.place === tag || c.type === tag || c.level === tag || c.dynasty === tag;
+  }).sort(function(a, b){ return a.year - b.year; });
+  if (!list.length) return;
+  var isPerson = !!cardsByPerson[tag];
+  var keep = list.some(function(c){ return c.id === state.currentId; });
+  setContext({
+    list: list.map(function(c){ return c.id; }),
+    listLabel: "标签「" + tag + "」",
+    entry: "标签「" + tag + "」",
+    currentId: keep ? state.currentId : list[0].id,
+    dim: isPerson ? "person" : "event",
+    person: isPerson ? tag : null,
+    ctxMain: tag,
+    ctxEra: "",
+    ctxYear: list.length + " 张"
+  });
+}
+
+/* ---------- 事件绑定 ---------- */
+$("yearForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  var y = parseYear($("yearInput").value);
+  if (y === null){
+    $("yearResult").innerHTML = "";
+    $("yearResult").appendChild(el("p", "empty", "年份范围是前2100年到1949年，比如 1100 或前221。"));
+    return;
+  }
+  renderYear(y);
+  renderLanes();
+});
+document.querySelectorAll("[data-year-chip]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var y = parseInt(b.getAttribute("data-year-chip"), 10);
+    $("yearInput").value = yearShort(y);
+    renderYear(y);
+    renderLanes();
+  });
+});
+$("searchForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  searchShown = 30;
+  renderSearch($("searchInput").value.trim());
+});
+document.querySelectorAll("[data-search-chip]").forEach(function(b){
+  b.addEventListener("click", function(){
+    var q = b.getAttribute("data-search-chip");
+    $("searchInput").value = q;
+    searchShown = 30;
+    renderSearch(q);
+  });
+});
+document.querySelectorAll(".dim-btn").forEach(function(b){
+  b.addEventListener("click", function(){
+    state.dim = b.getAttribute("data-dim");
+    state.flipped = false;
+    if (state.dim === "person"){
+      var c = currentCard();
+      if (c && c.people.indexOf(state.person) < 0) state.person = c.people[0];
+    }
+    renderCtx();
+    renderCard();
+  });
+});
+document.querySelectorAll("#levelBtns .chip").forEach(function(b){
+  b.addEventListener("click", function(){
+    state.level = b.getAttribute("data-level");
+    state.flipped = false;
+    state.wallShown = 24;
+    renderCardPage();
+  });
+});
+$("prevBtn").addEventListener("click", function(){ step(-1); });
+$("nextBtn").addEventListener("click", function(){ step(1); });
+document.addEventListener("keydown", function(e){
+  var tag = document.activeElement && document.activeElement.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA") return;
+  if (e.key === "ArrowLeft") step(-1);
+  if (e.key === "ArrowRight") step(1);
+});
+document.addEventListener("click", function(e){
+  var pe = e.target.closest(".person-event");
+  if (pe){
+    var id = pe.getAttribute("data-person-event");
+    var name = pe.getAttribute("data-person-name");
+    setContext({
+      list: (cardsByPerson[name] || []).map(function(c){ return c.id; }),
+      listLabel: name,
+      entry: "人物「" + name + "」",
+      currentId: id,
+      dim: "person",
+      person: name,
+      ctxMain: name,
+      ctxEra: "",
+      ctxYear: (cardsByPerson[name] || []).length + " 张"
+    });
+    return;
+  }
+  var tagBtn = e.target.closest(".tag");
+  if (tagBtn) openTag(tagBtn.getAttribute("data-tag"));
+});
+
+/* ---------- 初始状态：1100 年，北宋，宋徽宗即位 ---------- */
+$("totalCards").textContent = CARDS.length;
+renderYear(1100);
+renderDynWall();
+renderLanes();
+var huizong = CARDS.filter(function(c){ return c.year === 1100; })[0];
+setContext({
+  list: cardsByShard.beisong.map(function(c){ return c.id; }),
+  listLabel: "北宋",
+  entry: "年份 1100",
+  currentId: huizong ? huizong.id : null,
+  ctxMain: "北宋",
+  ctxEra: huizong ? eraLabel(huizong) : "",
+  ctxYear: "1100",
+  scroll: false
+});
+</script>
+</body>
+</html>

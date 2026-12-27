@@ -1,0 +1,399 @@
+{
+  "dynasty": "夏",
+  "slug": "xia",
+  "start": -2070,
+  "end": -1600,
+  "cards": [
+    {
+      "id": "dayu-zhishui--2100",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -2100,
+      "era_name": "",
+      "title": "大禹治水",
+      "subtitle": "疏导九河，平定水患",
+      "back": "鲧堵水失败被杀，禹改用疏导，历十三年治平洪水，划九州、定贡赋。治水功绩使禹获得诸侯拥戴，为夏的建立奠基。",
+      "hook": "三过家门而不入",
+      "type": "人物",
+      "level": "核心",
+      "people": [
+        "大禹",
+        "伯益"
+      ],
+      "place": "黄河流域",
+      "cause": "黄河泛滥，鲧治水无功",
+      "consequence": "禹威望大增，成为部落联盟首领",
+      "question": "大禹治水采用了什么方法，与鲧有何不同？",
+      "source": "《史记·夏本纪》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "大禹",
+        "伯益",
+        "黄河流域"
+      ]
+    },
+    {
+      "id": "qi-jian-xia--2070",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -2070,
+      "era_name": "",
+      "title": "启建夏朝",
+      "subtitle": "禅让变世袭，家天下始",
+      "back": "禹死后其子启继位，废禅让行世袭，中国第一个王朝夏建立。此说年代为夏商周断代工程推定，学界仍有争议。",
+      "hook": "家天下从启开始",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "启",
+        "大禹"
+      ],
+      "place": "阳城",
+      "cause": "禹传位于启，诸侯拥戴",
+      "consequence": "世袭制取代禅让，王朝时代开启",
+      "question": "夏朝的建立者是谁，标志着什么制度变化？",
+      "source": "《史记·夏本纪》",
+      "disputed": true,
+      "tags": [
+        "制度",
+        "夏",
+        "启",
+        "大禹",
+        "阳城"
+      ]
+    },
+    {
+      "id": "gan-zhi-zhan--2060",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -2060,
+      "era_name": "",
+      "title": "甘之战",
+      "subtitle": "启征有扈，立威诸侯",
+      "back": "有扈氏不服启的继位，启亲征于甘，大战后灭有扈，诸侯归服。世袭王权以武力确立。",
+      "hook": "不服新王，先打一仗",
+      "type": "战争",
+      "level": "了解",
+      "people": [
+        "启"
+      ],
+      "place": "甘",
+      "cause": "有扈氏反对启继位",
+      "consequence": "启的王位得到巩固",
+      "question": "甘之战中启征讨的是哪个部族？",
+      "source": "《史记·夏本纪》",
+      "disputed": true,
+      "tags": [
+        "战争",
+        "夏",
+        "启",
+        "甘"
+      ]
+    },
+    {
+      "id": "taikang-shiguo--2000",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -2000,
+      "era_name": "",
+      "title": "太康失国",
+      "subtitle": "沉湎田猎，王位被夺",
+      "back": "太康即位后耽于游猎不理政事，东夷首领后羿乘虚夺取政权，太康被逐，夏一度中断。",
+      "hook": "打猎打丢了江山",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "太康",
+        "后羿"
+      ],
+      "place": "洛水",
+      "cause": "太康荒政失民心",
+      "consequence": "夏王权旁落后羿之手",
+      "question": "太康失国后夺取政权的是谁？",
+      "source": "《史记·夏本纪》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "太康",
+        "后羿",
+        "洛水"
+      ]
+    },
+    {
+      "id": "houyi-hanzhuo--1950",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1950,
+      "era_name": "",
+      "title": "后羿与寒浞",
+      "subtitle": "代夏者又被家臣所杀",
+      "back": "后羿代夏后同样沉湎田猎，家臣寒浞勾结其妻杀后羿篡位，又杀夏后相。篡位者难逃被篡的循环。",
+      "hook": "射日英雄死于家臣",
+      "type": "人物",
+      "level": "了解",
+      "people": [
+        "后羿",
+        "寒浞"
+      ],
+      "place": "斟寻",
+      "cause": "后羿荒政，寒浞阴谋篡位",
+      "consequence": "夏后相被杀，少康流亡",
+      "question": "杀死后羿篡位的是谁？",
+      "source": "《左传·襄公四年》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "后羿",
+        "寒浞",
+        "斟寻"
+      ]
+    },
+    {
+      "id": "shaokang-zhongxing--1900",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1900,
+      "era_name": "",
+      "title": "少康中兴",
+      "subtitle": "流亡王子复国",
+      "back": "相之子少康在有虞氏庇护下积蓄力量，联合同姓诸侯灭寒浞，恢复夏王朝，史称少康中兴。",
+      "hook": "亡国王子逆袭复国",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "少康",
+        "寒浞"
+      ],
+      "place": "有虞",
+      "cause": "少康联合同姓诸侯反攻",
+      "consequence": "夏王朝得以恢复",
+      "question": "少康中兴灭掉的篡位者是谁？",
+      "source": "《左传·襄公四年》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "少康",
+        "寒浞",
+        "有虞"
+      ]
+    },
+    {
+      "id": "kongjia-luanxia--1800",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1800,
+      "era_name": "",
+      "title": "孔甲乱夏",
+      "subtitle": "好鬼神，诸侯离心",
+      "back": "孔甲即位后沉迷鬼神淫乱，诸侯多叛离夏。夏由盛转衰的转折常系于此，细节多为后世传述。",
+      "hook": "信鬼神信丢了诸侯",
+      "type": "人物",
+      "level": "了解",
+      "people": [
+        "孔甲"
+      ],
+      "place": "夏都",
+      "cause": "孔甲荒政失德",
+      "consequence": "诸侯离心，夏势衰落",
+      "question": "孔甲乱夏主要表现在什么方面？",
+      "source": "《史记·夏本纪》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "孔甲",
+        "夏都"
+      ]
+    },
+    {
+      "id": "erlitou-wenhua--1750",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1750,
+      "era_name": "",
+      "title": "二里头文化",
+      "subtitle": "青铜礼器与宫殿遗址",
+      "back": "二里头遗址出土宫殿基址、青铜爵与绿松石龙形器，年代约当夏中晚期。多数学者认为与夏有关，但尚无确证。",
+      "hook": "没有文字的王都",
+      "type": "文化",
+      "level": "重要",
+      "people": [
+        "二里头先民"
+      ],
+      "place": "二里头",
+      "cause": "中原文明进入青铜时代",
+      "consequence": "为夏史研究提供考古线索",
+      "question": "二里头遗址位于今天哪个省份？",
+      "source": "二里头遗址考古报告",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "夏",
+        "二里头先民",
+        "二里头"
+      ]
+    },
+    {
+      "id": "jie-jiwei--1652",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1652,
+      "era_name": "",
+      "title": "夏桀即位",
+      "subtitle": "末代君王登场",
+      "back": "桀即位后力大而暴虐，不修德政，诸侯叛离。商汤趁势崛起，夏商力量对比逆转。",
+      "hook": "暴君登场，王朝倒计时",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "夏桀",
+        "商汤"
+      ],
+      "place": "斟寻",
+      "cause": "桀暴虐失民心",
+      "consequence": "商汤获得讨伐口实",
+      "question": "夏朝最后一位君主是谁？",
+      "source": "《史记·夏本纪》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "夏桀",
+        "商汤",
+        "斟寻"
+      ]
+    },
+    {
+      "id": "jie-meixi--1640",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1640,
+      "era_name": "",
+      "title": "桀与妹喜",
+      "subtitle": "宠妃与倾宫之说",
+      "back": "传桀宠爱有施氏女妹喜，建倾宫、作长夜之饮，国事荒废。此类叙事含后世道德化加工，不宜全信。",
+      "hook": "倾宫长夜，亡国标配",
+      "type": "人物",
+      "level": "了解",
+      "people": [
+        "夏桀",
+        "妹喜"
+      ],
+      "place": "斟寻",
+      "cause": "桀沉湎酒色荒政",
+      "consequence": "民心尽失，诸侯叛离",
+      "question": "传说中夏桀宠爱的女子叫什么？",
+      "source": "《国语·晋语一》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "夏桀",
+        "妹喜",
+        "斟寻"
+      ]
+    },
+    {
+      "id": "guanlongfeng--1600",
+      "dynasty": "夏",
+      "regime": [
+        "xia"
+      ],
+      "period": "夏",
+      "year": -1600,
+      "era_name": "",
+      "title": "关龙逢进谏",
+      "subtitle": "直谏被杀的先声",
+      "back": "贤臣关龙逢多次进谏桀修德，被桀囚杀。忠臣被杀成为后世亡国叙事的典型一幕，真伪难考。",
+      "hook": "第一个因谏被杀的大臣",
+      "type": "人物",
+      "level": "了解",
+      "people": [
+        "关龙逢",
+        "夏桀"
+      ],
+      "place": "斟寻",
+      "cause": "关龙逢直谏触怒桀",
+      "consequence": "朝中再无人敢言",
+      "question": "进谏夏桀被杀的大臣是谁？",
+      "source": "《韩非子·难言》",
+      "disputed": true,
+      "tags": [
+        "人物",
+        "夏",
+        "关龙逢",
+        "夏桀",
+        "斟寻"
+      ]
+    },
+    {
+      "id": "mingtiao-zhizhan--1600",
+      "dynasty": "夏",
+      "regime": [
+        "xia",
+        "shang"
+      ],
+      "period": "夏",
+      "year": -1600,
+      "era_name": "",
+      "title": "鸣条之战",
+      "subtitle": "商汤灭夏，桀奔南巢",
+      "back": "商汤率诸侯在鸣条大败夏军，桀逃奔南巢而死，夏亡商兴。此战年代为断代工程推定。",
+      "hook": "一战换朝代",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "商汤",
+        "夏桀"
+      ],
+      "place": "鸣条",
+      "cause": "桀失民心，汤得诸侯拥戴",
+      "consequence": "夏朝灭亡，商朝建立",
+      "question": "鸣条之战的交战双方与结果是什么？",
+      "source": "《史记·殷本纪》",
+      "disputed": true,
+      "tags": [
+        "战争",
+        "夏",
+        "商汤",
+        "夏桀",
+        "鸣条"
+      ]
+    }
+  ]
+}

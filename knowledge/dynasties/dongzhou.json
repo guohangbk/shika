@@ -1,0 +1,1637 @@
+{
+  "dynasty": "东周",
+  "slug": "dongzhou",
+  "start": -770,
+  "end": -221,
+  "cards": [
+    {
+      "id": "pingwang-dongqian-zhou--770",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou"
+      ],
+      "period": "春秋",
+      "year": -770,
+      "era_name": "",
+      "title": "平王东迁洛邑",
+      "subtitle": "东周开启，王权衰微",
+      "back": "平王迁都洛邑，周王室直辖地缩小，依赖诸侯保护。王权衰微，诸侯争霸成为时代主题。",
+      "hook": "天子靠诸侯保护",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "周平王"
+      ],
+      "place": "洛邑",
+      "cause": "镐京残破需避犬戎",
+      "consequence": "春秋争霸时代开启",
+      "question": "东周的都城在哪里？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "春秋",
+        "周平王",
+        "洛邑"
+      ]
+    },
+    {
+      "id": "zheng-zhuang-gong--722",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zheng"
+      ],
+      "period": "春秋",
+      "year": -722,
+      "era_name": "",
+      "title": "郑庄公克段",
+      "subtitle": "黄泉见母，小霸中原",
+      "back": "郑庄公纵容弟共叔段谋反后一举平定，又掘地见母和解。郑国一度称霸中原，庄公为春秋小霸。",
+      "hook": "纵容弟弟再收拾",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "郑庄公",
+        "共叔段"
+      ],
+      "place": "郑地",
+      "cause": "武姜宠爱共叔段欲夺位",
+      "consequence": "郑庄公巩固王位称霸",
+      "question": "郑庄公的弟弟叫什么名字？",
+      "source": "《左传·隐公元年》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "春秋",
+        "郑庄公",
+        "共叔段",
+        "郑地"
+      ]
+    },
+    {
+      "id": "zhouzheng-jiaoge--707",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zheng"
+      ],
+      "period": "春秋",
+      "year": -707,
+      "era_name": "",
+      "title": "繻葛之战",
+      "subtitle": "郑军射中周天子",
+      "back": "周桓王率联军讨郑，郑军反击射中桓王肩膀。周天子威望扫地，诸侯不再敬畏王室。",
+      "hook": "天子被诸侯射伤",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "周桓王",
+        "郑庄公"
+      ],
+      "place": "繻葛",
+      "cause": "周郑交恶，王师讨郑",
+      "consequence": "周王室威望大跌",
+      "question": "繻葛之战中受伤的周天子是谁？",
+      "source": "《左传·桓公五年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "周桓王",
+        "郑庄公",
+        "繻葛"
+      ]
+    },
+    {
+      "id": "qi-huangong-jiwei--685",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi"
+      ],
+      "period": "春秋",
+      "year": -685,
+      "era_name": "",
+      "title": "齐桓公即位",
+      "subtitle": "小白与公子纠争位",
+      "back": "齐襄公被杀后，小白与公子纠争位，小白先入齐即位为桓公，任管仲为相，齐国走向霸业。",
+      "hook": "跑得快者得王位",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "齐桓公",
+        "管仲"
+      ],
+      "place": "临淄",
+      "cause": "齐国内乱，公子争位",
+      "consequence": "桓公即位，管仲辅政",
+      "question": "齐桓公与谁争夺君位？",
+      "source": "《史记·齐太公世家》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "春秋",
+        "齐桓公",
+        "管仲",
+        "临淄"
+      ]
+    },
+    {
+      "id": "guanzhong-gaige--685",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi"
+      ],
+      "period": "春秋",
+      "year": -685,
+      "era_name": "",
+      "title": "管仲改革",
+      "subtitle": "相地衰征，富国强兵",
+      "back": "管仲改革内政：相地而衰征、寓兵于农、官山海发展盐铁。齐国富强，为称霸奠基。",
+      "hook": "盐铁专营的先声",
+      "type": "经济",
+      "level": "核心",
+      "people": [
+        "管仲",
+        "齐桓公"
+      ],
+      "place": "临淄",
+      "cause": "齐需富国强兵图霸",
+      "consequence": "齐国成为春秋首霸",
+      "question": "管仲改革中官山海指什么？",
+      "source": "《国语·齐语》",
+      "disputed": false,
+      "tags": [
+        "经济",
+        "春秋",
+        "管仲",
+        "齐桓公",
+        "临淄"
+      ]
+    },
+    {
+      "id": "changshao-zhizhan--684",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "lu",
+        "qi"
+      ],
+      "period": "春秋",
+      "year": -684,
+      "era_name": "",
+      "title": "长勺之战",
+      "subtitle": "曹刿论战，以弱胜强",
+      "back": "齐攻鲁，曹刿请见鲁庄公，待齐军三鼓士气衰竭后反击，大败齐军。一鼓作气典故出此。",
+      "hook": "一鼓作气，再而衰",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "曹刿",
+        "鲁庄公"
+      ],
+      "place": "长勺",
+      "cause": "齐强鲁弱入侵鲁国",
+      "consequence": "鲁军以弱胜强",
+      "question": "曹刿论战中一鼓作气指什么？",
+      "source": "《左传·庄公十年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "曹刿",
+        "鲁庄公",
+        "长勺"
+      ]
+    },
+    {
+      "id": "kuiqiu-huimeng--651",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi"
+      ],
+      "period": "春秋",
+      "year": -651,
+      "era_name": "",
+      "title": "葵丘会盟",
+      "subtitle": "尊王攘夷，霸业顶峰",
+      "back": "齐桓公在葵丘会盟诸侯，周天子派代表参加。尊王攘夷旗号下，桓公霸业达到顶峰。",
+      "hook": "尊王攘夷第一人",
+      "type": "外交",
+      "level": "核心",
+      "people": [
+        "齐桓公",
+        "管仲"
+      ],
+      "place": "葵丘",
+      "cause": "齐欲确立霸主地位",
+      "consequence": "桓公成为春秋首位霸主",
+      "question": "齐桓公称霸的旗号是什么？",
+      "source": "《左传·僖公九年》",
+      "disputed": false,
+      "tags": [
+        "外交",
+        "春秋",
+        "齐桓公",
+        "管仲",
+        "葵丘"
+      ]
+    },
+    {
+      "id": "hongshui-zhizhan--638",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "song",
+        "chu"
+      ],
+      "period": "春秋",
+      "year": -638,
+      "era_name": "",
+      "title": "泓水之战",
+      "subtitle": "宋襄公讲仁义而败",
+      "back": "宋楚战于泓水，宋襄公坚持不半渡而击、不重伤二毛，结果大败受伤。迂腐仁义成笑柄。",
+      "hook": "讲仁义讲输了仗",
+      "type": "战争",
+      "level": "了解",
+      "people": [
+        "宋襄公",
+        "楚成王"
+      ],
+      "place": "泓水",
+      "cause": "宋欲称霸挑战楚国",
+      "consequence": "宋军大败，襄公受伤",
+      "question": "泓水之战中宋襄公坚持了什么原则？",
+      "source": "《左传·僖公二十二年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "宋襄公",
+        "楚成王",
+        "泓水"
+      ]
+    },
+    {
+      "id": "chonger-liuwang--637",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "jin"
+      ],
+      "period": "春秋",
+      "year": -637,
+      "era_name": "",
+      "title": "重耳流亡",
+      "subtitle": "流亡十九年终成霸主",
+      "back": "晋公子重耳因骊姬之乱流亡列国十九年，历经齐、楚、秦，终在秦穆公帮助下回国即位。",
+      "hook": "流亡十九年的霸主",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "重耳",
+        "秦穆公"
+      ],
+      "place": "列国",
+      "cause": "骊姬之乱迫使重耳出逃",
+      "consequence": "重耳回国即位为晋文公",
+      "question": "重耳流亡了多少年？",
+      "source": "《史记·晋世家》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "春秋",
+        "重耳",
+        "秦穆公",
+        "列国"
+      ]
+    },
+    {
+      "id": "chengpu-zhizhan--632",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "jin",
+        "chu"
+      ],
+      "period": "春秋",
+      "year": -632,
+      "era_name": "",
+      "title": "城濮之战",
+      "subtitle": "晋文公退避三舍胜楚",
+      "back": "晋楚争霸战于城濮，晋文公兑现退避三舍之诺后反击，大败楚军。晋文公成为中原霸主。",
+      "hook": "退避三舍报恩",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "晋文公",
+        "子玉"
+      ],
+      "place": "城濮",
+      "cause": "晋楚争夺中原霸权",
+      "consequence": "晋国称霸中原",
+      "question": "城濮之战中退避三舍的是谁？",
+      "source": "《左传·僖公二十八年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "晋文公",
+        "子玉",
+        "城濮"
+      ]
+    },
+    {
+      "id": "qinmu-baxirong--623",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qin"
+      ],
+      "period": "春秋",
+      "year": -623,
+      "era_name": "",
+      "title": "秦穆公霸西戎",
+      "subtitle": "由余来归，益国十二",
+      "back": "秦穆公用由余之谋伐西戎，益国十二，开地千里，称霸西戎。秦国势力向西大扩。",
+      "hook": "向西开疆的秦君",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "秦穆公",
+        "由余"
+      ],
+      "place": "西戎之地",
+      "cause": "秦东进受晋阻挡转而西扩",
+      "consequence": "秦称霸西戎，疆域大扩",
+      "question": "秦穆公称霸西戎得力于哪位谋士？",
+      "source": "《史记·秦本纪》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "秦穆公",
+        "由余",
+        "西戎之地"
+      ]
+    },
+    {
+      "id": "chuzhuang-wending--606",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "chu"
+      ],
+      "period": "春秋",
+      "year": -606,
+      "era_name": "",
+      "title": "楚庄王问鼎",
+      "subtitle": "问鼎中原，觊觎天下",
+      "back": "楚庄王伐陆浑之戎后至洛邑观兵，问周使九鼎大小轻重，显露取代周室的野心。王孙满巧妙应对。",
+      "hook": "鼎有多重？野心多大",
+      "type": "外交",
+      "level": "重要",
+      "people": [
+        "楚庄王",
+        "王孙满"
+      ],
+      "place": "洛邑",
+      "cause": "楚势强盛觊觎中原",
+      "consequence": "周室以德不在鼎回应",
+      "question": "问鼎中原的是哪位楚王？",
+      "source": "《左传·宣公三年》",
+      "disputed": false,
+      "tags": [
+        "外交",
+        "春秋",
+        "楚庄王",
+        "王孙满",
+        "洛邑"
+      ]
+    },
+    {
+      "id": "bi-zhizhan--597",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "chu",
+        "jin"
+      ],
+      "period": "春秋",
+      "year": -597,
+      "era_name": "",
+      "title": "邲之战",
+      "subtitle": "楚庄王大败晋军",
+      "back": "晋楚战于邲，晋军内部分歧指挥混乱，楚军大胜。楚庄王饮马黄河，霸业达于顶峰。",
+      "hook": "楚庄王的巅峰之战",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "楚庄王",
+        "荀林父"
+      ],
+      "place": "邲地",
+      "cause": "晋楚争夺郑国归属",
+      "consequence": "楚国称霸中原",
+      "question": "邲之战的胜负双方是谁？",
+      "source": "《左传·宣公十二年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "楚庄王",
+        "荀林父",
+        "邲地"
+      ]
+    },
+    {
+      "id": "chushuimu--594",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "lu"
+      ],
+      "period": "春秋",
+      "year": -594,
+      "era_name": "",
+      "title": "鲁国初税亩",
+      "subtitle": "按亩征税，井田制开始瓦解",
+      "back": "鲁宣公实行初税亩，不论公田私田一律按亩征税，土地私有得到变相承认，井田制由此加速瓦解。",
+      "hook": "一亩地，撬动井田制",
+      "type": "经济",
+      "level": "重要",
+      "people": [
+        "鲁宣公"
+      ],
+      "place": "鲁国",
+      "cause": "私田大量出现，公田收入锐减",
+      "consequence": "土地私有合法化，封建生产关系萌芽",
+      "question": "初税亩最早实行于哪个诸侯国？",
+      "source": "《春秋左传·宣公十五年》",
+      "disputed": false,
+      "tags": [
+        "经济",
+        "重要",
+        "鲁宣公",
+        "鲁国"
+      ]
+    },
+    {
+      "id": "yanling-zhizhan--575",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "jin",
+        "chu"
+      ],
+      "period": "春秋",
+      "year": -575,
+      "era_name": "",
+      "title": "鄢陵之战",
+      "subtitle": "晋胜楚，射伤楚王目",
+      "back": "晋楚战于鄢陵，晋军射伤楚共王眼睛，楚军败退。此后晋楚争霸长期拉锯，互有胜负。",
+      "hook": "一箭射中楚王眼",
+      "type": "战争",
+      "level": "了解",
+      "people": [
+        "晋厉公",
+        "楚共王"
+      ],
+      "place": "鄢陵",
+      "cause": "晋楚争夺郑国与霸权",
+      "consequence": "晋胜楚，霸权再易手",
+      "question": "鄢陵之战中受伤的楚王是谁？",
+      "source": "《左传·成公十六年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "晋厉公",
+        "楚共王",
+        "鄢陵"
+      ]
+    },
+    {
+      "id": "laozi--571",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "chu"
+      ],
+      "period": "春秋",
+      "year": -571,
+      "era_name": "",
+      "title": "老子与《道德经》",
+      "subtitle": "约前571年生，道家学派创立",
+      "back": "老子姓李名耳，约前571年生，曾任周守藏室史，著《道德经》五千言，主张道法自然、无为而治，道家学派由此创立。",
+      "hook": "五千言，道法自然",
+      "type": "文化",
+      "level": "核心",
+      "people": [
+        "老子"
+      ],
+      "place": "洛邑",
+      "cause": "春秋礼崩乐坏，思想界求索出路",
+      "consequence": "道家创立，与儒家并为中国思想两大源头",
+      "question": "《道德经》的作者是谁？",
+      "source": "《史记·老子韩非列传》",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "核心",
+        "老子",
+        "洛邑"
+      ]
+    },
+    {
+      "id": "kongzi-dansheng--551",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "lu"
+      ],
+      "period": "春秋",
+      "year": -551,
+      "era_name": "",
+      "title": "孔子诞生",
+      "subtitle": "儒家创始人降生鲁国",
+      "back": "孔子生于鲁国陬邑，名丘字仲尼。他创立儒家学说，整理六经，晚年修订春秋，影响中国两千年。",
+      "hook": "至圣先师的起点",
+      "type": "文化",
+      "level": "核心",
+      "people": [
+        "孔子"
+      ],
+      "place": "陬邑",
+      "cause": "春秋礼崩乐坏需新思想",
+      "consequence": "儒家学说创立",
+      "question": "孔子出生于哪个诸侯国？",
+      "source": "《史记·孔子世家》",
+      "disputed": false,
+      "tags": [
+        "文化",
+        "春秋",
+        "孔子",
+        "陬邑"
+      ]
+    },
+    {
+      "id": "zichan-zhuxingshu--536",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zheng"
+      ],
+      "period": "春秋",
+      "year": -536,
+      "era_name": "",
+      "title": "子产铸刑书",
+      "subtitle": "公布成文法于鼎",
+      "back": "郑国子产将刑法铸于鼎上公布，打破刑不可知则威不可测的传统。叔向写信批评，子产坚持。",
+      "hook": "法律第一次公开",
+      "type": "制度",
+      "level": "重要",
+      "people": [
+        "子产",
+        "叔向"
+      ],
+      "place": "新郑",
+      "cause": "郑需以法治整顿秩序",
+      "consequence": "成文法公布的先声",
+      "question": "中国最早公布成文法的是谁？",
+      "source": "《左传·昭公六年》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "春秋",
+        "子产",
+        "叔向",
+        "新郑"
+      ]
+    },
+    {
+      "id": "sunwu-bingfa--512",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "wu"
+      ],
+      "period": "春秋",
+      "year": -512,
+      "era_name": "",
+      "title": "孙武见吴王",
+      "subtitle": "十三篇兵法，斩姬练兵",
+      "back": "孙武以兵法十三篇见吴王阖闾，斩吴王宠姬严明军纪，练成强军。孙子兵法成为军事经典。",
+      "hook": "斩宠姬立军威",
+      "type": "文化",
+      "level": "重要",
+      "people": [
+        "孙武",
+        "吴王阖闾"
+      ],
+      "place": "吴国",
+      "cause": "吴欲强军争霸",
+      "consequence": "吴军战斗力大增",
+      "question": "孙子兵法共有多少篇？",
+      "source": "《史记·孙子吴起列传》",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "春秋",
+        "孙武",
+        "吴王阖闾",
+        "吴国"
+      ]
+    },
+    {
+      "id": "wu-chu-baiju--506",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "wu",
+        "chu"
+      ],
+      "period": "春秋",
+      "year": -506,
+      "era_name": "",
+      "title": "柏举之战",
+      "subtitle": "吴军破楚入郢",
+      "back": "孙武、伍子胥率吴军五战破楚，攻入楚都郢。楚昭王出逃，申包胥哭秦庭求援复国。",
+      "hook": "五战入郢都",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "孙武",
+        "伍子胥",
+        "楚昭王"
+      ],
+      "place": "柏举",
+      "cause": "吴楚长期交恶",
+      "consequence": "楚都陷落，几近亡国",
+      "question": "柏举之战中吴军攻入了哪座都城？",
+      "source": "《左传·定公四年》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "孙武",
+        "伍子胥",
+        "楚昭王",
+        "柏举"
+      ]
+    },
+    {
+      "id": "kongzi-zhouyou--497",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "lu"
+      ],
+      "period": "春秋",
+      "year": -497,
+      "era_name": "",
+      "title": "孔子周游列国",
+      "subtitle": "推行仁政，屡屡碰壁",
+      "back": "孔子率弟子周游卫、宋、陈、蔡、楚等国十四年，推行仁政未被采纳，晚年回鲁著述讲学。",
+      "hook": "理想主义者的十四年",
+      "type": "文化",
+      "level": "重要",
+      "people": [
+        "孔子",
+        "子路"
+      ],
+      "place": "列国",
+      "cause": "鲁国政局动荡，孔子出走",
+      "consequence": "儒学在游历中传播",
+      "question": "孔子周游列国历时多少年？",
+      "source": "《史记·孔子世家》",
+      "disputed": false,
+      "tags": [
+        "文化",
+        "春秋",
+        "孔子",
+        "子路",
+        "列国"
+      ]
+    },
+    {
+      "id": "goujian-miewu--473",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "yue",
+        "wu"
+      ],
+      "period": "春秋",
+      "year": -473,
+      "era_name": "",
+      "title": "勾践灭吴",
+      "subtitle": "卧薪尝胆，终报夫椒之仇",
+      "back": "越王勾践夫椒败后卧薪尝胆、十年生聚十年教训，终灭吴国，夫差自杀。勾践成为春秋最后霸主。",
+      "hook": "卧薪尝胆二十年",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "勾践",
+        "夫差",
+        "范蠡"
+      ],
+      "place": "姑苏",
+      "cause": "勾践欲报夫椒之败",
+      "consequence": "吴国灭亡，越称霸",
+      "question": "卧薪尝胆的主人公是谁？",
+      "source": "《史记·越王勾践世家》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "春秋",
+        "勾践",
+        "夫差",
+        "范蠡",
+        "姑苏"
+      ]
+    },
+    {
+      "id": "mozi--468",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "lu"
+      ],
+      "period": "战国",
+      "year": -468,
+      "era_name": "",
+      "title": "墨子创立墨家",
+      "subtitle": "约前468年生，兼爱非攻创墨家",
+      "back": "墨子约前468年生，出身平民，创立墨家，主张兼爱、非攻、尚贤、节用，弟子遍布各国，战国时与儒家并称显学。",
+      "hook": "兼爱非攻，摩顶放踵",
+      "type": "文化",
+      "level": "重要",
+      "people": [
+        "墨子"
+      ],
+      "place": "鲁国",
+      "cause": "战乱频仍，百姓渴望止战互助",
+      "consequence": "墨家成为战国显学，逻辑与科技成就突出",
+      "question": "主张兼爱非攻的是哪一家学派？",
+      "source": "《墨子》",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "重要",
+        "墨子",
+        "鲁国"
+      ]
+    },
+    {
+      "id": "sanjia-fenjin--453",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "jin",
+        "han",
+        "zhao",
+        "wei"
+      ],
+      "period": "战国",
+      "year": -453,
+      "era_name": "",
+      "title": "三家分晋",
+      "subtitle": "韩赵魏瓜分晋国",
+      "back": "韩、赵、魏三家灭智氏后瓜分晋国土地，前403年周威烈王正式承认三家为诸侯，战国七雄格局形成。",
+      "hook": "晋国被臣子瓜分",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "韩康子",
+        "赵襄子",
+        "魏桓子"
+      ],
+      "place": "晋地",
+      "cause": "晋卿势力坐大，王室衰微",
+      "consequence": "战国七雄格局形成",
+      "question": "三家分晋指哪三家瓜分晋国？",
+      "source": "《史记·晋世家》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "战国",
+        "韩康子",
+        "赵襄子",
+        "魏桓子",
+        "晋地"
+      ]
+    },
+    {
+      "id": "liweihou-bianfa--445",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "wei"
+      ],
+      "period": "战国",
+      "year": -445,
+      "era_name": "",
+      "title": "魏文侯变法",
+      "subtitle": "李悝变法，魏国首强",
+      "back": "魏文侯任李悝变法：尽地力、平籴法、作法经；用吴起练武卒。魏成为战国初期最强国。",
+      "hook": "战国变法第一家",
+      "type": "制度",
+      "level": "重要",
+      "people": [
+        "魏文侯",
+        "李悝",
+        "吴起"
+      ],
+      "place": "安邑",
+      "cause": "魏需富国强兵图霸",
+      "consequence": "魏国成为初期霸主",
+      "question": "李悝变法发生在哪国？",
+      "source": "《史记·魏世家》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "战国",
+        "魏文侯",
+        "李悝",
+        "吴起",
+        "安邑"
+      ]
+    },
+    {
+      "id": "zenghouyi-bianzhong--433",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zeng"
+      ],
+      "period": "战国",
+      "year": -433,
+      "era_name": "",
+      "title": "曾侯乙编钟",
+      "subtitle": "六十五件青铜钟，音域跨五个八度",
+      "back": "曾侯乙墓出土编钟六十五件，铭文记乐律，十二半音齐备，是战国青铜铸造与音乐科技的巅峰实物。",
+      "hook": "一钟双音，地下乐团",
+      "type": "科技",
+      "level": "重要",
+      "people": [
+        "曾侯乙"
+      ],
+      "place": "随县",
+      "cause": "曾国国君厚葬，乐悬制度盛行",
+      "consequence": "编钟实证先秦乐律体系与铸造水平",
+      "question": "曾侯乙编钟出土于哪位国君墓中？",
+      "source": "《曾侯乙墓》发掘报告",
+      "disputed": true,
+      "tags": [
+        "科技",
+        "重要",
+        "曾侯乙",
+        "随县"
+      ]
+    },
+    {
+      "id": "wuqi-bianfa-chu--390",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "chu"
+      ],
+      "period": "战国",
+      "year": -390,
+      "era_name": "",
+      "title": "吴起变法楚国",
+      "subtitle": "削贵族，强楚国",
+      "back": "吴起在楚悼王支持下变法：废贵族世袭俸禄、整顿吏治、强兵。悼王死后吴起被贵族射杀。",
+      "hook": "变法者死于贵族箭下",
+      "type": "制度",
+      "level": "重要",
+      "people": [
+        "吴起",
+        "楚悼王"
+      ],
+      "place": "郢都",
+      "cause": "楚贵族势力阻碍强国",
+      "consequence": "楚国一度强盛，吴起被杀",
+      "question": "吴起在楚国变法最终结局如何？",
+      "source": "《史记·孙子吴起列传》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "战国",
+        "吴起",
+        "楚悼王",
+        "郢都"
+      ]
+    },
+    {
+      "id": "tianshi-daiqi--386",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi"
+      ],
+      "period": "战国",
+      "year": -386,
+      "era_name": "",
+      "title": "田氏代齐",
+      "subtitle": "田和列为诸侯，姜齐终结",
+      "back": "田氏世代专齐政，田和放逐齐康公于海岛，周安王命田和为齐侯，姜太公一系的齐国就此被田氏取代。",
+      "hook": "齐国换了主人家",
+      "type": "制度",
+      "level": "重要",
+      "people": [
+        "田和",
+        "周安王"
+      ],
+      "place": "临淄",
+      "cause": "田氏收买民心，长期把持齐政",
+      "consequence": "田齐建立，后成战国七雄之一",
+      "question": "田氏代齐完成于哪一年？",
+      "source": "《史记·田敬仲完世家》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "重要",
+        "田和",
+        "周安王",
+        "临淄"
+      ]
+    },
+    {
+      "id": "mengzi--372",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zou"
+      ],
+      "period": "战国",
+      "year": -372,
+      "era_name": "",
+      "title": "孟子诞生",
+      "subtitle": "亚圣倡仁政民贵君轻",
+      "back": "孟子生于邹国，继承孔子学说，倡仁政、民贵君轻、性善论。游说诸侯未被采纳，退而著书。",
+      "hook": "民贵君轻的亚圣",
+      "type": "文化",
+      "level": "重要",
+      "people": [
+        "孟子"
+      ],
+      "place": "邹国",
+      "cause": "战国兼并战争民不聊生",
+      "consequence": "儒家仁政思想发展",
+      "question": "民贵君轻是谁提出的？",
+      "source": "《史记·孟子荀卿列传》",
+      "disputed": false,
+      "tags": [
+        "文化",
+        "战国",
+        "孟子",
+        "邹国"
+      ]
+    },
+    {
+      "id": "zhuangzi--369",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "song"
+      ],
+      "period": "战国",
+      "year": -369,
+      "era_name": "",
+      "title": "庄子诞生",
+      "subtitle": "逍遥游与齐物论",
+      "back": "庄子生于宋国蒙地，继承老子道家思想，著逍遥游、齐物论，追求精神自由，寓言瑰丽。",
+      "hook": "做梦变蝴蝶的人",
+      "type": "文化",
+      "level": "重要",
+      "people": [
+        "庄子"
+      ],
+      "place": "蒙地",
+      "cause": "战国乱世士人求自保",
+      "consequence": "道家思想大发展",
+      "question": "庄周梦蝶出自哪部作品？",
+      "source": "《史记·老子韩非列传》",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "战国",
+        "庄子",
+        "蒙地"
+      ]
+    },
+    {
+      "id": "shenbuhai-han--355",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "han"
+      ],
+      "period": "战国",
+      "year": -355,
+      "era_name": "",
+      "title": "申不害相韩",
+      "subtitle": "术治韩国十五年",
+      "back": "申不害以术治韩，整顿吏治、加强君权，韩国十五年无大患。法家术治一派由此兴起。",
+      "hook": "以术驭臣的法家",
+      "type": "制度",
+      "level": "了解",
+      "people": [
+        "申不害",
+        "韩昭侯"
+      ],
+      "place": "新郑",
+      "cause": "韩弱小需整顿内政",
+      "consequence": "韩国一度稳定",
+      "question": "申不害在哪国为相？",
+      "source": "《史记·老子韩非列传》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "战国",
+        "申不害",
+        "韩昭侯",
+        "新郑"
+      ]
+    },
+    {
+      "id": "guiling-zhizhan--353",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi",
+        "wei",
+        "zhao"
+      ],
+      "period": "战国",
+      "year": -353,
+      "era_name": "",
+      "title": "桂陵之战",
+      "subtitle": "围魏救赵，孙膑胜庞涓",
+      "back": "魏攻赵都邯郸，齐将田忌、孙膑直捣魏都大梁，魏军回救被伏击于桂陵。围魏救赵成经典。",
+      "hook": "不救赵，直接打魏都",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "孙膑",
+        "田忌",
+        "庞涓"
+      ],
+      "place": "桂陵",
+      "cause": "魏攻赵，齐出兵救援",
+      "consequence": "魏军大败，赵围得解",
+      "question": "围魏救赵的谋划者是谁？",
+      "source": "《史记·孙子吴起列传》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "战国",
+        "孙膑",
+        "田忌",
+        "庞涓",
+        "桂陵"
+      ]
+    },
+    {
+      "id": "maling-zhizhan--341",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi",
+        "wei"
+      ],
+      "period": "战国",
+      "year": -341,
+      "era_name": "",
+      "title": "马陵之战",
+      "subtitle": "减灶诱敌，庞涓自杀",
+      "back": "齐魏战于马陵，孙膑减灶示弱诱庞涓深入，万弩齐发，庞涓自杀，魏太子被俘。魏霸业终结。",
+      "hook": "减灶计气死庞涓",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "孙膑",
+        "庞涓"
+      ],
+      "place": "马陵",
+      "cause": "魏攻韩，齐出兵救援",
+      "consequence": "魏军覆灭，霸业终结",
+      "question": "马陵之战中孙膑用了什么计策？",
+      "source": "《史记·孙子吴起列传》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "战国",
+        "孙膑",
+        "庞涓",
+        "马陵"
+      ]
+    },
+    {
+      "id": "suqin-hezong--333",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "yan",
+        "zhao",
+        "han",
+        "wei",
+        "qi",
+        "chu"
+      ],
+      "period": "战国",
+      "year": -333,
+      "era_name": "",
+      "title": "苏秦合纵",
+      "subtitle": "佩六国相印抗秦",
+      "back": "苏秦游说六国合纵抗秦，佩六国相印，秦十五年不敢出函谷关。合纵年代与事迹学界有争议。",
+      "hook": "一人佩六国相印",
+      "type": "外交",
+      "level": "重要",
+      "people": [
+        "苏秦"
+      ],
+      "place": "洛阳",
+      "cause": "秦势日强，六国需联合",
+      "consequence": "六国一度联合抗秦",
+      "question": "苏秦合纵联合的是哪六国？",
+      "source": "《史记·苏秦列传》",
+      "disputed": true,
+      "tags": [
+        "外交",
+        "战国",
+        "苏秦",
+        "洛阳"
+      ]
+    },
+    {
+      "id": "xunzi--313",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zhao",
+        "qi"
+      ],
+      "period": "战国",
+      "year": -313,
+      "era_name": "",
+      "title": "荀子诞生",
+      "subtitle": "性恶论与礼法并重",
+      "back": "荀子生于赵国，三为稷下祭酒，倡性恶论、礼法并重，培养李斯、韩非两位法家弟子。",
+      "hook": "儒家培养出法家弟子",
+      "type": "文化",
+      "level": "了解",
+      "people": [
+        "荀子",
+        "李斯",
+        "韩非"
+      ],
+      "place": "赵地",
+      "cause": "儒学需适应战国现实",
+      "consequence": "礼法思想影响秦汉",
+      "question": "荀子的两位著名弟子是谁？",
+      "source": "《史记·孟子荀卿列传》",
+      "disputed": true,
+      "tags": [
+        "文化",
+        "战国",
+        "荀子",
+        "李斯",
+        "韩非",
+        "赵地"
+      ]
+    },
+    {
+      "id": "hufu-qishe--307",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zhao"
+      ],
+      "period": "战国",
+      "year": -307,
+      "era_name": "",
+      "title": "胡服骑射",
+      "subtitle": "赵武灵王学胡人骑兵",
+      "back": "赵武灵王推行胡服骑射，改穿短衣、组建骑兵，赵军战斗力大增，灭中山、拓地千里。",
+      "hook": "向敌人学习打仗",
+      "type": "制度",
+      "level": "核心",
+      "people": [
+        "赵武灵王"
+      ],
+      "place": "邯郸",
+      "cause": "赵与胡人作战需骑兵",
+      "consequence": "赵国军力大增",
+      "question": "胡服骑射发生在哪国？",
+      "source": "《史记·赵世家》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "战国",
+        "赵武灵王",
+        "邯郸"
+      ]
+    },
+    {
+      "id": "baijia-zhengming--300",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi"
+      ],
+      "period": "战国",
+      "year": -300,
+      "era_name": "",
+      "title": "百家争鸣",
+      "subtitle": "儒道法墨名兵各派争锋",
+      "back": "战国思想空前活跃，儒、道、法、墨、名、阴阳、兵家各抒己见，稷下学宫汇聚天下学者。",
+      "hook": "思想最自由的时代",
+      "type": "文化",
+      "level": "核心",
+      "people": [
+        "荀子",
+        "庄子",
+        "韩非"
+      ],
+      "place": "临淄稷下",
+      "cause": "社会变革需新思想",
+      "consequence": "中国思想文化奠基",
+      "question": "稷下学宫位于哪个国家？",
+      "source": "《史记·孟子荀卿列传》",
+      "disputed": false,
+      "tags": [
+        "文化",
+        "战国",
+        "荀子",
+        "庄子",
+        "韩非",
+        "临淄稷下"
+      ]
+    },
+    {
+      "id": "leyi-faqi--284",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "yan",
+        "qi"
+      ],
+      "period": "战国",
+      "year": -284,
+      "era_name": "",
+      "title": "乐毅伐齐",
+      "subtitle": "五国联军连下七十余城",
+      "back": "燕昭王用乐毅率五国联军伐齐，连下七十余城，齐仅剩莒、即墨。田单火牛阵复国。",
+      "hook": "差点灭掉齐国",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "乐毅",
+        "燕昭王",
+        "田单"
+      ],
+      "place": "临淄",
+      "cause": "齐灭宋引发列国不满",
+      "consequence": "齐几近亡国后复国",
+      "question": "乐毅伐齐后以火牛阵复国的是谁？",
+      "source": "《史记·乐毅列传》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "战国",
+        "乐毅",
+        "燕昭王",
+        "田单",
+        "临淄"
+      ]
+    },
+    {
+      "id": "mianchi-zhihui--279",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zhao",
+        "qin"
+      ],
+      "period": "战国",
+      "year": -279,
+      "era_name": "",
+      "title": "渑池之会",
+      "subtitle": "蔺相如完璧与击缶",
+      "back": "秦赵渑池相会，蔺相如逼秦王击缶、维护赵国尊严。廉颇负荆请罪，将相和好。",
+      "hook": "文臣逼秦王击缶",
+      "type": "外交",
+      "level": "重要",
+      "people": [
+        "蔺相如",
+        "廉颇",
+        "秦昭襄王"
+      ],
+      "place": "渑池",
+      "cause": "秦欲压赵，赵需维护尊严",
+      "consequence": "赵国尊严得保，将相和",
+      "question": "渑池之会后负荆请罪的是谁？",
+      "source": "《史记·廉颇蔺相如列传》",
+      "disputed": false,
+      "tags": [
+        "外交",
+        "战国",
+        "蔺相如",
+        "廉颇",
+        "秦昭襄王",
+        "渑池"
+      ]
+    },
+    {
+      "id": "tiandan-huoniu--279",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qi",
+        "yan"
+      ],
+      "period": "战国",
+      "year": -279,
+      "era_name": "",
+      "title": "田单火牛阵",
+      "subtitle": "千牛夜袭复齐国",
+      "back": "田单守即墨，以火牛阵夜袭燕军，大败燕军收复齐地，迎襄王回临淄。齐国复国。",
+      "hook": "牛角绑刀破燕军",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "田单",
+        "骑劫"
+      ],
+      "place": "即墨",
+      "cause": "齐仅剩即墨莒两城",
+      "consequence": "齐国收复失地复国",
+      "question": "火牛阵是谁的计策？",
+      "source": "《史记·田单列传》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "战国",
+        "田单",
+        "骑劫",
+        "即墨"
+      ]
+    },
+    {
+      "id": "quyuan-toujiang--278",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "chu"
+      ],
+      "period": "战国",
+      "year": -278,
+      "era_name": "",
+      "title": "屈原投江",
+      "subtitle": "楚都陷落，怀石自沉",
+      "back": "秦将白起攻破楚都郢，屈原悲愤投汨罗江自尽。其楚辞开创浪漫主义文学，端午纪念由此。",
+      "hook": "投江的爱国诗人",
+      "type": "文化",
+      "level": "核心",
+      "people": [
+        "屈原",
+        "楚顷襄王"
+      ],
+      "place": "汨罗江",
+      "cause": "楚都陷落，屈原被流放",
+      "consequence": "楚辞流传，端午习俗形成",
+      "question": "屈原投的是哪条江？",
+      "source": "《史记·屈原贾生列传》",
+      "disputed": false,
+      "tags": [
+        "文化",
+        "战国",
+        "屈原",
+        "楚顷襄王",
+        "汨罗江"
+      ]
+    },
+    {
+      "id": "changping-zhizhan--260",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qin",
+        "zhao"
+      ],
+      "period": "战国",
+      "year": -260,
+      "era_name": "",
+      "title": "长平之战",
+      "subtitle": "白起坑杀赵降卒",
+      "back": "秦赵争上党战于长平，赵括纸上谈兵被白起围困，赵军四十万降卒被坑杀。赵国元气大伤。",
+      "hook": "纸上谈兵的代价",
+      "type": "战争",
+      "level": "核心",
+      "people": [
+        "白起",
+        "赵括",
+        "廉颇"
+      ],
+      "place": "长平",
+      "cause": "秦赵争夺上党郡",
+      "consequence": "赵军覆灭，秦统一加速",
+      "question": "长平之战中赵军主将是谁？",
+      "source": "《史记·白起王翦列传》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "战国",
+        "白起",
+        "赵括",
+        "廉颇",
+        "长平"
+      ]
+    },
+    {
+      "id": "handan-zhizhan--259",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "zhao",
+        "wei",
+        "chu",
+        "qin"
+      ],
+      "period": "战国",
+      "year": -259,
+      "era_name": "",
+      "title": "邯郸之战",
+      "subtitle": "窃符救赵，魏楚援赵",
+      "back": "秦围赵都邯郸，魏公子无忌窃符夺兵救赵，楚春申君亦率军来援，秦军败退。",
+      "hook": "偷兵符救邻国",
+      "type": "战争",
+      "level": "重要",
+      "people": [
+        "信陵君",
+        "侯嬴",
+        "春申君"
+      ],
+      "place": "邯郸",
+      "cause": "长平后秦欲灭赵",
+      "consequence": "秦军败退，赵得保全",
+      "question": "窃符救赵的主人公是谁？",
+      "source": "《史记·魏公子列传》",
+      "disputed": false,
+      "tags": [
+        "战争",
+        "战国",
+        "信陵君",
+        "侯嬴",
+        "春申君",
+        "邯郸"
+      ]
+    },
+    {
+      "id": "dujiangyan--256",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qin",
+        "shu"
+      ],
+      "period": "战国",
+      "year": -256,
+      "era_name": "",
+      "title": "都江堰始建",
+      "subtitle": "李冰治水，成都平原成天府",
+      "back": "秦蜀守李冰父子修建都江堰，分水鱼嘴、飞沙堰、宝瓶口巧妙分洪灌溉，成都平原成天府之国。",
+      "hook": "两千年仍在用的水利工程",
+      "type": "科技",
+      "level": "核心",
+      "people": [
+        "李冰"
+      ],
+      "place": "都江堰",
+      "cause": "岷江水患与灌溉需求",
+      "consequence": "成都平原农业大兴",
+      "question": "都江堰的主持修建者是谁？",
+      "source": "《史记·河渠书》",
+      "disputed": false,
+      "tags": [
+        "科技",
+        "战国",
+        "李冰",
+        "都江堰"
+      ]
+    },
+    {
+      "id": "zhouguo-miewang--256",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qin"
+      ],
+      "period": "战国",
+      "year": -256,
+      "era_name": "",
+      "title": "周国灭亡",
+      "subtitle": "秦灭西周公国",
+      "back": "秦昭襄王灭西周公国，九鼎迁入秦。名义上的天下共主周王室至此终结，秦统一前奏。",
+      "hook": "八百年周朝终结",
+      "type": "制度",
+      "level": "重要",
+      "people": [
+        "秦昭襄王",
+        "周赧王"
+      ],
+      "place": "洛邑",
+      "cause": "周王室衰微无力自保",
+      "consequence": "周朝正式灭亡",
+      "question": "周朝灭亡于哪一年，被谁所灭？",
+      "source": "《史记·周本纪》",
+      "disputed": false,
+      "tags": [
+        "制度",
+        "战国",
+        "秦昭襄王",
+        "周赧王",
+        "洛邑"
+      ]
+    },
+    {
+      "id": "lvbuwei-qihuo--250",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "qin"
+      ],
+      "period": "战国",
+      "year": -250,
+      "era_name": "",
+      "title": "吕不韦立子楚",
+      "subtitle": "奇货可居，投资王子",
+      "back": "商人吕不韦资助秦质子异人（子楚）回国继位，自己拜相封侯。奇货可居成投资政治的代名词。",
+      "hook": "商人投资未来秦王",
+      "type": "经济",
+      "level": "重要",
+      "people": [
+        "吕不韦",
+        "子楚"
+      ],
+      "place": "邯郸",
+      "cause": "异人在赵为质不得志",
+      "consequence": "吕不韦掌秦国大权",
+      "question": "奇货可居指的是吕不韦投资谁？",
+      "source": "《史记·吕不韦列传》",
+      "disputed": false,
+      "tags": [
+        "经济",
+        "战国",
+        "吕不韦",
+        "子楚",
+        "邯郸"
+      ]
+    },
+    {
+      "id": "jingke-ciqin--227",
+      "dynasty": "东周",
+      "regime": [
+        "dongzhou",
+        "yan",
+        "qin"
+      ],
+      "period": "战国",
+      "year": -227,
+      "era_name": "",
+      "title": "荆轲刺秦王",
+      "subtitle": "图穷匕见，刺秦失败",
+      "back": "燕太子丹派荆轲携樊於期首级与督亢地图入秦行刺，图穷匕见，荆轲刺秦王不中被杀，秦随即大举攻燕。",
+      "hook": "风萧萧兮易水寒",
+      "type": "人物",
+      "level": "重要",
+      "people": [
+        "荆轲",
+        "太子丹",
+        "嬴政",
+        "秦舞阳"
+      ],
+      "place": "咸阳",
+      "cause": "秦灭韩破赵，燕国危在旦夕",
+      "consequence": "行刺失败，秦加速灭燕统一进程",
+      "question": "荆轲刺秦王时献上的地图里藏着什么？",
+      "source": "《史记·刺客列传》",
+      "disputed": false,
+      "tags": [
+        "人物",
+        "重要",
+        "荆轲",
+        "太子丹",
+        "嬴政",
+        "秦舞阳",
+        "咸阳"
+      ]
+    }
+  ]
+}

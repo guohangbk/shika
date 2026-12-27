@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+<title>史卡</title>
+<style>
+  :root{
+    --paper:#f3ead6; --surface:#fbf6e9; --ink:#2b2118; --ink-2:#5c4c38; --ink-3:#8a775c;
+    --seal:#b03a2a; --seal-dark:#8e2c20; --line:rgba(43,33,24,.16);
+    --shadow:0 8px 24px rgba(43,33,24,.12);
+    --serif:"Noto Serif SC","Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
+    --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);color:var(--ink);line-height:1.6;background:var(--paper);
+    font-variant-numeric:tabular-nums;line-break:strict;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  button,input{min-height:36px}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .flip-inner{transition:none}
+  }
+  .wrap{max-width:1040px;margin:0 auto;padding:0 24px 64px}
+  button{font-family:inherit;color:inherit}
+  button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+
+  header{padding:48px 0 8px}
+  .brand{display:flex;align-items:center;gap:16px}
+  .brand-seal{width:52px;height:52px;background:var(--seal);color:#fdf3e3;border-radius:8px;flex:none;
+    font-family:var(--serif);font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  h1{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1.1}
+  .tagline{color:var(--ink-2);font-size:16px;margin-top:12px}
+  nav{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  nav a{color:var(--ink-2);text-decoration:none;font-size:14px;padding:8px 0}
+  nav a:hover{color:var(--seal-dark)}
+
+  section{margin-top:64px}
+  h2{font-family:var(--serif);font-size:24px;font-weight:700;margin-bottom:24px;text-wrap:balance}
+
+  /* 入口 */
+  .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .entry{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    padding:20px;cursor:pointer;min-width:0;transition:border-color .15s ease-out}
+  .entry:hover{border-color:var(--seal)}
+  .entry .k{display:block;font-size:13px;color:var(--ink-3)}
+  .entry .v{display:block;font-family:var(--serif);font-size:32px;font-weight:700;margin-top:8px;line-height:1.2}
+  .entry .v small{font-size:15px;font-weight:400;color:var(--ink-2);margin-left:8px}
+  .entry .go{display:block;margin-top:16px;font-size:14px;color:var(--seal-dark)}
+
+  /* 年份 */
+  .year-form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .year-form input{font-family:var(--serif);font-size:20px;width:132px;padding:8px 12px;text-align:center;
+    border:1px solid var(--line);border-radius:8px;background:#fffdf6;color:var(--ink)}
+  .btn{font-size:15px;padding:10px 20px;border:none;border-radius:8px;cursor:pointer;
+    background:var(--seal);color:#fdf3e3;transition:background .15s ease-out}
+  .btn:hover{background:var(--seal-dark)}
+  .chip{font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;
+    cursor:pointer;color:var(--ink-2)}
+  .chip:hover{border-color:var(--seal);color:var(--seal-dark)}
+  .year-result{margin-top:24px}
+  .regimes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+  .regime{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    padding:20px;cursor:pointer;min-width:0;transition:border-color .15s ease-out}
+  .regime:hover{border-color:var(--seal)}
+  .regime .r-tag{font-size:12px;color:var(--ink-3)}
+  .regime.main .r-tag{color:var(--seal)}
+  .regime h4{font-family:var(--serif);font-size:28px;font-weight:700;margin:4px 0 8px;line-height:1.2}
+  .regime.side h4{font-size:22px}
+  .regime p{font-size:14px;color:var(--ink-2)}
+  .near{margin-top:32px}
+  .near h4{font-size:13px;font-weight:400;color:var(--ink-3);margin-bottom:12px}
+  .near-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .mini{text-align:left;background:transparent;border:none;border-top:2px solid var(--line);
+    padding:12px 0 0;cursor:pointer;min-width:0;transition:border-color .15s ease-out}
+  .mini:hover{border-top-color:var(--seal)}
+  .mini .y{font-family:var(--serif);font-size:15px;color:var(--seal-dark)}
+  .mini .t{display:block;font-family:var(--serif);font-size:18px;font-weight:700;margin:2px 0 4px}
+  .mini p{font-size:13px;color:var(--ink-2)}
+  .year-empty{color:var(--ink-2);font-size:14px}
+
+  /* 泳道 */
+  .dyn-strip{display:flex;flex-wrap:wrap;gap:4px 20px;margin-bottom:32px}
+  .dyn{font-family:var(--serif);font-size:15px;color:var(--ink-3)}
+  .dyn.on{color:var(--ink);font-weight:700;border-bottom:2px solid var(--seal)}
+  .lane{display:grid;grid-template-columns:56px 1fr;align-items:center;gap:12px;margin-bottom:12px}
+  .lane-name{font-family:var(--serif);font-size:15px;text-align:right}
+  .track{position:relative;height:32px;background:rgba(43,33,24,.07);border-radius:6px}
+  .bar{position:absolute;top:4px;bottom:4px;border-radius:4px;display:flex;align-items:center;
+    padding:0 10px;font-size:12px;color:#fdf6e3;white-space:nowrap;overflow:hidden}
+  .bar.song{background:#3f6b5c}.bar.song2{background:#5d8a7a}
+  .bar.liao{background:#6d543a}.bar.xixia{background:#7d5f3a}.bar.jin{background:#5d434c}
+  .marker{position:absolute;top:-6px;bottom:-6px;width:2px;background:var(--seal);z-index:2}
+  .marker span{position:absolute;top:-24px;left:50%;transform:translateX(-50%);font-size:12px;
+    color:var(--seal);font-weight:700;white-space:nowrap}
+  .axis{display:grid;grid-template-columns:56px 1fr;gap:12px}
+  .axis-scale{position:relative;height:20px;font-size:12px;color:var(--ink-3)}
+  .axis-scale span{position:absolute;transform:translateX(-50%)}
+
+  /* 卡片 */
+  .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .cards>div{min-width:0}
+  .flip{display:block;width:100%;min-width:0;perspective:1200px;height:400px;cursor:pointer;
+    background:none;border:none;padding:0;text-align:left}
+  .flip-inner{display:block;position:relative;width:100%;height:100%;
+    transition:transform .55s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+  .flip.flipped .flip-inner{transform:rotateY(180deg)}
+  .face{position:absolute;inset:0;border-radius:16px;padding:24px;backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--shadow)}
+  .face.back{transform:rotateY(180deg)}
+  .face .frame{position:absolute;inset:10px;border:1px solid currentColor;opacity:.3;border-radius:10px;pointer-events:none}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start}
+  .card-dyn{font-family:var(--serif);font-size:16px}
+  .seal{width:40px;height:40px;border-radius:6px;display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:21px;font-weight:700;flex:none}
+  .card-year{font-family:var(--serif);font-size:32px;font-weight:700;margin-top:32px;line-height:1.15}
+  .card-era{font-size:14px;opacity:.75;margin-top:4px}
+  .card-title{font-family:var(--serif);font-size:30px;font-weight:700;margin-top:16px;line-height:1.3;text-wrap:balance}
+  .card-sub{font-size:15px;margin-top:12px;opacity:.88}
+  .tags{margin-top:auto;display:flex;gap:16px;font-size:13px;opacity:.75}
+  .back h4{font-family:var(--serif);font-size:21px;font-weight:700;margin:20px 0 12px}
+  .back p{font-size:15px;line-height:1.75}
+  .hook{margin-top:20px;padding-left:12px;border-left:2px solid currentColor;
+    font-family:var(--serif);font-size:15px}
+  .src{margin-top:auto;font-size:12px;opacity:.65}
+  .theme-qin .face{background:#1d1913;color:#e8d9ae}
+  .theme-qin .seal{background:#c9a227;color:#1c180f}
+  .theme-song .face{background:#dfe9dc;color:#2e4a3e}
+  .theme-song .seal{background:#b03a2a;color:#fdf3e3}
+  .theme-ming .face{background:#8e2c20;color:#f7e8c8}
+  .theme-ming .seal{background:#f7e8c8;color:#8e2c20}
+  .theme-liao .face{background:#3a2d1e;color:#ecd9b8}
+  .theme-liao .seal{background:#b03a2a;color:#fdf3e3}
+  .theme-xixia .face{background:#6b5129;color:#f7ecd2}
+  .theme-xixia .seal{background:#f7ecd2;color:#6b5129}
+
+  /* 通用卡片页 */
+  .ctx{margin-bottom:28px}
+  .ctx-entry{font-size:13px;color:var(--ink-3)}
+  .ctx-title{font-family:var(--serif);font-size:28px;font-weight:700;margin-top:4px;line-height:1.25}
+  .ctx-title .era{font-size:16px;font-weight:400;color:var(--ink-2);margin-left:12px}
+  .ctx-title .yr{font-size:16px;font-weight:400;color:var(--ink-3);margin-left:12px}
+  .dim-demo{display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:start}
+  .dim-btns{display:flex;flex-direction:column}
+  .dim-btn{text-align:left;cursor:pointer;border:none;border-left:2px solid var(--line);
+    background:none;padding:12px 16px;font-family:var(--serif);font-size:17px;color:var(--ink-2);
+    transition:color .15s ease-out,border-color .15s ease-out}
+  .dim-btn:hover{color:var(--ink)}
+  .dim-btn.on{border-left-color:var(--seal);color:var(--seal-dark);font-weight:700}
+  .dim-card-wrap{max-width:400px;width:100%}
+
+  footer{margin-top:72px;border-top:1px solid var(--line);padding-top:20px;
+    display:flex;align-items:center;gap:12px;color:var(--ink-3);font-size:12px}
+  footer .f-seal{width:28px;height:28px;background:var(--seal);color:#fdf3e3;border-radius:5px;flex:none;
+    display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:700;font-size:14px}
+  footer a{color:var(--ink-3)}
+
+  @media (max-width:820px){
+    .wrap{padding:0 16px 48px}
+    h1{font-size:36px}
+    section{margin-top:48px}
+    .flow,.cards,.near-cards{grid-template-columns:1fr}
+    .regimes{grid-template-columns:1fr}
+    .flip{height:380px;max-width:400px;margin:0 auto}
+    .dim-demo{grid-template-columns:1fr;gap:24px}
+    .dim-btns{flex-direction:row;flex-wrap:wrap}
+    .dim-btn{border-left:none;border-bottom:2px solid var(--line);padding:8px 12px}
+    .dim-btn.on{border-bottom-color:var(--seal)}
+    .dim-card-wrap{margin:0 auto}
+    .lane,.axis{grid-template-columns:44px 1fr}
+    .axis-scale .a1127{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand"><div class="brand-seal">史</div><h1>史卡</h1></div>
+  <p class="tagline">一张卡，一个大节点</p>
+  <nav>
+    <a href="#structure">入口</a><a href="#year1100">年份</a><a href="#lanes">朝代</a>
+    <a href="#cards">样卡</a><a href="#cardpage">卡片页</a>
+  </nav>
+</header>
+
+<section id="structure">
+  <h2>从哪进都行</h2>
+  <div class="flow">
+    <button class="entry" data-goto data-card="huizong" data-ctx="北宋|元符三年|1100" data-entry="年份" data-dim="event">
+      <span class="k">年份</span>
+      <span class="v">1100</span>
+      <span class="go">徽宗即位 →</span>
+    </button>
+    <button class="entry" data-goto data-card="wanganshi" data-ctx="北宋|熙宁二年|1069" data-entry="朝代" data-dim="event">
+      <span class="k">朝代</span>
+      <span class="v">宋</span>
+      <span class="go">王安石变法 →</span>
+    </button>
+    <button class="entry" data-goto data-card="beijing" data-ctx="明|正统十四年|1449" data-entry="搜索" data-dim="person">
+      <span class="k">搜索</span>
+      <span class="v">于谦</span>
+      <span class="go">北京保卫战 →</span>
+    </button>
+  </div>
+</section>
+
+<section id="year1100">
+  <h2>这一年是谁的天下</h2>
+  <form class="year-form" id="yearForm">
+    <input id="yearInput" type="text" inputmode="numeric" value="1100" aria-label="年份">
+    <button class="btn" type="submit">查</button>
+    <button class="chip" type="button" data-year="1100">1100</button>
+    <button class="chip" type="button" data-year="1449">1449</button>
+    <button class="chip" type="button" data-year="1069">1069</button>
+    <button class="chip" type="button" data-year="-221">前221</button>
+  </form>
+  <div class="year-result" id="yearResult"></div>
+</section>
+
+<section id="lanes">
+  <h2>宋</h2>
+  <div class="dyn-strip">
+    <span class="dyn">夏</span><span class="dyn">商</span><span class="dyn">西周</span><span class="dyn">东周</span>
+    <span class="dyn">秦</span><span class="dyn">汉</span><span class="dyn">三国</span><span class="dyn">晋</span>
+    <span class="dyn">南北朝</span><span class="dyn">隋</span><span class="dyn">唐</span><span class="dyn">五代十国</span>
+    <span class="dyn on">宋</span><span class="dyn">元</span><span class="dyn">明</span><span class="dyn">清</span><span class="dyn">民国</span>
+  </div>
+  <div class="lane"><div class="lane-name">主线</div>
+    <div class="track">
+      <div class="bar song" style="left:0;width:52.4%">北宋 960–1127</div>
+      <div class="bar song2" style="left:52.4%;width:47.6%">南宋 1127–1279</div>
+      <div class="marker" style="left:43.9%"><span>1100</span></div>
+    </div></div>
+  <div class="lane"><div class="lane-name">辽</div>
+    <div class="track"><div class="bar liao" style="left:0;width:51.7%">907–1125</div>
+      <div class="marker" style="left:43.9%"></div></div></div>
+  <div class="lane"><div class="lane-name">西夏</div>
+    <div class="track"><div class="bar xixia" style="left:24.5%;width:59.2%">1038–1227</div>
+      <div class="marker" style="left:43.9%"></div></div></div>
+  <div class="lane"><div class="lane-name">金</div>
+    <div class="track"><div class="bar jin" style="left:48.6%;width:37.3%">1115–1234</div>
+      <div class="marker" style="left:43.9%"></div></div></div>
+  <div class="axis"><div></div><div class="axis-scale">
+    <span style="left:0">960</span><span style="left:43.9%">1100</span>
+    <span class="a1127" style="left:52.4%">1127</span><span style="left:100%">1279</span></div></div>
+</section>
+
+<section id="cards">
+  <h2>秦　宋　明</h2>
+  <div class="cards">
+    <div>
+      <button class="flip theme-qin" aria-pressed="false" aria-label="秦统一天下">
+        <span class="flip-inner">
+          <span class="face front"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn">秦</span><span class="seal">秦</span></span>
+            <span class="card-year">前221年</span>
+            <span class="card-era">始皇二十六年</span>
+            <span class="card-title">秦统一天下</span>
+            <span class="card-sub">六国归一，第一个大一统帝国。</span>
+            <span class="tags"><span>制度</span><span>核心</span></span>
+          </span>
+          <span class="face back"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn">秦</span><span class="seal">秦</span></span>
+            <h4>秦统一天下</h4>
+            <p>秦王嬴政先后灭韩、赵、魏、楚、燕、齐，前221年完成统一，称始皇帝。行郡县、书同文、车同轨、统一度量衡，中央集权帝国自此奠基。</p>
+            <span class="hook">221，六国归一。</span>
+            <span class="src">嬴政　李斯　咸阳</span>
+          </span>
+        </span>
+      </button>
+    </div>
+    <div>
+      <button class="flip theme-song" aria-pressed="false" aria-label="王安石变法">
+        <span class="flip-inner">
+          <span class="face front"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn">北宋</span><span class="seal">宋</span></span>
+            <span class="card-year">1069年</span>
+            <span class="card-era">熙宁二年</span>
+            <span class="card-title">王安石变法</span>
+            <span class="card-sub">想富国强兵，却吵了几十年。</span>
+            <span class="tags"><span>制度</span><span>核心</span></span>
+          </span>
+          <span class="face back"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn">北宋</span><span class="seal">宋</span></span>
+            <h4>王安石变法</h4>
+            <p>宋神宗起用王安石，熙宁二年起推青苗、募役、市易、保甲等新法，意在富国强兵。新法增了国库，却因执行扰民与党争，最终随神宗去世被废。</p>
+            <span class="hook">熙宁变法，富国先富库。</span>
+            <span class="src">王安石　宋神宗　司马光　汴京</span>
+          </span>
+        </span>
+      </button>
+    </div>
+    <div>
+      <button class="flip theme-ming" aria-pressed="false" aria-label="北京保卫战">
+        <span class="flip-inner">
+          <span class="face front"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn">明</span><span class="seal">明</span></span>
+            <span class="card-year">1449年</span>
+            <span class="card-era">正统十四年</span>
+            <span class="card-title">北京保卫战</span>
+            <span class="card-sub">皇帝被俘，京城靠一位兵部侍郎守住。</span>
+            <span class="tags"><span>战争</span><span>核心</span></span>
+          </span>
+          <span class="face back"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn">明</span><span class="seal">明</span></span>
+            <h4>北京保卫战</h4>
+            <p>土木堡之变英宗被俘，瓦剌兵临北京。于谦力排南迁，拥立景泰帝，列兵九门击退也先，保住京师与明朝社稷。</p>
+            <span class="hook">1449，于谦守九门。</span>
+            <span class="src">于谦　景泰帝　也先　北京</span>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="cardpage">
+  <div class="ctx" id="ctxBar">
+    <div class="ctx-entry" id="ctxEntry">年份</div>
+    <div class="ctx-title" id="ctxTitle">北宋<span class="era">元符三年</span><span class="yr">1100</span></div>
+  </div>
+  <div class="dim-demo">
+    <div class="dim-btns" id="dimBtns">
+      <button class="dim-btn on" data-dim="event">大事记</button>
+      <button class="dim-btn" data-dim="year">年份</button>
+      <button class="dim-btn" data-dim="quiz">考题</button>
+      <button class="dim-btn" data-dim="person">人物</button>
+      <button class="dim-btn" data-dim="cause">因果</button>
+    </div>
+    <div class="dim-card-wrap">
+      <button class="flip theme-song" id="dimCard" aria-pressed="false" aria-label="卡片">
+        <span class="flip-inner">
+          <span class="face front"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn" id="dimDyn">北宋</span><span class="seal" id="dimSeal">宋</span></span>
+            <span class="card-year" id="dimFrontTop">1100年</span>
+            <span class="card-era" id="dimFrontEra">元符三年</span>
+            <span class="card-title" id="dimFrontTitle">徽宗即位</span>
+            <span class="card-sub" id="dimFrontSub">哲宗病逝，端王赵佶继位。</span>
+            <span class="tags"><span id="dimTag">人物</span><span>核心</span></span>
+          </span>
+          <span class="face back"><span class="frame"></span>
+            <span class="card-top"><span class="card-dyn" id="dimBackDyn">北宋</span><span class="seal" id="dimSealBack">宋</span></span>
+            <h4 id="dimBackTitle">徽宗即位</h4>
+            <p id="dimBackText"></p>
+            <span class="hook" id="dimHook"></span>
+          </span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="f-seal">史</span>
+  <span>史卡样张　界面方法参考 <a href="https://github.com/heydamir/unslop">unslop</a> by Damir Sokolovsky，CC BY 4.0</span>
+</footer>
+
+</div>
+<script>
+(function(){
+  "use strict";
+  /* ---- 翻面 ---- */
+  document.querySelectorAll(".flip").forEach(function(card){
+    card.addEventListener("click",function(){
+      card.classList.toggle("flipped");
+      card.setAttribute("aria-pressed",card.classList.contains("flipped")?"true":"false");
+    });
+  });
+
+  /* ---- 通用卡片页 ---- */
+  function C(theme,seal,dyn,year,era,title,sub,tag,back,hook,person,quiz,cause){
+    return {theme:theme,seal:seal,dyn:dyn,year:year,era:era,title:title,sub:sub,tag:tag,
+      back:back,hook:hook,person:person,quiz:quiz,cause:cause};
+  }
+  var CARDS={
+    huizong:C("theme-song","宋","北宋","1100年","元符三年","徽宗即位",
+      "哲宗病逝，端王赵佶继位，北宋进入徽宗时代。","人物",
+      "1100年正月，宋哲宗病逝无子，端王赵佶被立为帝，是为徽宗。徽宗好书画、兴花石纲，朝政渐坏，二十六年后靖康之变北宋亡。",
+      "1100，徽宗登场。",
+      {name:"宋徽宗赵佶",meta:"1082–1135",sub:"瘦金体书法家，也是亡国之君。",bio:"哲宗之弟，1100年即位。艺术造诣极高，创瘦金体；重用蔡京、童贯，联金灭辽反招金兵南下，1127年靖康之变被俘北去。"},
+      {q:"1100年即位的北宋皇帝是谁？",a:"宋徽宗赵佶"},
+      {q:"徽宗为何能即位？",back:"因：哲宗英年病逝且无子，太后与宰相议立端王赵佶。果：徽宗重文轻武、奢靡误国，北宋由盛转衰，终至靖康之变。"}),
+    liao1100:C("theme-liao","辽","辽","1100年","寿昌六年","辽道宗耶律洪基",
+      "在位四十余年的辽帝，辽朝由盛转衰的转折点。","人物",
+      "耶律洪基1055年即位，1100年为寿昌六年。他崇佛、重用耶律乙辛，太子耶律濬被废杀，辽政渐衰；1101年道宗崩，天祚帝即位。",
+      "寿昌六年，辽已近黄昏。",
+      {name:"辽道宗耶律洪基",meta:"1032–1101",sub:"辽朝第八位皇帝，在位46年。",bio:"1055年即位，尊儒崇佛。晚年宠信耶律乙辛，太子被诬废杀，朝政腐败；1101年崩于混同江行宫，孙天祚帝继位，辽走向灭亡。"},
+      {q:"1100年辽朝皇帝是谁？",a:"辽道宗耶律洪基"},
+      {q:"辽朝为何在道宗晚年转衰？",back:"因：道宗宠信奸臣耶律乙辛，太子被废杀，皇族内斗、吏治腐败。果：天祚帝即位后无力回天，1125年辽被金灭。"}),
+    xixia1100:C("theme-xixia","夏","西夏","1100年","永安三年","夏崇宗李乾顺",
+      "幼年即位、刚亲政不久的西夏君主。","人物",
+      "李乾顺1086年幼年即位，母梁太后摄政。1099年梁太后死，乾顺亲政；1100年永安三年，他整顿内政、联辽抗宋，西夏迎来中兴。",
+      "永安三年，崇宗亲政。",
+      {name:"夏崇宗李乾顺",meta:"1083–1139",sub:"西夏在位最久的皇帝。",bio:"三岁即位，梁太后摄政十余年。1099年亲政后整军经武、发展文教，在位54年，西夏国力回升；1139年崩，子仁宗继位。"},
+      {q:"1100年西夏皇帝是谁？",a:"夏崇宗李乾顺"},
+      {q:"李乾顺为何到1100年才真正掌权？",back:"因：他幼年即位，母梁太后长期摄政并专权。果：1099年梁太后死后亲政，西夏政局稳定、国力中兴。"}),
+    beijing:C("theme-ming","明","明","1449年","正统十四年","北京保卫战",
+      "皇帝被俘，京城靠一位兵部侍郎守住。","战争",
+      "土木堡之变英宗被俘，瓦剌兵临北京。于谦力排南迁，拥立景泰帝，列兵九门击退也先，保住京师与明朝社稷。",
+      "1449，于谦守九门。",
+      {name:"于谦",meta:"1398–1457",sub:"力挽狂澜的兵部尚书，《石灰吟》作者。",bio:"永乐十九年进士。1449年土木堡之变后拥立景泰帝，主持北京保卫战击退瓦剌；1457年夺门之变后被英宗处死。"},
+      {q:"谁主持了北京保卫战？",a:"于谦"},
+      {q:"瓦剌为何打到北京城下？",back:"因：英宗听信王振仓促亲征，土木堡全军覆没被俘，京师空虚。果：也先挟帝南下，于谦拥立景泰帝死守，瓦剌无功而返。"}),
+    wanganshi:C("theme-song","宋","北宋","1069年","熙宁二年","王安石变法",
+      "想富国强兵，却吵了几十年。","制度",
+      "宋神宗起用王安石，熙宁二年起推青苗、募役、市易、保甲等新法，意在富国强兵。新法增了国库，却因执行扰民与党争，最终随神宗去世被废。",
+      "熙宁变法，富国先富库。",
+      {name:"王安石",meta:"1021–1086",sub:"唐宋八大家之一，熙宁变法主持者。",bio:"1069年拜参知政事主持变法，推青苗、募役、市易等新法；两次罢相，1086年卒于江宁。新法得失，争论至今。"},
+      {q:"1069年主持变法的北宋宰相是谁？",a:"王安石"},
+      {q:"北宋为何要变法？",back:"因：积贫积弱，冗官冗兵冗费，财政入不敷出。果：新法充实国库，却激化党争，神宗死后被司马光全面废除。"}),
+    qin:C("theme-qin","秦","秦","前221年","始皇二十六年","秦统一天下",
+      "六国归一，第一个大一统帝国。","制度",
+      "秦王嬴政先后灭韩、赵、魏、楚、燕、齐，前221年完成统一，称始皇帝。行郡县、书同文、车同轨、统一度量衡，中央集权帝国自此奠基。",
+      "221，六国归一。",
+      {name:"秦始皇嬴政",meta:"前259–前210",sub:"中国第一位皇帝。",bio:"十三岁即秦王位，亲政后十年灭六国，前221年称始皇帝。废分封行郡县，统一文字度量衡；前210年崩于沙丘。"},
+      {q:"中国第一个大一统王朝建立于哪年？",a:"前221年，秦朝"},
+      {q:"秦为何能统一六国？",back:"因：商鞅变法后国力最强，远交近攻逐个击破。果：前221年统一，中央集权与郡县制成为后世两千年基本格局。"}),
+    shaosheng:C("theme-song","宋","北宋","1094年","绍圣元年","绍圣绍述",
+      "哲宗亲政，恢复新法，新旧党争再起。","制度",
+      "1094年哲宗亲政，改元绍圣，起用章惇、蔡京恢复王安石新法，贬逐旧党，追夺司马光等官爵，党争全面升级。",
+      "绍圣绍述，新法回潮。",
+      {name:"宋哲宗赵煦",meta:"1077–1100",sub:"神宗之子，亲政后恢复新法。",bio:"九岁即位，高太后听政废新法；1094年亲政后绍述父志恢复新法，1100年病逝无子，弟徽宗继位。"},
+      {q:"绍圣绍述恢复的是谁的新法？",a:"王安石"},
+      {q:"哲宗为何恢复新法？",back:"因：亲政后不满高太后与旧党压制，要继承神宗遗志。果：新旧党争白热化，朝政在反复中消耗。"}),
+    caijing:C("theme-song","宋","北宋","1102年","崇宁元年","蔡京拜相立党籍碑",
+      "元祐党籍碑立起，党争写进石头里。","制度",
+      "1102年徽宗起用蔡京为相，蔡京以绍述为名打击旧党，立元祐党籍碑，将司马光、苏轼等三百余人列为奸党，党争登峰造极。",
+      "崇宁立碑，党争刻石。",
+      {name:"蔡京",meta:"1047–1126",sub:"徽宗朝权相，四起四落。",bio:"以绍述新法得徽宗信任，1102年拜相立党籍碑，专权二十余年、奢靡误国；靖康前被贬，死于流放途中。"},
+      {q:"元祐党籍碑是谁主持立的？",a:"蔡京"},
+      {q:"蔡京为何立党籍碑？",back:"因：借绍述新法打击政敌、巩固相位。果：旧党被一网打尽，北宋政治生态彻底恶化。"}),
+    tumu:C("theme-ming","明","明","1449年","正统十四年","土木堡之变",
+      "皇帝亲征兵败被俘，明朝最惨的一仗。","战争",
+      "1449年英宗听信宦官王振仓促亲征瓦剌，回师途中困于土木堡，水源被断、明军大溃，王振被杀，英宗被俘，京师精锐尽丧。",
+      "土木堡，帝被俘。",
+      {name:"明英宗朱祁镇",meta:"1427–1464",sub:"被俘又复辟的皇帝。",bio:"九岁即位，宠信王振。1449年亲征被俘，一年后放还幽禁南宫；1457年夺门之变复辟，杀于谦。"},
+      {q:"土木堡之变被俘的皇帝是谁？",a:"明英宗朱祁镇"},
+      {q:"土木堡为何惨败？",back:"因：王振挟帝仓促出征、指挥混乱，回师困守无水之地。果：明军覆没英宗被俘，北京保卫战随之爆发。"}),
+    duomen:C("theme-ming","明","明","1457年","景泰八年","夺门之变",
+      "被俘的皇帝复辟，守城功臣被杀。","人物",
+      "1457年景泰帝病重，石亨、徐有贞等迎英宗出南宫复辟，改元天顺。于谦被诬谋逆处死，北京保卫战功臣落得如此下场。",
+      "夺门复辟，于谦蒙冤。",
+      {name:"于谦",meta:"1398–1457",sub:"北京保卫战功臣，复辟后被杀。",bio:"主持北京保卫战保住社稷，1457年夺门之变后被英宗以谋逆罪处死。成化年间平反，谥忠肃。"},
+      {q:"夺门之变后复辟的是哪位皇帝？",a:"明英宗"},
+      {q:"于谦为何被杀？",back:"因：英宗复辟后忌惮其拥立景泰之功，石亨等人构陷谋逆。果：于谦冤死，后世为之平反昭雪。"}),
+    qingli:C("theme-song","宋","北宋","1043年","庆历三年","庆历新政",
+      "范仲淹改革，历时一年余而罢。","制度",
+      "1043年宋仁宗起用范仲淹、富弼推行新政，整顿吏治、裁汰冗官。因触动既得利益遭强烈反对，次年范仲淹被贬，新政夭折。",
+      "庆历新政，先天下忧。",
+      {name:"范仲淹",meta:"989–1052",sub:"先天下之忧而忧。",bio:"北宋名臣，1043年主持庆历新政失败被贬；镇守西北抵御西夏，作《岳阳楼记》传世。"},
+      {q:"庆历新政的主持者是谁？",a:"范仲淹"},
+      {q:"庆历新政为何失败？",back:"因：裁汰冗官触动官僚集团利益，反对声浪压倒仁宗。果：改革夭折，积贫积弱留待王安石再试。"}),
+    yuanyou:C("theme-song","宋","北宋","1086年","元祐元年","元祐更化",
+      "司马光主政，新法被全面废除。","制度",
+      "1085年神宗崩，哲宗幼年即位，高太后听政起用司马光。1086年青苗、募役等新法被逐一废除，史称元祐更化，新旧之争再翻一页。",
+      "元祐更化，新法尽废。",
+      {name:"司马光",meta:"1019–1086",sub:"《资治通鉴》主编，新法头号反对者。",bio:"与王安石政见对立，退居洛阳十五年编《资治通鉴》；1086年拜相废新法，同年病逝。"},
+      {q:"元祐更化废新法的主持者是谁？",a:"司马光"},
+      {q:"新法为何在1086年被废？",back:"因：神宗去世、高太后听政，旧党司马光掌权。果：新法尽废，但财政问题未解，哲宗亲政后又恢复。"}),
+    miehan:C("theme-qin","秦","秦","前230年","始皇十七年","秦灭韩",
+      "灭六国之序幕拉开。","战争",
+      "前230年，秦内史腾率军灭韩，韩王安被俘，韩地设颍川郡。六国之中最弱的韩国第一个倒下，秦统一战争正式开始。",
+      "灭韩开局，六国倒计时。",
+      {name:"韩王安",meta:"？–前226",sub:"韩国末代君主。",bio:"前238年即位，韩国积弱无力抗秦；前230年国灭被俘，迁于陈，后死于故韩遗民叛乱牵连。"},
+      {q:"秦灭六国第一个灭的是哪国？",a:"韩国"},
+      {q:"秦为何先灭韩？",back:"因：韩最弱且地处中原门户，灭韩可打开东进通道。果：十年之内赵、魏、楚、燕、齐相继而亡。"}),
+    shihuang:C("theme-qin","秦","秦","前210年","始皇三十七年","始皇崩于沙丘",
+      "赵高、李斯矫诏，胡亥继位。","人物",
+      "前210年秦始皇东巡途中崩于沙丘。赵高与李斯秘不发丧，矫诏赐死扶苏、立胡亥为二世，秦朝自此加速走向崩溃。",
+      "沙丘一崩，秦命不久。",
+      {name:"秦始皇嬴政",meta:"前259–前210",sub:"统一六国的第一位皇帝。",bio:"前221年统一天下称始皇帝；晚年求仙访药，前210年崩于沙丘平台，遗诏被赵高、李斯篡改。"},
+      {q:"秦始皇死于何地？",a:"沙丘"},
+      {q:"始皇之死为何加速秦亡？",back:"因：赵高矫诏立胡亥、杀扶苏蒙恬，朝政被宦官把持。果：暴政加剧，陈胜吴广起义，秦二世而亡。"}),
+    xixia1069:C("theme-xixia","夏","西夏","1069年","乾道二年","夏惠宗李秉常",
+      "幼主在位，梁太后摄政的西夏。","人物",
+      "李秉常1067年幼年即位，母梁太后摄政。1069年乾道二年，西夏与北宋时战时和，宋神宗正谋划变法图强、收复河湟。",
+      "乾道二年，夏有幼主。",
+      {name:"夏惠宗李秉常",meta:"1061–1086",sub:"七岁即位的西夏皇帝。",bio:"1067年即位，梁太后摄政。亲政后想行汉礼被母囚禁，1086年忧愤而死，子乾顺继位。"},
+      {q:"1069年西夏皇帝是谁？",a:"夏惠宗李秉常"},
+      {q:"西夏为何与宋时战时和？",back:"因：西夏据河西走廊，宋夏边境争夺不休。果：双方多次大战后议和，岁币换和平成常态。"}),
+    xiongnu:C("theme-liao","匈","匈奴","前221年","头曼单于在位","匈奴头曼单于",
+      "秦统一之时，北方草原的强邻。","人物",
+      "前221年秦统一天下时，匈奴头曼单于据漠北。秦始皇随后派蒙恬北击匈奴、修筑长城，农耕帝国与草原势力的对峙自此成为主线。",
+      "秦统天下，匈奴在北。",
+      {name:"头曼单于",meta:"？–前209",sub:"冒顿单于之父。",bio:"匈奴单于，秦统一时避蒙恬锋芒北徙；前209年被子冒顿射杀，匈奴在冒顿手里空前强大。"},
+      {q:"秦统一时匈奴单于是谁？",a:"头曼单于"},
+      {q:"秦为何修长城？",back:"因：匈奴屡屡南下劫掠边郡。果：蒙恬北击、长城连缀，边防体系影响后世两千年。"}),
+    nanyue:C("theme-qin","秦","秦","前214年","始皇三十三年","秦平岭南",
+      "岭南纳入版图，设桂林、南海、象郡。","战争",
+      "前221年统一时岭南尚在版图外。前214年秦军平定岭南，设桂林、南海、象郡，徙民戍边，今两广越南北部自此归入中原王朝。",
+      "平岭南，三郡立。",
+      {name:"赵佗",meta:"前240–前137",sub:"秦将，后为南越武帝。",bio:"随秦军南征岭南，任南海郡龙川令；秦亡后据岭南建南越国，汉初受封南越王，活了一百多岁。"},
+      {q:"秦在岭南设了哪三郡？",a:"桂林、南海、象郡"},
+      {q:"岭南为何晚于六国纳入秦版图？",back:"因：五岭阻隔、瘴疠横行，首征受挫。果：凿灵渠通粮道后平定，岭南自此与中原一体。"}),
+    dadan:C("theme-liao","鞑","鞑靼","1449年","脱脱不花在位","鞑靼与瓦剌争雄",
+      "蒙古高原上，瓦剌与鞑靼两部争雄。","人物",
+      "1449年蒙古高原由鞑靼大汗脱脱不花名义统领，瓦剌也先握实权。也先挟英宗南下时，脱脱不花按兵不动，两部矛盾日深。",
+      "鞑靼有汗，瓦剌有兵。",
+      {name:"脱脱不花",meta:"1416–1452",sub:"鞑靼大汗，也先的傀儡。",bio:"1433年被瓦剌拥立为汗，实权在也先。1451年与也先决裂，次年兵败被杀，也先自立为汗。"},
+      {q:"1449年鞑靼大汗是谁？",a:"脱脱不花"},
+      {q:"鞑靼与瓦剌是什么关系？",back:"因：北元分裂后蒙古高原分化为鞑靼、瓦剌等部。果：两部争雄内耗，明朝北边压力时紧时松。"}),
+    waci:C("theme-liao","瓦","瓦剌","1449年","也先掌权","也先挟帝南下",
+      "俘虏了明朝皇帝，兵临北京城下。","战争",
+      "1449年瓦剌首领也先在土木堡俘虏明英宗，挟帝南下攻北京。于谦拥立景泰帝死守，也先攻城不克、挟帝无用，次年将英宗放还。",
+      "也先挟帝，北京不降。",
+      {name:"也先",meta:"？–1455",sub:"瓦剌首领，土木堡之变的赢家。",bio:"统一瓦剌后南侵，1449年俘英宗；攻北京不克后放还英宗，后自立为汗，1455年被部下所杀。"},
+      {q:"土木堡俘虏英宗的瓦剌首领是谁？",a:"也先"},
+      {q:"也先为何放还英宗？",back:"因：明朝已立景泰帝，英宗奇货可居变滞销货，议和无利可图。果：英宗回京被幽禁，八年后夺门复辟。"} )
+  };
+  var curCard=CARDS.huizong, curDim="event";
+  var dimCard=document.getElementById("dimCard");
+  function setDim(key){
+    curDim=key; var c=curCard, v;
+    if(key==="year") v={top:c.year,era:c.era,title:"这一年发生了什么",sub:"",tag:"年份",
+      bt:c.title,back:c.back};
+    else if(key==="quiz") v={top:c.year,era:c.era,title:c.quiz.q,sub:c.sub,tag:"考题",
+      bt:c.quiz.a,back:c.back};
+    else if(key==="person") v={top:c.person.name,era:c.person.meta,title:c.person.sub,sub:"",tag:"人物",
+      bt:c.person.name,back:c.person.bio};
+    else if(key==="cause") v={top:c.year,era:c.era,title:c.cause.q,sub:"",tag:"因果",
+      bt:c.title,back:c.cause.back};
+    else v={top:c.year,era:c.era,title:c.title,sub:c.sub,tag:c.tag,
+      bt:c.title,back:c.back};
+    dimCard.classList.remove("flipped");
+    dimCard.setAttribute("aria-pressed","false");
+    document.getElementById("dimDyn").textContent=c.dyn;
+    document.getElementById("dimFrontTop").textContent=v.top;
+    document.getElementById("dimFrontEra").textContent=v.era;
+    document.getElementById("dimFrontTitle").textContent=v.title;
+    document.getElementById("dimFrontSub").textContent=v.sub;
+    document.getElementById("dimTag").textContent=v.tag;
+    document.getElementById("dimBackTitle").textContent=v.bt;
+    document.getElementById("dimBackText").textContent=v.back;
+    document.getElementById("dimHook").textContent=c.hook;
+    document.querySelectorAll(".dim-btn").forEach(function(b){
+      b.classList.toggle("on",b.getAttribute("data-dim")===key);
+    });
+  }
+  function goCard(cardKey,ctx,entry,dim){
+    var c=CARDS[cardKey]; if(!c) return;
+    curCard=c;
+    dimCard.className="flip "+c.theme;
+    dimCard.id="dimCard";
+    document.getElementById("dimSeal").textContent=c.seal;
+    document.getElementById("dimSealBack").textContent=c.seal;
+    document.getElementById("dimBackDyn").textContent=c.dyn;
+    var parts=ctx.split("|");
+    document.getElementById("ctxTitle").innerHTML=parts[0]
+      +(parts[1]?'<span class="era">'+parts[1]+'</span>':"")
+      +(parts[2]?'<span class="yr">'+parts[2]+'</span>':"");
+    document.getElementById("ctxEntry").textContent=entry;
+    setDim(dim||curDim);
+    var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    document.getElementById("cardpage").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"});
+  }
+  document.querySelectorAll(".dim-btn").forEach(function(b){
+    b.addEventListener("click",function(){ setDim(b.getAttribute("data-dim")); });
+  });
+  document.querySelectorAll("[data-goto]").forEach(function(b){
+    b.addEventListener("click",function(){
+      goCard(b.getAttribute("data-card"),b.getAttribute("data-ctx"),
+             b.getAttribute("data-entry"),b.getAttribute("data-dim"));
+    });
+  });
+
+  /* ---- 年份 ---- */
+  var YEAR_DATA={
+    "1100":{label:"1100",regimes:[
+      {tag:"主线",name:"北宋",desc:"元符三年。哲宗正月病逝，徽宗赵佶即位。",main:true,card:"huizong",ctx:"北宋|元符三年|1100"},
+      {tag:"同期",name:"辽",desc:"寿昌六年，辽道宗耶律洪基在位。",card:"liao1100",ctx:"辽|寿昌六年|1100"},
+      {tag:"同期",name:"西夏",desc:"永安三年，夏崇宗李乾顺在位。",card:"xixia1100",ctx:"西夏|永安三年|1100"}],
+      near:[{y:"1094",t:"绍圣绍述",p:"哲宗亲政，恢复新法，新旧党争再起。",card:"shaosheng",ctx:"北宋|绍圣元年|1094"},
+            {y:"1100",t:"徽宗即位",p:"端王赵佶继位，北宋进入徽宗时代。",card:"huizong",ctx:"北宋|元符三年|1100"},
+            {y:"1102",t:"蔡京拜相立党籍碑",p:"崇宁元年，立元祐党籍碑，党争白热化。",card:"caijing",ctx:"北宋|崇宁元年|1102"}]},
+    "1449":{label:"1449",regimes:[
+      {tag:"主线",name:"明",desc:"正统十四年。土木堡之变，英宗被俘，景泰帝即位。",main:true,card:"beijing",ctx:"明|正统十四年|1449"},
+      {tag:"同期",name:"瓦剌",desc:"也先挟英宗南下，兵临北京城下。",card:"waci",ctx:"瓦剌|1449年"},
+      {tag:"同期",name:"鞑靼",desc:"蒙古高原另一部，与瓦剌争雄。",card:"dadan",ctx:"鞑靼|1449年"}],
+      near:[{y:"1449",t:"土木堡之变",p:"英宗亲征兵败被俘，京师精锐尽丧。",card:"tumu",ctx:"明|正统十四年|1449"},
+            {y:"1449",t:"北京保卫战",p:"于谦列兵九门，击退也先。",card:"beijing",ctx:"明|正统十四年|1449"},
+            {y:"1457",t:"夺门之变",p:"英宗复辟，于谦被害。",card:"duomen",ctx:"明|景泰八年|1457"}]},
+    "1069":{label:"1069",regimes:[
+      {tag:"主线",name:"北宋",desc:"熙宁二年，宋神宗起用王安石变法。",main:true,card:"wanganshi",ctx:"北宋|熙宁二年|1069"},
+      {tag:"同期",name:"辽",desc:"咸雍五年，辽道宗在位。",card:"liao1100",ctx:"辽|咸雍五年|1069"},
+      {tag:"同期",name:"西夏",desc:"乾道二年，夏惠宗在位。",card:"xixia1069",ctx:"西夏|乾道二年|1069"}],
+      near:[{y:"1043",t:"庆历新政",p:"范仲淹改革，历时一年余而罢。",card:"qingli",ctx:"北宋|庆历三年|1043"},
+            {y:"1069",t:"王安石变法",p:"青苗、募役、市易等新法陆续颁行。",card:"wanganshi",ctx:"北宋|熙宁二年|1069"},
+            {y:"1086",t:"元祐更化",p:"司马光主政，新法被全面废除。",card:"yuanyou",ctx:"北宋|元祐元年|1086"}]},
+    "-221":{label:"前221",regimes:[
+      {tag:"主线",name:"秦",desc:"始皇二十六年，灭齐完成统一，称始皇帝。",main:true,card:"qin",ctx:"秦|始皇二十六年|前221"},
+      {tag:"同期",name:"匈奴",desc:"北方草原势力，头曼单于在位。",card:"xiongnu",ctx:"匈奴|前221年"},
+      {tag:"同期",name:"南越诸部",desc:"岭南尚未纳入版图，前214年设郡。",card:"nanyue",ctx:"岭南|前214设郡"}],
+      near:[{y:"前230",t:"秦灭韩",p:"灭六国之序幕拉开。",card:"miehan",ctx:"秦|始皇十七年|前230"},
+            {y:"前221",t:"秦统一天下",p:"行郡县，书同文，车同轨。",card:"qin",ctx:"秦|始皇二十六年|前221"},
+            {y:"前210",t:"始皇崩于沙丘",p:"赵高、李斯矫诏，胡亥继位。",card:"shihuang",ctx:"秦|始皇三十七年|前210"}]}
+  };
+  var result=document.getElementById("yearResult");
+  function renderYear(key){
+    var d=YEAR_DATA[key];
+    if(!d){
+      result.innerHTML='<p class="year-empty">样张只有 1100、1449、1069、前221 四个年份</p>';
+      return;
+    }
+    var html='<div class="regimes">';
+    d.regimes.forEach(function(r){
+      html+='<button type="button" class="regime'+(r.main?" main":" side")+'" data-card="'+r.card+'" data-ctx="'+r.ctx+'" data-entry="年份">'
+        +'<span class="r-tag">'+r.tag+'</span><h4>'+r.name+'</h4><p>'+r.desc+'</p>'
+        +'</button>';
+    });
+    html+='</div><div class="near"><h4>'+d.label+' 前后</h4><div class="near-cards">';
+    d.near.forEach(function(n){
+      html+='<button type="button" class="mini" data-card="'+n.card+'" data-ctx="'+n.ctx+'" data-entry="年份">'
+        +'<span class="y">'+n.y+'</span><span class="t">'+n.t+'</span><p>'+n.p+'</p></button>';
+    });
+    html+='</div></div>';
+    result.innerHTML=html;
+  }
+  result.addEventListener("click",function(e){
+    var b=e.target.closest("[data-card]"); if(!b) return;
+    goCard(b.getAttribute("data-card"),b.getAttribute("data-ctx"),b.getAttribute("data-entry"),"event");
+  });
+  document.getElementById("yearForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    renderYear(document.getElementById("yearInput").value.trim());
+  });
+  document.querySelectorAll("[data-year]").forEach(function(chip){
+    chip.addEventListener("click",function(){
+      document.getElementById("yearInput").value=chip.getAttribute("data-year");
+      renderYear(chip.getAttribute("data-year"));
+    });
+  });
+  renderYear("1100");
+  setDim("event");
+})();
+</script>
+</body>
+</html>
