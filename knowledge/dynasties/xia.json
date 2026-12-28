@@ -26,9 +26,17 @@
       "place": "黄河流域",
       "cause": "黄河泛滥，鲧治水无功",
       "consequence": "禹威望大增，成为部落联盟首领",
-      "question": "大禹治水采用了什么方法，与鲧有何不同？",
+      "question": "大禹治水采用的方法与父亲鲧有什么不同？",
+      "answer": "鲧用堵，禹用疏导",
       "source": "《史记·夏本纪》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "禹王治水",
+        "夏禹治水",
+        "疏导九河"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -59,9 +67,19 @@
       "place": "阳城",
       "cause": "禹传位于启，诸侯拥戴",
       "consequence": "世袭制取代禅让，王朝时代开启",
-      "question": "夏朝的建立者是谁，标志着什么制度变化？",
+      "question": "启继位标志着什么制度的开始？",
+      "answer": "世袭制（家天下）代替禅让制",
       "source": "《史记·夏本纪》",
       "disputed": true,
+      "disputed_reason": "夏建立年代为断代工程推定，学界仍有争议",
+      "year_approx": true,
+      "aliases": [
+        "夏朝建立",
+        "家天下",
+        "夏启建夏朝",
+        "姒启建夏朝",
+        "禅让变世袭"
+      ],
       "tags": [
         "制度",
         "夏",
@@ -91,9 +109,15 @@
       "place": "甘",
       "cause": "有扈氏反对启继位",
       "consequence": "启的王位得到巩固",
-      "question": "甘之战中启征讨的是哪个部族？",
+      "question": "「甘之战」的直接结果是什么？",
+      "answer": "启的王位得到巩固",
       "source": "《史记·夏本纪》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "启征有扈"
+      ],
       "tags": [
         "战争",
         "夏",
@@ -123,9 +147,15 @@
       "place": "洛水",
       "cause": "太康荒政失民心",
       "consequence": "夏王权旁落后羿之手",
-      "question": "太康失国后夺取政权的是谁？",
+      "question": "「____即位后耽于游猎不理政事，东夷首领后羿乘虚夺取政权，____被逐，夏一度中断」——空格处指的是谁？",
+      "answer": "太康",
       "source": "《史记·夏本纪》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "沉湎田猎"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -156,9 +186,15 @@
       "place": "斟寻",
       "cause": "后羿荒政，寒浞阴谋篡位",
       "consequence": "夏后相被杀，少康流亡",
-      "question": "杀死后羿篡位的是谁？",
+      "question": "代夏者又被家臣所杀——「后羿与寒浞」带来了什么结果？",
+      "answer": "夏后相被杀，少康流亡",
       "source": "《左传·襄公四年》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "代夏者又被家臣所杀"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -189,9 +225,15 @@
       "place": "有虞",
       "cause": "少康联合同姓诸侯反攻",
       "consequence": "夏王朝得以恢复",
-      "question": "少康中兴灭掉的篡位者是谁？",
+      "question": "促成「少康中兴」的背景是什么？",
+      "answer": "少康联合同姓诸侯反攻",
       "source": "《左传·襄公四年》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "流亡王子复国"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -221,9 +263,15 @@
       "place": "夏都",
       "cause": "孔甲荒政失德",
       "consequence": "诸侯离心，夏势衰落",
-      "question": "孔甲乱夏主要表现在什么方面？",
+      "question": "「____即位后沉迷鬼神淫乱，诸侯多叛离夏」——下文空格处的人物是谁？",
+      "answer": "孔甲",
       "source": "《史记·夏本纪》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "夏孔甲"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -252,9 +300,15 @@
       "place": "二里头",
       "cause": "中原文明进入青铜时代",
       "consequence": "为夏史研究提供考古线索",
-      "question": "二里头遗址位于今天哪个省份？",
+      "question": "「二里头文化」之后，局势发生了什么变化？",
+      "answer": "为夏史研究提供考古线索",
       "source": "二里头遗址考古报告",
       "disputed": true,
+      "disputed_reason": "二里头年代为约数，与夏的对应关系尚无确证",
+      "year_approx": true,
+      "aliases": [
+        "青铜礼器与宫殿遗址"
+      ],
       "tags": [
         "文化",
         "夏",
@@ -284,9 +338,16 @@
       "place": "斟寻",
       "cause": "桀暴虐失民心",
       "consequence": "商汤获得讨伐口实",
-      "question": "夏朝最后一位君主是谁？",
+      "question": "「夏桀即位」之后，局势发生了什么变化？",
+      "answer": "商汤获得讨伐口实",
       "source": "《史记·夏本纪》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "履癸即位",
+        "末代君王登场"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -317,9 +378,15 @@
       "place": "斟寻",
       "cause": "桀沉湎酒色荒政",
       "consequence": "民心尽失，诸侯叛离",
-      "question": "传说中夏桀宠爱的女子叫什么？",
+      "question": "「桀与妹喜」之后，局势发生了什么变化？",
+      "answer": "民心尽失，诸侯叛离",
       "source": "《国语·晋语一》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "宠妃与倾宫之说"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -350,9 +417,15 @@
       "place": "斟寻",
       "cause": "关龙逢直谏触怒桀",
       "consequence": "朝中再无人敢言",
-      "question": "进谏夏桀被杀的大臣是谁？",
+      "question": "「贤臣____多次进谏桀修德，被桀囚杀」——下文空格处的人物是谁？",
+      "answer": "关龙逢",
       "source": "《韩非子·难言》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "直谏被杀的先声"
+      ],
       "tags": [
         "人物",
         "夏",
@@ -384,9 +457,17 @@
       "place": "鸣条",
       "cause": "桀失民心，汤得诸侯拥戴",
       "consequence": "夏朝灭亡，商朝建立",
-      "question": "鸣条之战的交战双方与结果是什么？",
+      "question": "鸣条之战后夏桀逃到哪里？",
+      "answer": "南巢",
       "source": "《史记·殷本纪》",
       "disputed": true,
+      "disputed_reason": "夏代纪年为夏商周断代工程推定，史事多据后世传述",
+      "year_approx": true,
+      "aliases": [
+        "鸣条大战",
+        "鸣条战役",
+        "商汤灭夏"
+      ],
       "tags": [
         "战争",
         "夏",

@@ -8,7 +8,8 @@
       "id": "xiaogong-qiuxian--361",
       "dynasty": "秦",
       "regime": [
-        "qin"
+        "qin",
+        "qinguo"
       ],
       "period": "秦",
       "year": -361,
@@ -26,9 +27,16 @@
       "place": "栎阳",
       "cause": "秦国贫弱被诸侯轻视",
       "consequence": "商鞅入秦变法",
-      "question": "秦孝公求贤令招来了谁？",
+      "question": "「秦孝公求贤令」最终造成了什么局面？",
+      "answer": "商鞅入秦变法",
       "source": "《史记·秦本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "嬴渠梁求贤令",
+        "变法图强"
+      ],
       "tags": [
         "制度",
         "秦",
@@ -41,7 +49,8 @@
       "id": "shangyang-bianfa--356",
       "dynasty": "秦",
       "regime": [
-        "qin"
+        "qin",
+        "qinguo"
       ],
       "period": "秦",
       "year": -356,
@@ -59,9 +68,18 @@
       "place": "咸阳",
       "cause": "秦需富国强兵争霸",
       "consequence": "秦国成为最强国家",
-      "question": "商鞅变法的核心内容有哪些？",
+      "question": "商鞅变法中按军功授爵、废除世卿世禄的制度叫什么？",
+      "answer": "军功爵制",
       "source": "《史记·商君列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "商鞅改革",
+        "公孙鞅变法",
+        "卫鞅变法",
+        "军功爵制"
+      ],
       "tags": [
         "制度",
         "秦",
@@ -74,7 +92,8 @@
       "id": "shangyang-chelie--338",
       "dynasty": "秦",
       "regime": [
-        "qin"
+        "qin",
+        "qinguo"
       ],
       "period": "秦",
       "year": -338,
@@ -92,9 +111,17 @@
       "place": "咸阳",
       "cause": "贵族怨恨商鞅变法",
       "consequence": "商鞅被杀，新法保留",
-      "question": "商鞅死后他的变法被废除了吗？",
+      "question": "「孝公死后____被诬谋反，车裂而死」——空格处指的是谁？",
+      "answer": "商鞅",
       "source": "《史记·商君列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "公孙鞅车裂",
+        "卫鞅车裂",
+        "变法者死"
+      ],
       "tags": [
         "人物",
         "秦",
@@ -108,7 +135,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "chu"
+        "chuguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -328,
@@ -126,9 +154,15 @@
       "place": "咸阳",
       "cause": "六国合纵抗秦",
       "consequence": "合纵联盟被瓦解",
-      "question": "张仪欺骗楚怀王许诺的土地叫什么？",
+      "question": "「____游说六国连横亲秦，瓦解合纵联盟，为秦东出创造条件」——下文空格处的人物是谁？",
+      "answer": "张仪",
       "source": "《史记·张仪列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "连横破合纵"
+      ],
       "tags": [
         "外交",
         "秦",
@@ -142,7 +176,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "shu"
+        "gushu",
+        "qinguo"
       ],
       "period": "秦",
       "year": -316,
@@ -160,9 +195,15 @@
       "place": "蜀地",
       "cause": "秦需巩固后方与粮仓",
       "consequence": "巴蜀成为秦粮仓",
-      "question": "司马错灭蜀的战略意义是什么？",
+      "question": "「____主张伐蜀，秦灭蜀国、巴国，得天府之国与顺江伐楚的通道」——此人是谁？",
+      "answer": "司马错",
       "source": "《史记·张仪列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "得蜀则得楚"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -175,7 +216,8 @@
       "id": "fanju-yuanjiao--271",
       "dynasty": "秦",
       "regime": [
-        "qin"
+        "qin",
+        "qinguo"
       ],
       "period": "秦",
       "year": -271,
@@ -193,9 +235,18 @@
       "place": "咸阳",
       "cause": "秦需系统统一策略",
       "consequence": "秦逐步蚕食六国",
-      "question": "远交近攻是谁提出的？",
+      "question": "远交近攻策略的核心内容是什么？",
+      "answer": "结交远国、进攻邻国，逐个击破",
       "source": "《史记·范雎蔡泽列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "远交近攻",
+        "范叔远交近攻",
+        "张禄远交近攻",
+        "远交近攻定统一策略"
+      ],
       "tags": [
         "外交",
         "秦",
@@ -208,7 +259,8 @@
       "id": "yingzheng-jiwei--246",
       "dynasty": "秦",
       "regime": [
-        "qin"
+        "qin",
+        "qinguo"
       ],
       "period": "秦",
       "year": -246,
@@ -220,19 +272,27 @@
       "type": "人物",
       "level": "核心",
       "people": [
-        "嬴政",
+        "秦始皇",
         "吕不韦"
       ],
       "place": "咸阳",
       "cause": "庄襄王去世，政继位",
       "consequence": "嬴政亲政后独揽大权",
-      "question": "嬴政即位时多少岁？",
+      "question": "嬴政即位秦王时多少岁，由谁辅政？",
+      "answer": "十三岁，吕不韦辅政",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "秦王政即位",
+        "秦始皇即位",
+        "十三岁秦王登场"
+      ],
       "tags": [
         "人物",
         "秦",
-        "嬴政",
+        "秦始皇",
         "吕不韦",
         "咸阳"
       ]
@@ -242,7 +302,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "han"
+        "hanguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -246,
@@ -259,9 +320,15 @@
       "place": "关中",
       "cause": "韩欲以水利工程疲秦",
       "consequence": "关中农业大兴",
-      "question": "郑国渠是哪国派人修建的，目的何在？",
+      "question": "「郑国渠」发生在哪一年？",
+      "answer": "前246年",
       "source": "《史记·河渠书》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "韩人疲秦反成沃野"
+      ],
       "tags": [
         "科技",
         "秦",
@@ -274,7 +341,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "han"
+        "hanguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -233,
@@ -288,20 +356,27 @@
       "people": [
         "韩非",
         "李斯",
-        "嬴政"
+        "秦始皇"
       ],
       "place": "咸阳",
       "cause": "韩派韩非使秦求存",
       "consequence": "法家思想助秦统治",
-      "question": "韩非死于哪国，谁谗害了他？",
+      "question": "「____使秦，李斯姚贾谗之，____被囚自杀」——空格处指的是谁？",
+      "answer": "韩非",
       "source": "《史记·老子韩非列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "韩非子入秦",
+        "法家集大成者死于秦"
+      ],
       "tags": [
         "文化",
         "秦",
         "韩非",
         "李斯",
-        "嬴政",
+        "秦始皇",
         "咸阳"
       ]
     },
@@ -310,7 +385,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "han"
+        "hanguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -230,
@@ -328,9 +404,15 @@
       "place": "新郑",
       "cause": "秦开始统一六国",
       "consequence": "韩国灭亡",
-      "question": "秦灭六国的顺序是什么？",
+      "question": "「____率秦军灭韩，俘韩王安，置颍川郡」——下文空格处的人物是谁？",
+      "answer": "内史腾",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "灭六国第一步"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -344,7 +426,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "zhao"
+        "zhaoguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -228,
@@ -363,9 +446,15 @@
       "place": "邯郸",
       "cause": "秦逐个击破六国",
       "consequence": "赵国灭亡",
-      "question": "秦灭赵前赵国名将李牧如何死的？",
+      "question": "「____率秦军攻赵，赵将李牧被郭开谗杀，赵军溃败，赵王迁被俘」——此人是谁？",
+      "answer": "王翦",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "王翦破赵"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -380,7 +469,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "wei"
+        "weiguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -225,
@@ -398,9 +488,15 @@
       "place": "大梁",
       "cause": "秦逐个击破六国",
       "consequence": "魏国灭亡",
-      "question": "秦灭魏用了什么方法攻破大梁？",
+      "question": "「____引黄河水灌魏都大梁，三月城坏，魏王假投降」——下文空格处的人物是谁？",
+      "answer": "王贲",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "引河水灌大梁"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -414,7 +510,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "chu"
+        "chuguo",
+        "qinguo"
       ],
       "period": "秦",
       "year": -223,
@@ -433,9 +530,16 @@
       "place": "寿春",
       "cause": "楚为六国最强需全力",
       "consequence": "楚国灭亡",
-      "question": "王翦伐楚要求多少兵力？",
+      "question": "秦灭楚时王翦率多少大军出征？",
+      "answer": "六十万大军",
       "source": "《史记·白起王翦列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "王翦灭楚",
+        "王翦六十万大军灭楚"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -450,7 +554,7 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "qi"
+        "qiguo"
       ],
       "period": "秦",
       "year": -221,
@@ -462,20 +566,27 @@
       "type": "制度",
       "level": "核心",
       "people": [
-        "嬴政",
+        "秦始皇",
         "王贲",
         "齐王建"
       ],
       "place": "咸阳",
       "cause": "六国逐个被灭",
       "consequence": "中国首次大一统",
-      "question": "秦统一六国完成于哪一年？",
+      "question": "秦灭六国的最后一战灭的是哪一国，秦将是谁？",
+      "answer": "齐国，秦将王贲",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "秦灭六国",
+        "秦朝统一"
+      ],
       "tags": [
         "制度",
         "秦",
-        "嬴政",
+        "秦始皇",
         "王贲",
         "齐王建",
         "咸阳"
@@ -503,9 +614,16 @@
       "place": "咸阳",
       "cause": "需防止诸侯割据重演",
       "consequence": "中央集权确立",
-      "question": "郡县制与分封制的根本区别是什么？",
+      "question": "秦推行郡县制时，郡的长官称什么？",
+      "answer": "郡守",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "郡县制",
+        "废分封行郡县"
+      ],
       "tags": [
         "制度",
         "秦",
@@ -536,9 +654,16 @@
       "place": "咸阳",
       "cause": "六国文字货币各异",
       "consequence": "文化经济统一",
-      "question": "秦统一文字采用的是什么字体？",
+      "question": "秦统一文字后通行的官方字体叫什么？",
+      "answer": "小篆",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "书同文",
+        "统一文字货币度量衡"
+      ],
       "tags": [
         "文化",
         "秦",
@@ -569,9 +694,17 @@
       "place": "阴山",
       "cause": "匈奴屡犯边，统一后需固北方防线",
       "consequence": "长城成为北方屏障，匈奴北徙漠北",
-      "question": "主持修筑秦长城的将领是谁？",
+      "question": "「蒙恬北击匈奴修长城」之后，局势发生了什么变化？",
+      "answer": "长城成为北方屏障，匈奴北徙漠北",
       "source": "《史记·蒙恬列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "蒙恬修长城",
+        "秦长城",
+        "却匈奴七百余里"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -602,9 +735,15 @@
       "place": "兴安",
       "cause": "秦军南征百越，粮运受阻于五岭",
       "consequence": "灵渠贯通南北水运，岭南纳入版图",
-      "question": "灵渠沟通了哪两条江？",
+      "question": "「秦始皇命____开凿灵渠，沟通湘江与漓江，秦军粮道由此直达岭南，珠江与长江水系自此相连」——此人是谁？",
+      "answer": "史禄",
       "source": "《史记·平津侯主父列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "史禄凿渠"
+      ],
       "tags": [
         "科技",
         "重要",
@@ -636,9 +775,16 @@
       "place": "咸阳",
       "cause": "儒生议政反对郡县",
       "consequence": "文化遭受重创",
-      "question": "焚书保留了哪几类书籍？",
+      "question": "「博士淳于越主张分封，____建议焚民间诗书百家语，只留医药卜筮种树书」——空格处指的是谁？",
+      "answer": "李斯",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "焚书坑儒",
+        "李斯建议焚民间藏书"
+      ],
       "tags": [
         "灾变",
         "秦",
@@ -670,9 +816,16 @@
       "place": "咸阳",
       "cause": "方士欺骗始皇求仙",
       "consequence": "儒生受迫害，民心离散",
-      "question": "坑儒事件中被坑杀的约有多少人？",
+      "question": "「坑儒」之后，局势发生了什么变化？",
+      "answer": "儒生受迫害，民心离散",
       "source": "《史记·秦始皇本纪》",
       "disputed": true,
+      "disputed_reason": "坑儒的人数与被坑者性质后世有争议",
+      "year_approx": false,
+      "aliases": [
+        "焚书坑儒",
+        "方士儒生被坑杀"
+      ],
       "tags": [
         "灾变",
         "秦",
@@ -706,9 +859,17 @@
       "place": "沙丘",
       "cause": "始皇突然病逝",
       "consequence": "胡亥即位，秦政崩坏",
-      "question": "沙丘之变中被逼自杀的公子是谁？",
+      "question": "「沙丘之变」之后，局势发生了什么变化？",
+      "answer": "胡亥即位，秦政崩坏",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "沙丘宫变",
+        "赵高篡诏",
+        "沙丘事变"
+      ],
       "tags": [
         "灾变",
         "秦",
@@ -741,9 +902,17 @@
       "place": "骊山",
       "cause": "始皇求长生并以陵寝彰显帝业",
       "consequence": "兵马俑成为秦军制与雕塑艺术的实证",
-      "question": "秦始皇陵位于哪座山下？",
+      "question": "「____陵自即位之初营建于骊山，始皇葬入后以陶制兵马俑陪葬，规模空前，陪葬坑被发现震惊世界」——空格处指的是谁？",
+      "answer": "秦始皇",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "嬴政陵与兵马俑",
+        "始皇帝陵与兵马俑",
+        "骊山陵寝"
+      ],
       "tags": [
         "文化",
         "重要",
@@ -773,9 +942,17 @@
       "place": "大泽乡",
       "cause": "戍边遇雨误期当斩",
       "consequence": "全国反秦起义爆发",
-      "question": "大泽乡起义的领导者是谁？",
+      "question": "大泽乡起义的领袖陈胜、吴广喊出的口号是什么？",
+      "answer": "王侯将相，宁有种乎",
       "source": "《史记·陈涉世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "陈胜吴广起义",
+        "大泽乡起事",
+        "陈胜吴广揭竿而起"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -789,7 +966,8 @@
       "dynasty": "秦",
       "regime": [
         "qin",
-        "chu"
+        "xichu",
+        "chuhan"
       ],
       "period": "秦",
       "year": -207,
@@ -807,9 +985,17 @@
       "place": "巨鹿",
       "cause": "秦军围赵，楚军救援",
       "consequence": "秦军主力被歼",
-      "question": "破釜沉舟发生在哪场战役？",
+      "question": "巨鹿之战中项羽用什么办法激励楚军死战破秦？",
+      "answer": "破釜沉舟",
       "source": "《史记·项羽本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "破釜沉舟",
+        "巨鹿战役",
+        "项羽破釜沉舟灭秦军主力"
+      ],
       "tags": [
         "战争",
         "秦",
@@ -840,9 +1026,20 @@
       "place": "咸阳",
       "cause": "秦军主力尽丧，各地起义",
       "consequence": "秦朝灭亡",
-      "question": "秦朝最后一位统治者是谁？",
+      "question": "「刘邦率军入____，子婴素车白马投降」——此事发生在何地？",
+      "answer": "咸阳",
       "source": "《史记·秦始皇本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "秦朝灭亡",
+        "子婴投降",
+        "嬴子婴降刘邦",
+        "秦三世降刘邦",
+        "子婴降汉高祖",
+        "子婴降汉高帝"
+      ],
       "tags": [
         "制度",
         "秦",

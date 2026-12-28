@@ -13,7 +13,7 @@
       ],
       "period": "清末",
       "year": 1905,
-      "era_name": "光绪三十一年",
+      "era_name": "清·光绪三十一年",
       "title": "中国同盟会成立",
       "subtitle": "东京结盟，驱除鞑虏恢复中华",
       "back": "孙中山联合黄兴、宋教仁等在东京成立中国同盟会，提出三民主义，成为领导辛亥革命的全国性政党。",
@@ -28,9 +28,16 @@
       "place": "东京",
       "cause": "革命团体分散，需统一政党领导",
       "consequence": "同盟会领导多次起义，终成辛亥革命",
-      "question": "中国同盟会成立于哪座城市？",
+      "question": "「____联合黄兴、宋教仁等在东京成立中国同盟会，提出三民主义，成为领导辛亥革命的全国性政党」——空格处指的是谁？",
+      "answer": "孙中山",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "同盟会成立",
+        "东京结盟"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -49,7 +56,7 @@
       ],
       "period": "清末",
       "year": 1911,
-      "era_name": "宣统三年",
+      "era_name": "清·宣统三年",
       "title": "黄花岗起义",
       "subtitle": "七十二烈士血洒广州",
       "back": "黄兴率革命党人在广州起义，攻打两广总督署失败，林觉民等七十二烈士殉难葬黄花岗，半年后武昌起义成功。",
@@ -64,9 +71,18 @@
       "place": "广州",
       "cause": "同盟会屡起屡败，决意在广州大举",
       "consequence": "起义虽败，震动全国，辛亥革命将至",
-      "question": "黄花岗起义发生在哪座城市？",
+      "question": "促成「黄花岗起义」的背景是什么？",
+      "answer": "同盟会屡起屡败，决意在广州大举",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "广州起义",
+        "三二九起义",
+        "黄花岗起事",
+        "七十二烈士血洒广州"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -98,9 +114,17 @@
       "place": "南京",
       "cause": "武昌起义后各省独立，需统一临时政府。",
       "consequence": "共和政体建立，清帝随后退位。",
-      "question": "中华民国成立于哪一天？",
+      "question": "中华民国成立时孙中山就任什么职务？",
+      "answer": "临时大总统",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "民国成立",
+        "中华民国开国",
+        "孙中山南京就任临时大总统"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -132,9 +156,18 @@
       "place": "北京",
       "cause": "南北议和以清帝退位为条件。",
       "consequence": "帝制终结，权力落入北洋军阀之手。",
-      "question": "清朝最后一位皇帝是谁？",
+      "question": "清帝退位后袁世凯继任什么职务？",
+      "answer": "中华民国临时大总统",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "清帝退位",
+        "宣统退位",
+        "清帝退位袁项城继任",
+        "清帝退位洪宪皇帝继任"
+      ],
       "tags": [
         "人物",
         "核心",
@@ -166,9 +199,16 @@
       "place": "南京",
       "cause": "新政权需根本法确立共和制度。",
       "consequence": "约法后遭袁世凯破坏，护法斗争兴起。",
-      "question": "《临时约法》颁布于哪一年？",
+      "question": "「《临时约法》颁布」发生在哪一年？",
+      "answer": "1912年",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "临时约法颁布",
+        "临时约法"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -200,9 +240,18 @@
       "place": "上海",
       "cause": "袁世凯忌惮国民党议会势力，宋案成导火索。",
       "consequence": "袁世凯集权加速，走向称帝。",
-      "question": "宋教仁遇刺发生于何地？",
+      "question": "「国民党领袖____在上海遇刺，证据指向袁世凯」——此人是谁？",
+      "answer": "宋教仁",
       "source": "《中华民国史》",
       "disputed": true,
+      "disputed_reason": "宋教仁案主使者认定历来有讨论",
+      "year_approx": false,
+      "aliases": [
+        "二次革命",
+        "宋遁初案与二次革命",
+        "渔父案与二次革命",
+        "国民党领袖遇刺"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -234,9 +283,15 @@
       "place": "北京",
       "cause": "日本趁欧洲大战无暇东顾，图谋独霸中国。",
       "consequence": "民族主义高涨，五四运动伏笔。",
-      "question": "二十一条由哪个国家提出？",
+      "question": "二十一条是哪一国向袁世凯政府提出的？",
+      "answer": "日本",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "二十一条"
+      ],
       "tags": [
         "外交",
         "核心",
@@ -268,9 +323,16 @@
       "place": "上海",
       "cause": "袁世凯复辟帝制尊孔，知识分子反思文化。",
       "consequence": "为五四运动与马克思主义传播准备思想土壤。",
-      "question": "新文化运动的两面旗帜是什么？",
+      "question": "「陈独秀在____创办《青年杂志》后改名《新青年》，高举民主与科学，批判旧礼教旧文学」——此事发生在何地？",
+      "answer": "上海",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "新文化运动",
+        "陈独秀创《新青年》"
+      ],
       "tags": [
         "文化",
         "核心",
@@ -302,9 +364,18 @@
       "place": "北京",
       "cause": "袁世凯集权后筹安会鼓吹君主立宪。",
       "consequence": "护国战争爆发，袁世凯众叛亲离。",
-      "question": "袁世凯称帝的年号是什么？",
+      "question": "袁世凯称帝的年号是什么，帝制维持了多久？",
+      "answer": "洪宪，八十三天",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "洪宪帝制",
+        "袁项城称帝",
+        "洪宪皇帝称帝",
+        "洪宪帝制八十三天而终"
+      ],
       "tags": [
         "人物",
         "核心",
@@ -336,9 +407,18 @@
       "place": "昆明",
       "cause": "袁世凯称帝激起全国反对。",
       "consequence": "帝制复辟失败，军阀割据开始。",
-      "question": "护国战争首义于哪个省？",
+      "question": "「____、唐继尧在云南起兵护国，讨袁军进军四川」——空格处指的是谁？",
+      "answer": "蔡锷",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "护国战争",
+        "护国战争袁项城病逝",
+        "护国战争洪宪皇帝病逝",
+        "云南首义"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -371,9 +451,16 @@
       "place": "北京",
       "cause": "府院之争中黎元洪召张勋调停。",
       "consequence": "复辟闹剧收场，段祺瑞重掌大权。",
-      "question": "张勋复辟持续了多少天？",
+      "question": "「军阀张勋率辫子军进京，拥____复辟清朝」——下文空格处的人物是谁？",
+      "answer": "溥仪",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "辫子军复辟",
+        "辫子军进京"
+      ],
       "tags": [
         "人物",
         "重要",
@@ -405,9 +492,15 @@
       "place": "广州",
       "cause": "张勋复辟后段祺瑞拒恢复约法国会",
       "consequence": "南北对峙，军阀割据加剧",
-      "question": "护法运动的领导者是谁？",
+      "question": "「段祺瑞拒绝恢复国会与临时约法，孙中山南下____联合西南军阀成立护法军政府，举护法旗帜与北洋对抗，南北分裂成局」——此事发生在何地？",
+      "answer": "广州",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "孙中山南下广州"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -438,9 +531,16 @@
       "place": "北京",
       "cause": "巴黎和会外交失败，山东问题激怒国人。",
       "consequence": "新文化运动与马克思主义传播加速。",
-      "question": "五四运动的直接导火索是什么？",
+      "question": "五四运动的直接导火索是巴黎和会把哪一权益转交日本？",
+      "answer": "德国在山东的权益",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "五四爱国运动",
+        "学生上街"
+      ],
       "tags": [
         "文化",
         "核心",
@@ -472,9 +572,17 @@
       "place": "上海",
       "cause": "五四后马克思主义传播，工人运动兴起。",
       "consequence": "中国革命出现新的领导力量。",
-      "question": "中共一大最后在哪里闭幕？",
+      "question": "中共一大的会议地点先后在上海和哪里？",
+      "answer": "上海法租界与嘉兴南湖红船",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "中共一大",
+        "建党",
+        "一大在上海嘉兴召开"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -506,9 +614,17 @@
       "place": "广州",
       "cause": "孙中山屡遭挫折，决意改组国民党。",
       "consequence": "国民革命兴起，北伐准备就绪。",
-      "question": "国民党一大的三大政策是什么？",
+      "question": "国民党一大确定的三大政策是什么？",
+      "answer": "联俄、联共、扶助农工",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "第一次国共合作",
+        "国民党一大",
+        "联俄联共扶助农工"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -540,9 +656,15 @@
       "place": "广州",
       "cause": "国民党无自己的军队，革命屡受军阀掣肘",
       "consequence": "黄埔师生成为北伐与抗战骨干",
-      "question": "黄埔军校的政治部主任是谁？",
+      "question": "「黄埔军校创办」发生在哪一年？",
+      "answer": "1924年",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "亲爱精诚"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -574,9 +696,17 @@
       "place": "北京",
       "cause": "孙中山北上谈判，肝病晚期。",
       "consequence": "国民党内权力重组，北伐提上日程。",
-      "question": "孙中山逝世于何地？",
+      "question": "「孙中山逝世」发生在哪一年？",
+      "answer": "1925年",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "孙文逝世",
+        "逸仙逝世",
+        "革命先行者北上病逝北京"
+      ],
       "tags": [
         "人物",
         "重要",
@@ -606,9 +736,16 @@
       "place": "上海",
       "cause": "日本纱厂压迫工人，租界当局镇压游行。",
       "consequence": "国民革命群众基础扩大。",
-      "question": "五卅惨案发生于哪座城市？",
+      "question": "「五卅运动」最终造成了什么局面？",
+      "answer": "国民革命群众基础扩大",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "五卅惨案",
+        "上海惨案引发全国反帝浪潮"
+      ],
       "tags": [
         "外交",
         "重要",
@@ -638,9 +775,15 @@
       "place": "广州",
       "cause": "国共合作后国民政府决意统一全国。",
       "consequence": "北伐胜利进军，工农运动蓬勃发展。",
-      "question": "北伐战争始于哪一年？",
+      "question": "北伐战争首先打击的军阀是谁？",
+      "answer": "吴佩孚",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "北伐"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -671,9 +814,16 @@
       "place": "南京",
       "cause": "北伐中权力与路线分歧激化。",
       "consequence": "国民党统治确立，共产党转入武装斗争。",
-      "question": "南京国民政府成立于哪一年？",
+      "question": "「____在上海发动四一二事变后，另组南京国民政府，与武汉国民政府对峙」——空格处指的是谁？",
+      "answer": "蒋介石",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "南京国民政府",
+        "国共合作破裂"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -706,9 +856,17 @@
       "place": "南昌",
       "cause": "四一二事变后共产党被迫武装自卫。",
       "consequence": "人民军队诞生，八一成为建军节。",
-      "question": "南昌起义发生于哪一天？",
+      "question": "南昌起义打响了什么的第一枪？",
+      "answer": "武装反抗国民党反动派的第一枪",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "八一南昌起义",
+        "南昌起事",
+        "打响武装反抗第一枪"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -740,9 +898,17 @@
       "place": "井冈山",
       "cause": "大革命失败，城市斗争受挫需另辟道路",
       "consequence": "农村根据地模式确立，红军由此壮大",
-      "question": "第一个农村革命根据地建在哪里？",
+      "question": "井冈山革命根据地建立的标志性事件是什么？",
+      "answer": "三湾改编后毛泽东率部上井冈山",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "井冈山根据地",
+        "三湾改编",
+        "农村包围城市"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -771,9 +937,17 @@
       "place": "湘赣边",
       "cause": "大革命失败，八七会议定武装反抗方针",
       "consequence": "农村包围城市道路由此开辟",
-      "question": "秋收起义的领导者是谁？",
+      "question": "促成「秋收起义」的背景是什么？",
+      "answer": "大革命失败，八七会议定武装反抗方针",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "湘赣边秋收起义",
+        "秋收起事",
+        "湘赣边举义"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -804,9 +978,16 @@
       "place": "沈阳",
       "cause": "北伐军进逼京津，张作霖败退关外。",
       "consequence": "南京国民政府统治全国，军阀割据未除。",
-      "question": "东北易帜的是谁？",
+      "question": "「国民革命军二次北伐攻占北京，____被日军炸死」——下文空格处的人物是谁？",
+      "answer": "张作霖",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "东北易帜",
+        "张学良改旗易帜"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -838,9 +1019,16 @@
       "place": "上杭古田",
       "cause": "红四军内部建军路线分歧",
       "consequence": "新型人民军队建军纲领确立",
-      "question": "确立党指挥枪原则的会议在哪里召开？",
+      "question": "古田会议确立的建军原则是什么？",
+      "answer": "党指挥枪（思想建党、政治建军）",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "古田会议决议",
+        "党指挥枪"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -873,9 +1061,16 @@
       "place": "河南",
       "cause": "北伐后各派军阀争权，编遣会议破裂",
       "consequence": "蒋介石确立统治，军阀混战暂告段落",
-      "question": "中原大战中联合反蒋的三方势力是谁？",
+      "question": "中原大战的交战双方主要是蒋介石与哪三位军阀？",
+      "answer": "冯玉祥、阎锡山、李宗仁",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "蒋冯阎中原大战",
+        "蒋冯阎李混战"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -908,9 +1103,17 @@
       "place": "沈阳",
       "cause": "日本蓄谋侵占东北，制造事端。",
       "consequence": "伪满洲国建立，抗日救亡运动兴起。",
-      "question": "九一八事变发生于何地？",
+      "question": "九一八事变中日军炸毁的是沈阳附近哪段铁路？",
+      "answer": "柳条湖附近的南满铁路",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "柳条湖事件",
+        "沈阳事变",
+        "日军炸铁路占沈阳"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -941,9 +1144,16 @@
       "place": "上海",
       "cause": "日本转移国际视线，进攻上海施压。",
       "consequence": "抗日热情高涨，十九路军名震全国。",
-      "question": "一二八抗战的主力部队是哪支？",
+      "question": "「日军进攻____，十九路军奋起抵抗，市民全力支援，激战月余」——此事发生在何地？",
+      "answer": "上海",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "一二八事变",
+        "十九路军血战上海月余"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -974,9 +1184,16 @@
       "place": "长春",
       "cause": "九一八后日本需傀儡政权掩盖占领",
       "consequence": "东北殖民统治十四年，国际联盟不承认",
-      "question": "伪满洲国的傀儡元首是谁？",
+      "question": "「伪满洲国成立」最终造成了什么局面？",
+      "answer": "东北殖民统治十四年，国际联盟不承认",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "伪满洲国",
+        "关东军扶植溥仪"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -1008,9 +1225,17 @@
       "place": "于都",
       "cause": "国民党重兵围剿，苏区难以坚持。",
       "consequence": "长征保存革命力量，遵义会议转折。",
-      "question": "中央红军长征从何地出发？",
+      "question": "中央红军长征出发的地点是江西哪里？",
+      "answer": "于都（瑞金一带）",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "长征开始",
+        "红军长征",
+        "第五次反围剿失败"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1043,9 +1268,16 @@
       "place": "遵义",
       "cause": "湘江惨败后党内要求纠正错误路线。",
       "consequence": "红军摆脱被动，长征走向胜利。",
-      "question": "遵义会议召开于哪一年？",
+      "question": "遵义会议确立了谁在红军和党中央的领导地位？",
+      "answer": "毛泽东",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "遵义会议转折",
+        "长征转折"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -1076,9 +1308,16 @@
       "place": "北京",
       "cause": "华北事变后民族危机加深。",
       "consequence": "抗日救亡成为全国主流呼声。",
-      "question": "一二九运动的口号是什么？",
+      "question": "「一二九运动」发生的直接原因是什么？",
+      "answer": "华北事变后民族危机加深",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "一二九抗日救亡运动",
+        "北平学生抗日救亡大游行"
+      ],
       "tags": [
         "文化",
         "重要",
@@ -1108,9 +1347,15 @@
       "place": "南京",
       "cause": "世界银价上涨白银外流，金融动荡",
       "consequence": "货币统一利抗战财政，后因滥发贬值",
-      "question": "1935年国民政府推行的货币改革叫什么？",
+      "question": "「法币改革」的直接结果是什么？",
+      "answer": "货币统一利抗战财政，后因滥发贬值",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "废银元行法币"
+      ],
       "tags": [
         "经济",
         "重要",
@@ -1143,9 +1388,16 @@
       "place": "西安",
       "cause": "蒋介石坚持攘外必先安内，东北军求抗日。",
       "consequence": "国共走向合作，抗日统一战线初步形成。",
-      "question": "西安事变的主角是哪两位将领？",
+      "question": "西安事变中扣留蒋介石逼其抗日的两位将领是谁？",
+      "answer": "张学良与杨虎城",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "双十二事变",
+        "张杨扣蒋逼抗日"
+      ],
       "tags": [
         "人物",
         "核心",
@@ -1178,9 +1430,16 @@
       "place": "北京",
       "cause": "日本蓄谋扩大侵华，借演习挑起事端。",
       "consequence": "全国抗战开始，国共合作抗日。",
-      "question": "卢沟桥事变发生于哪一天？",
+      "question": "卢沟桥事变中日军以什么借口要求进入宛平城搜查？",
+      "answer": "称一名士兵失踪",
       "source": "《中华民国史》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "七七事变",
+        "卢沟桥抗战"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1211,9 +1470,16 @@
       "place": "南京",
       "cause": "淞沪会战后日军长驱直入首都。",
       "consequence": "国际震惊，拉贝等外国人设安全区救人。",
-      "question": "南京大屠杀发生在哪一年？",
+      "question": "南京大屠杀时日军华中方面军司令官是谁？",
+      "answer": "松井石根",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "南京惨案",
+        "日军攻陷南京"
+      ],
       "tags": [
         "灾变",
         "核心",
@@ -1246,9 +1512,18 @@
       "place": "上海",
       "cause": "卢沟桥事变后日军欲速战速决",
       "consequence": "会战迟滞日军，掩护工业内迁",
-      "question": "淞沪会战持续了大约多久？",
+      "question": "淞沪会战中中国军队血战多久，粉碎了日军什么计划？",
+      "answer": "三个月，粉碎日军三个月灭亡中国的速胜计划",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "八一三淞沪会战",
+        "淞沪抗战",
+        "淞沪战役",
+        "血战三月"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1280,9 +1555,16 @@
       "place": "灵丘平型关",
       "cause": "日军进攻山西，八路军开赴前线",
       "consequence": "首捷打破日军不可战胜神话",
-      "question": "平型关大捷由哪支部队打响？",
+      "question": "「平型关大捷」因何而起？",
+      "answer": "日军进攻山西，八路军开赴前线",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "平型关伏击战",
+        "八路军首战告捷"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -1312,9 +1594,17 @@
       "place": "南京",
       "cause": "日本全面侵华，民族危亡空前",
       "consequence": "全民族抗战格局形成，持久抗战展开",
-      "question": "抗日民族统一战线正式形成的标志是什么？",
+      "question": "第二次国共合作形成的标志性文件是什么？",
+      "answer": "国民党公布中共中央为公布国共合作宣言",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "第二次国共合作",
+        "抗日民族统一战线",
+        "国共再度携手"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -1345,9 +1635,16 @@
       "place": "枣庄",
       "cause": "日军欲打通津浦线合围徐州。",
       "consequence": "鼓舞全国抗战信心，徐州会战展开。",
-      "question": "台儿庄大捷的指挥官是谁？",
+      "question": "「日军南北对进徐州，____指挥中国军队在台儿庄设伏激战，歼灭日军一万余人，取得抗战以来正面战场重大胜利」——此人是谁？",
+      "answer": "李宗仁",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "台儿庄战役",
+        "李宗仁指挥"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -1380,9 +1677,17 @@
       "place": "武汉",
       "cause": "徐州失守后日军西进欲攻武汉",
       "consequence": "日军速胜计划破产，抗战转入相持",
-      "question": "抗日战争中规模最大的会战是哪次？",
+      "question": "武汉会战后抗日战争进入什么阶段？",
+      "answer": "战略相持阶段",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "武汉保卫战",
+        "武汉战役",
+        "百万大军会战四月"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1414,9 +1719,16 @@
       "place": "石家庄",
       "cause": "日军囚笼政策封锁抗日根据地。",
       "consequence": "华北交通瘫痪，日军报复扫荡加剧。",
-      "question": "百团大战由哪支部队发动？",
+      "question": "「百团大战」的直接结果是什么？",
+      "answer": "华北交通瘫痪，日军报复扫荡加剧",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "百团破袭战",
+        "八路军破袭华北交通线"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -1446,9 +1758,16 @@
       "place": "泾县",
       "cause": "国共摩擦加剧，新四军奉命北移。",
       "consequence": "统一战线受创，新四军在苏北重建。",
-      "question": "皖南事变中被扣的新四军军长是谁？",
+      "question": "「皖南事变」最终造成了什么局面？",
+      "answer": "统一战线受创，新四军在苏北重建",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "新四军事件",
+        "新四军军部遭袭"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -1479,9 +1798,16 @@
       "place": "同古",
       "cause": "日军侵缅威胁滇缅公路生命线。",
       "consequence": "滇缅路中断，驼峰航线开辟。",
-      "question": "同古保卫战殉国的将领是谁？",
+      "question": "「中国远征军入缅与盟军并肩抗日，同古保卫战____殉国」——空格处指的是谁？",
+      "answer": "戴安澜",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "中国远征军入缅",
+        "戴安澜同古殉国"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -1511,9 +1837,15 @@
       "place": "延安",
       "cause": "党内教条主义残余需清算，抗战进入相持",
       "consequence": "实事求是路线确立，全党思想统一",
-      "question": "延安整风反对的三大作风问题是什么？",
+      "question": "反对主观主义宗派主义党八股——「延安整风运动」带来了什么结果？",
+      "answer": "实事求是路线确立，全党思想统一",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "整风运动"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -1544,9 +1876,15 @@
       "place": "开罗",
       "cause": "盟军反攻在即，需协调对日作战与战后安排。",
       "consequence": "台湾归还获得国际法依据。",
-      "question": "开罗会议宣言规定什么归还中国？",
+      "question": "中美英首脑会商，台湾归还中国——「开罗会议」带来了什么结果？",
+      "answer": "台湾归还获得国际法依据",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "中美英首脑会商"
+      ],
       "tags": [
         "外交",
         "重要",
@@ -1578,9 +1916,15 @@
       "place": "长沙",
       "cause": "日军海上运输受阻，欲打通陆上交通。",
       "consequence": "国民政府威信大跌，民主运动高涨。",
-      "question": "豫湘桂战役发生在哪一年？",
+      "question": "日军打通大陆交通线，国军大溃败——「豫湘桂战役」带来了什么结果？",
+      "answer": "国民政府威信大跌，民主运动高涨",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "日军打通大陆交通线"
+      ],
       "tags": [
         "战争",
         "重要",
@@ -1611,9 +1955,16 @@
       "place": "南京",
       "cause": "盟军全面反攻，日本本土遭轰炸。",
       "consequence": "抗战胜利，中国收回台湾东北。",
-      "question": "中国战区受降仪式在何地举行？",
+      "question": "日本正式签署投降书的日期是哪一天？",
+      "answer": "1945年9月2日",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "日本投降",
+        "抗战胜利"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1645,9 +1996,16 @@
       "place": "重庆",
       "cause": "全国人民渴望和平，内战一触即发。",
       "consequence": "和平希望短暂，内战次年爆发。",
-      "question": "重庆谈判签订的协定叫什么？",
+      "question": "重庆谈判后国共双方签署的协定叫什么？",
+      "answer": "双十协定",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "双十协定",
+        "毛泽东赴渝"
+      ],
       "tags": [
         "外交",
         "核心",
@@ -1678,9 +2036,16 @@
       "place": "延安",
       "cause": "抗战胜利在望，需定建国路线",
       "consequence": "全党团结统一，为解放战争胜利奠基",
-      "question": "将毛泽东思想写入党章的是中共几大？",
+      "question": "中共七大把什么思想写入党章？",
+      "answer": "毛泽东思想",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "中共七大",
+        "毛泽东思想写入党章"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -1711,9 +2076,17 @@
       "place": "宣化店",
       "cause": "国民党自恃优势，决意武力统一。",
       "consequence": "解放战争展开，力量对比逐步逆转。",
-      "question": "全面内战爆发的标志事件是什么？",
+      "question": "「国民党军大举进攻中原解放区，____部中原突围，全面内战爆发」——下文空格处的人物是谁？",
+      "answer": "李先念",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "解放战争爆发",
+        "全面内战",
+        "中原突围"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1744,9 +2117,16 @@
       "place": "台北",
       "cause": "光复后治理失当、物价飞涨民怨积聚。",
       "consequence": "台湾社会撕裂，后世持续追思平反。",
-      "question": "二二八事件发生于何地？",
+      "question": "「二二八事件」最终造成了什么局面？",
+      "answer": "台湾社会撕裂，后世持续追思平反",
       "source": "《中华民国史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "二二八惨案",
+        "台湾民众抗议"
+      ],
       "tags": [
         "灾变",
         "重要",
@@ -1778,9 +2158,16 @@
       "place": "锦州",
       "cause": "解放军力量壮大，决战时机成熟。",
       "consequence": "全国解放大势已定，南京政府动摇。",
-      "question": "三大战役包括哪三场？",
+      "question": "三大战役指哪三场战役？",
+      "answer": "辽沈、淮海、平津战役",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "辽沈淮海平津三大战役",
+        "辽沈淮海平津"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1814,9 +2201,17 @@
       "place": "南京",
       "cause": "和谈破裂，解放军发起渡江作战。",
       "consequence": "国民党大陆统治终结在即。",
-      "question": "渡江战役攻占的国民政府首都是哪座？",
+      "question": "渡江战役中解放军攻占的国民党首都叫什么？",
+      "answer": "南京",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "渡江战役",
+        "南京解放",
+        "百万雄师过大江"
+      ],
       "tags": [
         "战争",
         "核心",
@@ -1849,9 +2244,16 @@
       "place": "北京",
       "cause": "解放战争胜利，新政权筹建完成。",
       "consequence": "中国历史进入新纪元。",
-      "question": "中华人民共和国成立于哪一天？",
+      "question": "开国大典上毛泽东宣告成立的国家全称是什么？",
+      "answer": "中华人民共和国",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "开国大典",
+        "新中国成立"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -1882,9 +2284,15 @@
       "place": "西柏坡",
       "cause": "三大战役后全国胜利在望，需定建国方针",
       "consequence": "新中国建国纲领奠基，中央迁往北平",
-      "question": "决定工作重心由乡村转城市的会议是？",
+      "question": "「中共七届二中全会在____召开，决定党的工作重心由乡村转到城市，制定全国胜利后政治经济外交基本政策，警戒糖衣炮弹」——此事发生在何地？",
+      "answer": "西柏坡",
       "source": "《中国共产党历史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "西柏坡定策"
+      ],
       "tags": [
         "制度",
         "重要",

@@ -26,9 +26,17 @@
       "place": "亳",
       "cause": "汤灭夏得诸侯拥戴",
       "consequence": "商朝建立并稳定统治",
-      "question": "商朝的建立者与都城分别是什么？",
+      "question": "商汤灭夏后定都哪里，任谁为相？",
+      "answer": "定都亳，任伊尹（与仲虺）为相",
       "source": "《史记·殷本纪》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "商代纪年为推定约数",
+      "year_approx": true,
+      "aliases": [
+        "商朝建立",
+        "成汤建商",
+        "鸣条之后定都亳"
+      ],
       "tags": [
         "制度",
         "商",
@@ -58,9 +66,15 @@
       "place": "桑林",
       "cause": "商初连年大旱",
       "consequence": "汤的仁德形象深入人心",
-      "question": "桑林祷雨的主人公是谁？",
+      "question": "「桑林祷雨」的直接结果是什么？",
+      "answer": "汤的仁德形象深入人心",
       "source": "《吕氏春秋·顺民》",
       "disputed": true,
+      "disputed_reason": "商汤祷雨为后世传说，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "以身为牺牲求雨"
+      ],
       "tags": [
         "文化",
         "商",
@@ -79,7 +93,7 @@
       "era_name": "",
       "title": "伊尹辅政",
       "subtitle": "厨子出身的宰相",
-      "back": "伊尹本为有莘氏陪嫁奴仆，以烹调喻治国说服汤，被拜为相，辅佐五代商王。",
+      "back": "传伊尹本为有莘氏陪嫁奴仆，以烹调喻治国说服汤，被拜为相，辅佐五代商王。",
       "hook": "会做菜也会治国",
       "type": "人物",
       "level": "重要",
@@ -90,9 +104,17 @@
       "place": "亳",
       "cause": "汤重用伊尹为相",
       "consequence": "商初政局稳定",
-      "question": "伊尹是以什么比喻向商汤陈说治国之道的？",
+      "question": "「伊尹辅政」之后，局势发生了什么变化？",
+      "answer": "商初政局稳定",
       "source": "《史记·殷本纪》",
       "disputed": true,
+      "disputed_reason": "伊尹奴隶出身为后世传述，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "伊挚辅政",
+        "阿衡辅政",
+        "厨子出身的宰相"
+      ],
       "tags": [
         "人物",
         "商",
@@ -123,9 +145,15 @@
       "place": "桐宫",
       "cause": "太甲暴虐不遵汤法",
       "consequence": "太甲悔改，商政复稳",
-      "question": "太甲被伊尹放逐到什么地方？",
+      "question": "「____即位后暴虐乱德，伊尹将其放逐桐宫三年，待其悔过后迎回，____改过自新，诸侯归服」——此人是谁？",
+      "answer": "太甲",
       "source": "《史记·殷本纪》",
       "disputed": true,
+      "disputed_reason": "太甲放桐事迹据后世记载，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "宰相放逐君王"
+      ],
       "tags": [
         "制度",
         "商",
@@ -155,9 +183,15 @@
       "place": "隞",
       "cause": "王室争位内乱",
       "consequence": "诸侯不朝，国势衰落",
-      "question": "商代九世之乱始于哪位商王迁都？",
+      "question": "「仲丁迁隞」最终造成了什么局面？",
+      "answer": "诸侯不朝，国势衰落",
       "source": "《史记·殷本纪》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "商代纪年为推定约数",
+      "year_approx": true,
+      "aliases": [
+        "九世之乱开启"
+      ],
       "tags": [
         "灾变",
         "商",
@@ -187,9 +221,15 @@
       "place": "邢",
       "cause": "旧都受水患与内乱困扰",
       "consequence": "商势一度恢复",
-      "question": "祖乙将都城迁到了哪里？",
+      "question": "「____迁都于邢，商势稍有恢复，巫贤辅政」——空格处指的是谁？",
+      "answer": "祖乙",
       "source": "《史记·殷本纪》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "商代纪年为推定约数",
+      "year_approx": true,
+      "aliases": [
+        "迁都以避水患"
+      ],
       "tags": [
         "制度",
         "商",
@@ -219,9 +259,17 @@
       "place": "殷",
       "cause": "旧都奢侈腐化、河患频发",
       "consequence": "商都稳定，国势复兴",
-      "question": "盘庚迁殷的都城在今天哪个城市附近？",
+      "question": "盘庚迁都到哪里，商朝自此有什么变化？",
+      "answer": "迁都于殷，自此定居不再迁徙",
       "source": "《尚书·盘庚》",
       "disputed": false,
+      "disputed_reason": "商代纪年为推定约数",
+      "year_approx": true,
+      "aliases": [
+        "盘庚迁都",
+        "子旬迁殷",
+        "定都殷墟"
+      ],
       "tags": [
         "制度",
         "商",
@@ -251,9 +299,18 @@
       "place": "殷",
       "cause": "武丁励精图治任贤使能",
       "consequence": "商朝国力达到鼎盛",
-      "question": "武丁中兴时任用的贤相是谁？",
+      "question": "武丁中兴时辅政的贤相是谁，女将军是谁？",
+      "answer": "贤相傅说，女将军妇好",
       "source": "《史记·殷本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "武丁盛世",
+        "商高宗中兴",
+        "子昭中兴",
+        "贤相傅说与四方征伐"
+      ],
       "tags": [
         "人物",
         "商",
@@ -284,9 +341,15 @@
       "place": "殷墟",
       "cause": "商与周边方国战争频繁",
       "consequence": "商的疆域与威望扩大",
-      "question": "妇好墓出土于哪座商代都城遗址？",
+      "question": "「武丁王后____多次领兵征伐羌方、土方，主持祭祀」——空格处指的是谁？",
+      "answer": "妇好",
       "source": "妇好墓考古报告",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "女将军领兵出征"
+      ],
       "tags": [
         "战争",
         "商",
@@ -316,9 +379,17 @@
       "place": "殷墟",
       "cause": "商王凡事占卜并记录",
       "consequence": "为商史留下第一手史料",
-      "question": "甲骨文最早是在什么情况下被发现的？",
+      "question": "甲骨文主要刻在什么材料上，内容以什么为主？",
+      "answer": "龟甲与兽骨，内容以占卜卜辞为主",
       "source": "殷墟甲骨卜辞",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "殷墟甲骨文",
+        "卜辞",
+        "占卜刻辞"
+      ],
       "tags": [
         "文化",
         "商",
@@ -347,9 +418,15 @@
       "place": "殷墟",
       "cause": "商代青铜铸造技术成熟",
       "consequence": "彰显商王室的权力与工艺",
-      "question": "后母戊鼎出土于何地，重约多少？",
+      "question": "「后母戊鼎重832.84公斤，为现存最重青铜器，器主或为____为母戊所铸」——下文空格处的人物是谁？",
+      "answer": "祖庚",
       "source": "殷墟考古报告",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "商代纪年为推定约数",
+      "year_approx": true,
+      "aliases": [
+        "现存最重青铜器"
+      ],
       "tags": [
         "科技",
         "商",
@@ -379,9 +456,15 @@
       "place": "殷",
       "cause": "武丁去世后需稳定政局",
       "consequence": "商势维持而后渐衰",
-      "question": "武丁之后即位的两位商王是谁？",
+      "question": "「祖庚祖甲」因何而起？",
+      "answer": "武丁去世后需稳定政局",
       "source": "《史记·殷本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "武丁之后守成"
+      ],
       "tags": [
         "制度",
         "商",
@@ -411,9 +494,15 @@
       "place": "殷",
       "cause": "王权试图压倒神权",
       "consequence": "商王威望受损",
-      "question": "传说中射天的是哪位商王？",
+      "question": "「传____制作偶人称天神，与之博弈并射之，后被雷劈死」——空格处指的是谁？",
+      "answer": "武乙",
       "source": "《史记·殷本纪》",
       "disputed": true,
+      "disputed_reason": "武乙射天为后世传述，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "射天辱神之说"
+      ],
       "tags": [
         "文化",
         "商",
@@ -442,9 +531,17 @@
       "place": "殷",
       "cause": "帝乙去世，辛继位",
       "consequence": "商内忧外患加剧",
-      "question": "商朝最后一位君主的本名或庙号是什么？",
+      "question": "「帝辛即位」之后，局势发生了什么变化？",
+      "answer": "商内忧外患加剧",
       "source": "《史记·殷本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "纣王即位",
+        "商纣王即位",
+        "纣王登场"
+      ],
       "tags": [
         "人物",
         "商",
@@ -474,9 +571,15 @@
       "place": "朝歌",
       "cause": "纣沉湎酒色、加重刑罚",
       "consequence": "民心丧失，诸侯叛离",
-      "question": "酒池肉林的主人公是谁？",
+      "question": "「酒池肉林」之后，局势发生了什么变化？",
+      "answer": "民心丧失，诸侯叛离",
       "source": "《史记·殷本纪》",
       "disputed": true,
+      "disputed_reason": "酒池肉林描写经后世累积夸张，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "奢靡叙事的夸张"
+      ],
       "tags": [
         "灾变",
         "商",
@@ -508,9 +611,15 @@
       "place": "朝歌",
       "cause": "比干直谏触怒纣",
       "consequence": "商王室分裂，人心尽失",
-      "question": "比干、箕子、微子被孔子称为什么？",
+      "question": "「传纣剖____之心观七窍，囚箕子，微子出走」——此人是谁？",
+      "answer": "比干",
       "source": "《史记·殷本纪》",
       "disputed": true,
+      "disputed_reason": "比干剖心为后世传述，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "忠臣被害"
+      ],
       "tags": [
         "人物",
         "商",
@@ -544,9 +653,17 @@
       "place": "牧野",
       "cause": "纣失民心，周得诸侯拥戴",
       "consequence": "商朝灭亡，西周建立",
-      "question": "牧野之战中商军为何迅速溃败？",
+      "question": "牧野之战中商军为什么倒戈？",
+      "answer": "商军多为奴隶与战俘，不愿为纣王作战（前徒倒戈）",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "牧野大战",
+        "牧野战役",
+        "商军倒戈"
+      ],
       "tags": [
         "战争",
         "商",
@@ -579,9 +696,15 @@
       "place": "宋地",
       "cause": "周需安抚殷遗民",
       "consequence": "商文化在宋得以延续",
-      "question": "周朝封谁于宋以延续商祀？",
+      "question": "「周灭商后封____于宋，以奉商祀」——此人是谁？",
+      "answer": "微子",
       "source": "《史记·宋微子世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "微子封宋"
+      ],
       "tags": [
         "制度",
         "商",

@@ -25,9 +25,17 @@
       "place": "洛邑",
       "cause": "镐京残破需避犬戎",
       "consequence": "春秋争霸时代开启",
-      "question": "东周的都城在哪里？",
+      "question": "「____迁都洛邑，周王室直辖地缩小，依赖诸侯保护」——此人是谁？",
+      "answer": "周平王（平王）",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "平王东迁",
+        "东周开始",
+        "东周开启"
+      ],
       "tags": [
         "制度",
         "春秋",
@@ -40,7 +48,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zheng"
+        "zhengguo"
       ],
       "period": "春秋",
       "year": -722,
@@ -58,9 +66,15 @@
       "place": "郑地",
       "cause": "武姜宠爱共叔段欲夺位",
       "consequence": "郑庄公巩固王位称霸",
-      "question": "郑庄公的弟弟叫什么名字？",
+      "question": "「____纵容弟共叔段谋反后一举平定，又掘地见母和解」——空格处指的是谁？",
+      "answer": "郑庄公",
       "source": "《左传·隐公元年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "黄泉见母"
+      ],
       "tags": [
         "人物",
         "春秋",
@@ -74,7 +88,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zheng"
+        "zhengguo"
       ],
       "period": "春秋",
       "year": -707,
@@ -92,9 +106,16 @@
       "place": "繻葛",
       "cause": "周郑交恶，王师讨郑",
       "consequence": "周王室威望大跌",
-      "question": "繻葛之战中受伤的周天子是谁？",
+      "question": "郑军射中周天子——「繻葛之战」带来了什么结果？",
+      "answer": "周王室威望大跌",
       "source": "《左传·桓公五年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "繻葛战役",
+        "郑军射中周天子"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -108,7 +129,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi"
+        "qiguo"
       ],
       "period": "春秋",
       "year": -685,
@@ -126,9 +147,17 @@
       "place": "临淄",
       "cause": "齐国内乱，公子争位",
       "consequence": "桓公即位，管仲辅政",
-      "question": "齐桓公与谁争夺君位？",
+      "question": "「齐襄公被杀后，小白与公子纠争位，小白先入齐即位为桓公，任____为相，齐国走向霸业」——空格处指的是谁？",
+      "answer": "管仲",
       "source": "《史记·齐太公世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "姜小白即位",
+        "公子小白即位",
+        "小白与公子纠争位"
+      ],
       "tags": [
         "人物",
         "春秋",
@@ -142,7 +171,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi"
+        "qiguo"
       ],
       "period": "春秋",
       "year": -685,
@@ -160,9 +189,18 @@
       "place": "临淄",
       "cause": "齐需富国强兵图霸",
       "consequence": "齐国成为春秋首霸",
-      "question": "管仲改革中官山海指什么？",
+      "question": "管仲改革中按土地好坏分等征税的办法叫什么？",
+      "answer": "相地衰征",
       "source": "《国语·齐语》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "管仲变法",
+        "管夷吾改革",
+        "管敬仲改革",
+        "相地衰征"
+      ],
       "tags": [
         "经济",
         "春秋",
@@ -176,8 +214,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "lu",
-        "qi"
+        "luguo",
+        "qiguo"
       ],
       "period": "春秋",
       "year": -684,
@@ -195,9 +233,16 @@
       "place": "长勺",
       "cause": "齐强鲁弱入侵鲁国",
       "consequence": "鲁军以弱胜强",
-      "question": "曹刿论战中一鼓作气指什么？",
+      "question": "「长勺之战」因何而起？",
+      "answer": "齐强鲁弱入侵鲁国",
       "source": "《左传·庄公十年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "曹刿论战",
+        "长勺战役"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -211,7 +256,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi"
+        "qiguo"
       ],
       "period": "春秋",
       "year": -651,
@@ -229,9 +274,16 @@
       "place": "葵丘",
       "cause": "齐欲确立霸主地位",
       "consequence": "桓公成为春秋首位霸主",
-      "question": "齐桓公称霸的旗号是什么？",
+      "question": "尊王攘夷，霸业顶峰——「葵丘会盟」带来了什么结果？",
+      "answer": "桓公成为春秋首位霸主",
       "source": "《左传·僖公九年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "葵丘之盟",
+        "尊王攘夷"
+      ],
       "tags": [
         "外交",
         "春秋",
@@ -245,8 +297,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "song",
-        "chu"
+        "songguo",
+        "chuguo"
       ],
       "period": "春秋",
       "year": -638,
@@ -264,9 +316,16 @@
       "place": "泓水",
       "cause": "宋欲称霸挑战楚国",
       "consequence": "宋军大败，襄公受伤",
-      "question": "泓水之战中宋襄公坚持了什么原则？",
+      "question": "「泓水之战」最终造成了什么局面？",
+      "answer": "宋军大败，襄公受伤",
       "source": "《左传·僖公二十二年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "泓水战役",
+        "宋襄公讲仁义而败"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -280,7 +339,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "jin"
+        "jinguo"
       ],
       "period": "春秋",
       "year": -637,
@@ -292,19 +351,25 @@
       "type": "人物",
       "level": "重要",
       "people": [
-        "重耳",
+        "晋文公",
         "秦穆公"
       ],
       "place": "列国",
       "cause": "骊姬之乱迫使重耳出逃",
       "consequence": "重耳回国即位为晋文公",
-      "question": "重耳流亡了多少年？",
+      "question": "「晋公子重耳因骊姬之乱流亡____十九年，历经齐、楚、秦，终在秦穆公帮助下回国即位」——此事发生在何地？",
+      "answer": "列国",
       "source": "《史记·晋世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "流亡十九年终成霸主"
+      ],
       "tags": [
         "人物",
         "春秋",
-        "重耳",
+        "晋文公",
         "秦穆公",
         "列国"
       ]
@@ -314,8 +379,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "jin",
-        "chu"
+        "jinguo",
+        "chuguo"
       ],
       "period": "春秋",
       "year": -632,
@@ -333,9 +398,18 @@
       "place": "城濮",
       "cause": "晋楚争夺中原霸权",
       "consequence": "晋国称霸中原",
-      "question": "城濮之战中退避三舍的是谁？",
+      "question": "「城濮之战」最终造成了什么局面？",
+      "answer": "晋国称霸中原",
       "source": "《左传·僖公二十八年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "城濮大战",
+        "退避三舍",
+        "城濮战役",
+        "晋文公退避三舍胜楚"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -367,9 +441,15 @@
       "place": "西戎之地",
       "cause": "秦东进受晋阻挡转而西扩",
       "consequence": "秦称霸西戎，疆域大扩",
-      "question": "秦穆公称霸西戎得力于哪位谋士？",
+      "question": "「秦穆公霸西戎」因何而起？",
+      "answer": "秦东进受晋阻挡转而西扩",
       "source": "《史记·秦本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "由余来归"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -383,7 +463,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "chu"
+        "chuguo"
       ],
       "period": "春秋",
       "year": -606,
@@ -401,9 +481,15 @@
       "place": "洛邑",
       "cause": "楚势强盛觊觎中原",
       "consequence": "周室以德不在鼎回应",
-      "question": "问鼎中原的是哪位楚王？",
+      "question": "「____伐陆浑之戎后至洛邑观兵，问周使九鼎大小轻重，显露取代周室的野心」——此人是谁？",
+      "answer": "楚庄王",
       "source": "《左传·宣公三年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "问鼎中原"
+      ],
       "tags": [
         "外交",
         "春秋",
@@ -417,8 +503,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "chu",
-        "jin"
+        "chuguo",
+        "jinguo"
       ],
       "period": "春秋",
       "year": -597,
@@ -436,9 +522,15 @@
       "place": "邲地",
       "cause": "晋楚争夺郑国归属",
       "consequence": "楚国称霸中原",
-      "question": "邲之战的胜负双方是谁？",
+      "question": "「邲之战」发生在哪一年？",
+      "answer": "前597年",
       "source": "《左传·宣公十二年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "楚庄王大败晋军"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -452,7 +544,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "lu"
+        "luguo"
       ],
       "period": "春秋",
       "year": -594,
@@ -469,9 +561,15 @@
       "place": "鲁国",
       "cause": "私田大量出现，公田收入锐减",
       "consequence": "土地私有合法化，封建生产关系萌芽",
-      "question": "初税亩最早实行于哪个诸侯国？",
+      "question": "「____实行初税亩，不论公田私田一律按亩征税，土地私有得到变相承认，井田制由此加速瓦解」——下文空格处的人物是谁？",
+      "answer": "鲁宣公",
       "source": "《春秋左传·宣公十五年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "按亩征税"
+      ],
       "tags": [
         "经济",
         "重要",
@@ -484,8 +582,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "jin",
-        "chu"
+        "jinguo",
+        "chuguo"
       ],
       "period": "春秋",
       "year": -575,
@@ -503,9 +601,15 @@
       "place": "鄢陵",
       "cause": "晋楚争夺郑国与霸权",
       "consequence": "晋胜楚，霸权再易手",
-      "question": "鄢陵之战中受伤的楚王是谁？",
+      "question": "促成「鄢陵之战」的背景是什么？",
+      "answer": "晋楚争夺郑国与霸权",
       "source": "《左传·成公十六年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "鄢陵战役"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -519,7 +623,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "chu"
+        "chuguo"
       ],
       "period": "春秋",
       "year": -571,
@@ -536,9 +640,20 @@
       "place": "洛邑",
       "cause": "春秋礼崩乐坏，思想界求索出路",
       "consequence": "道家创立，与儒家并为中国思想两大源头",
-      "question": "《道德经》的作者是谁？",
+      "question": "老子姓什么名什么，著有什么著作？",
+      "answer": "姓李名耳，著《道德经》",
       "source": "《史记·老子韩非列传》",
       "disputed": true,
+      "disputed_reason": "老子生年与事迹据后世记载，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "道德经",
+        "老子出关",
+        "李耳与《道德经》",
+        "老聃与《道德经》",
+        "老子与道德经",
+        "约前571年生"
+      ],
       "tags": [
         "文化",
         "核心",
@@ -551,7 +666,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "lu"
+        "luguo"
       ],
       "period": "春秋",
       "year": -551,
@@ -568,9 +683,18 @@
       "place": "陬邑",
       "cause": "春秋礼崩乐坏需新思想",
       "consequence": "儒家学说创立",
-      "question": "孔子出生于哪个诸侯国？",
+      "question": "孔子在教育上开创了什么局面，主张什么？",
+      "answer": "创办私学，主张有教无类",
       "source": "《史记·孔子世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "孔子出生",
+        "孔丘诞生",
+        "仲尼诞生",
+        "儒家创始人降生鲁国"
+      ],
       "tags": [
         "文化",
         "春秋",
@@ -583,7 +707,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zheng"
+        "zhengguo"
       ],
       "period": "春秋",
       "year": -536,
@@ -601,9 +725,15 @@
       "place": "新郑",
       "cause": "郑需以法治整顿秩序",
       "consequence": "成文法公布的先声",
-      "question": "中国最早公布成文法的是谁？",
+      "question": "「子产铸刑书」最终造成了什么局面？",
+      "answer": "成文法公布的先声",
       "source": "《左传·昭公六年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "公布成文法于鼎"
+      ],
       "tags": [
         "制度",
         "春秋",
@@ -617,7 +747,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "wu"
+        "wuguo"
       ],
       "period": "春秋",
       "year": -512,
@@ -635,9 +765,15 @@
       "place": "吴国",
       "cause": "吴欲强军争霸",
       "consequence": "吴军战斗力大增",
-      "question": "孙子兵法共有多少篇？",
+      "question": "「____以兵法十三篇见吴王阖闾，斩吴王宠姬严明军纪，练成强军」——此人是谁？",
+      "answer": "孙武",
       "source": "《史记·孙子吴起列传》",
       "disputed": true,
+      "disputed_reason": "孙武见吴王、斩姬练兵事迹与系年据后世记载",
+      "year_approx": true,
+      "aliases": [
+        "十三篇兵法"
+      ],
       "tags": [
         "文化",
         "春秋",
@@ -651,8 +787,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "wu",
-        "chu"
+        "wuguo",
+        "chuguo"
       ],
       "period": "春秋",
       "year": -506,
@@ -671,9 +807,16 @@
       "place": "柏举",
       "cause": "吴楚长期交恶",
       "consequence": "楚都陷落，几近亡国",
-      "question": "柏举之战中吴军攻入了哪座都城？",
+      "question": "「柏举之战」因何而起？",
+      "answer": "吴楚长期交恶",
       "source": "《左传·定公四年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "柏举战役",
+        "吴军破楚入郢"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -688,7 +831,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "lu"
+        "luguo"
       ],
       "period": "春秋",
       "year": -497,
@@ -706,9 +849,17 @@
       "place": "列国",
       "cause": "鲁国政局动荡，孔子出走",
       "consequence": "儒学在游历中传播",
-      "question": "孔子周游列国历时多少年？",
+      "question": "「孔子周游列国」之后，局势发生了什么变化？",
+      "answer": "儒学在游历中传播",
       "source": "《史记·孔子世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "孔丘周游列国",
+        "仲尼周游列国",
+        "推行仁政"
+      ],
       "tags": [
         "文化",
         "春秋",
@@ -722,8 +873,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "yue",
-        "wu"
+        "yueguo",
+        "wuguo"
       ],
       "period": "春秋",
       "year": -473,
@@ -742,9 +893,18 @@
       "place": "姑苏",
       "cause": "勾践欲报夫椒之败",
       "consequence": "吴国灭亡，越称霸",
-      "question": "卧薪尝胆的主人公是谁？",
+      "question": "「____夫椒败后卧薪尝胆、十年生聚十年教训，终灭吴国，夫差自杀」——此人是谁？",
+      "answer": "勾践（越王勾践）",
       "source": "《史记·越王勾践世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "卧薪尝胆",
+        "越灭吴",
+        "越王勾践灭吴",
+        "鸠浅灭吴"
+      ],
       "tags": [
         "战争",
         "春秋",
@@ -759,7 +919,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "lu"
+        "luguo"
       ],
       "period": "战国",
       "year": -468,
@@ -776,9 +936,15 @@
       "place": "鲁国",
       "cause": "战乱频仍，百姓渴望止战互助",
       "consequence": "墨家成为战国显学，逻辑与科技成就突出",
-      "question": "主张兼爱非攻的是哪一家学派？",
+      "question": "「墨子创立墨家」的直接结果是什么？",
+      "answer": "墨家成为战国显学，逻辑与科技成就突出",
       "source": "《墨子》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "墨子生年约前468年，为约数",
+      "year_approx": true,
+      "aliases": [
+        "约前468年生"
+      ],
       "tags": [
         "文化",
         "重要",
@@ -791,10 +957,10 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "jin",
-        "han",
-        "zhao",
-        "wei"
+        "jinguo",
+        "hanguo",
+        "zhaoguo",
+        "weiguo"
       ],
       "period": "战国",
       "year": -453,
@@ -814,8 +980,15 @@
       "cause": "晋卿势力坐大，王室衰微",
       "consequence": "战国七雄格局形成",
       "question": "三家分晋指哪三家瓜分晋国？",
+      "answer": "韩、赵、魏三家",
       "source": "《史记·晋世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "韩赵魏分晋",
+        "韩赵魏瓜分晋国"
+      ],
       "tags": [
         "制度",
         "战国",
@@ -830,7 +1003,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "wei"
+        "weiguo"
       ],
       "period": "战国",
       "year": -445,
@@ -849,9 +1022,15 @@
       "place": "安邑",
       "cause": "魏需富国强兵图霸",
       "consequence": "魏国成为初期霸主",
-      "question": "李悝变法发生在哪国？",
+      "question": "「____任李悝变法：尽地力、平籴法、作法经」——下文空格处的人物是谁？",
+      "answer": "魏文侯",
       "source": "《史记·魏世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "李悝变法"
+      ],
       "tags": [
         "制度",
         "战国",
@@ -866,7 +1045,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zeng"
+        "zengguo"
       ],
       "period": "战国",
       "year": -433,
@@ -883,9 +1062,15 @@
       "place": "随县",
       "cause": "曾国国君厚葬，乐悬制度盛行",
       "consequence": "编钟实证先秦乐律体系与铸造水平",
-      "question": "曾侯乙编钟出土于哪位国君墓中？",
+      "question": "「曾侯乙编钟」发生的直接原因是什么？",
+      "answer": "曾国国君厚葬，乐悬制度盛行",
       "source": "《曾侯乙墓》发掘报告",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "曾侯乙编钟年代以墓主卒年推定，为约数",
+      "year_approx": true,
+      "aliases": [
+        "六十五件青铜钟"
+      ],
       "tags": [
         "科技",
         "重要",
@@ -898,7 +1083,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "chu"
+        "chuguo"
       ],
       "period": "战国",
       "year": -390,
@@ -916,9 +1101,15 @@
       "place": "郢都",
       "cause": "楚贵族势力阻碍强国",
       "consequence": "楚国一度强盛，吴起被杀",
-      "question": "吴起在楚国变法最终结局如何？",
+      "question": "「____在楚悼王支持下变法：废贵族世袭俸禄、整顿吏治、强兵」——下文空格处的人物是谁？",
+      "answer": "吴起",
       "source": "《史记·孙子吴起列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "吴起变法"
+      ],
       "tags": [
         "制度",
         "战国",
@@ -932,7 +1123,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi"
+        "qiguo"
       ],
       "period": "战国",
       "year": -386,
@@ -950,9 +1141,15 @@
       "place": "临淄",
       "cause": "田氏收买民心，长期把持齐政",
       "consequence": "田齐建立，后成战国七雄之一",
-      "question": "田氏代齐完成于哪一年？",
+      "question": "「田氏世代专齐政，____放逐齐康公于海岛，周安王命____为齐侯，姜太公一系的齐国就此被田氏取代」——此人是谁？",
+      "answer": "田和",
       "source": "《史记·田敬仲完世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "田和列为诸侯"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -966,7 +1163,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zou"
+        "zouguo"
       ],
       "period": "战国",
       "year": -372,
@@ -983,9 +1180,15 @@
       "place": "邹国",
       "cause": "战国兼并战争民不聊生",
       "consequence": "儒家仁政思想发展",
-      "question": "民贵君轻是谁提出的？",
+      "question": "「____生于邹国，继承孔子学说，倡仁政、民贵君轻、性善论」——下文空格处的人物是谁？",
+      "answer": "孟子",
       "source": "《史记·孟子荀卿列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "亚圣倡仁政民贵君轻"
+      ],
       "tags": [
         "文化",
         "战国",
@@ -998,7 +1201,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "song"
+        "songguo"
       ],
       "period": "战国",
       "year": -369,
@@ -1015,9 +1218,17 @@
       "place": "蒙地",
       "cause": "战国乱世士人求自保",
       "consequence": "道家思想大发展",
-      "question": "庄周梦蝶出自哪部作品？",
+      "question": "「庄子诞生」最终造成了什么局面？",
+      "answer": "道家思想大发展",
       "source": "《史记·老子韩非列传》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "庄子生年为约数",
+      "year_approx": true,
+      "aliases": [
+        "庄周诞生",
+        "南华真人诞生",
+        "逍遥游与齐物论"
+      ],
       "tags": [
         "文化",
         "战国",
@@ -1030,7 +1241,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "han"
+        "hanguo"
       ],
       "period": "战国",
       "year": -355,
@@ -1048,9 +1259,15 @@
       "place": "新郑",
       "cause": "韩弱小需整顿内政",
       "consequence": "韩国一度稳定",
-      "question": "申不害在哪国为相？",
+      "question": "「____以术治韩，整顿吏治、加强君权，韩国十五年无大患」——下文空格处的人物是谁？",
+      "answer": "申不害",
       "source": "《史记·老子韩非列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "术治韩国十五年"
+      ],
       "tags": [
         "制度",
         "战国",
@@ -1064,9 +1281,9 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi",
-        "wei",
-        "zhao"
+        "qiguo",
+        "weiguo",
+        "zhaoguo"
       ],
       "period": "战国",
       "year": -353,
@@ -1085,9 +1302,16 @@
       "place": "桂陵",
       "cause": "魏攻赵，齐出兵救援",
       "consequence": "魏军大败，赵围得解",
-      "question": "围魏救赵的谋划者是谁？",
+      "question": "「桂陵之战」之后，局势发生了什么变化？",
+      "answer": "魏军大败，赵围得解",
       "source": "《史记·孙子吴起列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "围魏救赵",
+        "桂陵战役"
+      ],
       "tags": [
         "战争",
         "战国",
@@ -1102,8 +1326,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi",
-        "wei"
+        "qiguo",
+        "weiguo"
       ],
       "period": "战国",
       "year": -341,
@@ -1121,9 +1345,16 @@
       "place": "马陵",
       "cause": "魏攻韩，齐出兵救援",
       "consequence": "魏军覆灭，霸业终结",
-      "question": "马陵之战中孙膑用了什么计策？",
+      "question": "「马陵之战」最终造成了什么局面？",
+      "answer": "魏军覆灭，霸业终结",
       "source": "《史记·孙子吴起列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "减灶诱敌",
+        "马陵战役"
+      ],
       "tags": [
         "战争",
         "战国",
@@ -1137,12 +1368,12 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "yan",
-        "zhao",
-        "han",
-        "wei",
-        "qi",
-        "chu"
+        "yanguo",
+        "zhaoguo",
+        "hanguo",
+        "weiguo",
+        "qiguo",
+        "chuguo"
       ],
       "period": "战国",
       "year": -333,
@@ -1159,9 +1390,16 @@
       "place": "洛阳",
       "cause": "秦势日强，六国需联合",
       "consequence": "六国一度联合抗秦",
-      "question": "苏秦合纵联合的是哪六国？",
+      "question": "佩六国相印抗秦——「苏秦合纵」带来了什么结果？",
+      "answer": "六国一度联合抗秦",
       "source": "《史记·苏秦列传》",
       "disputed": true,
+      "disputed_reason": "苏秦合纵的年代与事迹学界有争议，系年为约数",
+      "year_approx": true,
+      "aliases": [
+        "合纵抗秦",
+        "佩六国相印抗秦"
+      ],
       "tags": [
         "外交",
         "战国",
@@ -1174,8 +1412,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zhao",
-        "qi"
+        "zhaoguo",
+        "qiguo"
       ],
       "period": "战国",
       "year": -313,
@@ -1194,9 +1432,17 @@
       "place": "赵地",
       "cause": "儒学需适应战国现实",
       "consequence": "礼法思想影响秦汉",
-      "question": "荀子的两位著名弟子是谁？",
+      "question": "「荀子诞生」的直接结果是什么？",
+      "answer": "礼法思想影响秦汉",
       "source": "《史记·孟子荀卿列传》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "荀子生年为约数",
+      "year_approx": true,
+      "aliases": [
+        "荀况诞生",
+        "荀卿诞生",
+        "性恶论与礼法并重"
+      ],
       "tags": [
         "文化",
         "战国",
@@ -1211,7 +1457,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zhao"
+        "zhaoguo"
       ],
       "period": "战国",
       "year": -307,
@@ -1228,9 +1474,16 @@
       "place": "邯郸",
       "cause": "赵与胡人作战需骑兵",
       "consequence": "赵国军力大增",
-      "question": "胡服骑射发生在哪国？",
+      "question": "胡服骑射是哪位赵国君主推行的军事改革？",
+      "answer": "赵武灵王",
       "source": "《史记·赵世家》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "赵武灵王改革",
+        "赵武灵王学胡人骑兵"
+      ],
       "tags": [
         "制度",
         "战国",
@@ -1243,7 +1496,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi"
+        "qiguo"
       ],
       "period": "战国",
       "year": -300,
@@ -1262,9 +1515,16 @@
       "place": "临淄稷下",
       "cause": "社会变革需新思想",
       "consequence": "中国思想文化奠基",
-      "question": "稷下学宫位于哪个国家？",
+      "question": "百家争鸣中儒、道、法、墨四家的代表人物各举一位。",
+      "answer": "儒家孔子/孟子、道家老子/庄子、法家韩非、墨家墨子",
       "source": "《史记·孟子荀卿列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "诸子百家",
+        "儒道法墨名兵各派争锋"
+      ],
       "tags": [
         "文化",
         "战国",
@@ -1279,8 +1539,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "yan",
-        "qi"
+        "yanguo",
+        "qiguo"
       ],
       "period": "战国",
       "year": -284,
@@ -1299,9 +1559,16 @@
       "place": "临淄",
       "cause": "齐灭宋引发列国不满",
       "consequence": "齐几近亡国后复国",
-      "question": "乐毅伐齐后以火牛阵复国的是谁？",
+      "question": "「燕昭王用____率五国联军伐齐，连下七十余城，齐仅剩莒、即墨」——下文空格处的人物是谁？",
+      "answer": "乐毅",
       "source": "《史记·乐毅列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "五国伐齐",
+        "五国联军连下七十余城"
+      ],
       "tags": [
         "战争",
         "战国",
@@ -1316,7 +1583,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zhao",
+        "zhaoguo",
         "qin"
       ],
       "period": "战国",
@@ -1336,9 +1603,17 @@
       "place": "渑池",
       "cause": "秦欲压赵，赵需维护尊严",
       "consequence": "赵国尊严得保，将相和",
-      "question": "渑池之会后负荆请罪的是谁？",
+      "question": "「渑池之会」最终造成了什么局面？",
+      "answer": "赵国尊严得保，将相和",
       "source": "《史记·廉颇蔺相如列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "渑池会",
+        "完璧归赵",
+        "蔺相如完璧与击缶"
+      ],
       "tags": [
         "外交",
         "战国",
@@ -1353,8 +1628,8 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "qi",
-        "yan"
+        "qiguo",
+        "yanguo"
       ],
       "period": "战国",
       "year": -279,
@@ -1372,9 +1647,16 @@
       "place": "即墨",
       "cause": "齐仅剩即墨莒两城",
       "consequence": "齐国收复失地复国",
-      "question": "火牛阵是谁的计策？",
+      "question": "「田单火牛阵」的直接结果是什么？",
+      "answer": "齐国收复失地复国",
       "source": "《史记·田单列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "火牛阵",
+        "千牛夜袭复齐国"
+      ],
       "tags": [
         "战争",
         "战国",
@@ -1388,7 +1670,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "chu"
+        "chuguo"
       ],
       "period": "战国",
       "year": -278,
@@ -1406,9 +1688,18 @@
       "place": "汨罗江",
       "cause": "楚都陷落，屈原被流放",
       "consequence": "楚辞流传，端午习俗形成",
-      "question": "屈原投的是哪条江？",
+      "question": "楚都陷落，怀石自沉——「屈原投江」带来了什么结果？",
+      "answer": "楚辞流传，端午习俗形成",
       "source": "《史记·屈原贾生列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "屈原沉江",
+        "屈平投江",
+        "三闾大夫投江",
+        "楚都陷落"
+      ],
       "tags": [
         "文化",
         "战国",
@@ -1423,7 +1714,7 @@
       "regime": [
         "dongzhou",
         "qin",
-        "zhao"
+        "zhaoguo"
       ],
       "period": "战国",
       "year": -260,
@@ -1442,9 +1733,18 @@
       "place": "长平",
       "cause": "秦赵争夺上党郡",
       "consequence": "赵军覆灭，秦统一加速",
-      "question": "长平之战中赵军主将是谁？",
+      "question": "长平之战中秦将白起坑杀的是哪国降卒，赵军主将是谁？",
+      "answer": "赵国降卒，主将赵括",
       "source": "《史记·白起王翦列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "长平大战",
+        "白起坑赵",
+        "长平战役",
+        "白起坑杀赵降卒"
+      ],
       "tags": [
         "战争",
         "战国",
@@ -1459,9 +1759,9 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "zhao",
-        "wei",
-        "chu",
+        "zhaoguo",
+        "weiguo",
+        "chuguo",
         "qin"
       ],
       "period": "战国",
@@ -1481,9 +1781,16 @@
       "place": "邯郸",
       "cause": "长平后秦欲灭赵",
       "consequence": "秦军败退，赵得保全",
-      "question": "窃符救赵的主人公是谁？",
+      "question": "「邯郸之战」之后，局势发生了什么变化？",
+      "answer": "秦军败退，赵得保全",
       "source": "《史记·魏公子列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "窃符救赵",
+        "邯郸战役"
+      ],
       "tags": [
         "战争",
         "战国",
@@ -1499,7 +1806,7 @@
       "regime": [
         "dongzhou",
         "qin",
-        "shu"
+        "gushu"
       ],
       "period": "战国",
       "year": -256,
@@ -1516,9 +1823,16 @@
       "place": "都江堰",
       "cause": "岷江水患与灌溉需求",
       "consequence": "成都平原农业大兴",
-      "question": "都江堰的主持修建者是谁？",
+      "question": "都江堰由秦国蜀郡守谁主持修建？",
+      "answer": "李冰（父子）",
       "source": "《史记·河渠书》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "都江堰",
+        "李冰治水"
+      ],
       "tags": [
         "科技",
         "战国",
@@ -1549,9 +1863,15 @@
       "place": "洛邑",
       "cause": "周王室衰微无力自保",
       "consequence": "周朝正式灭亡",
-      "question": "周朝灭亡于哪一年，被谁所灭？",
+      "question": "周国（西周公国）被哪位秦王所灭？",
+      "answer": "秦昭襄王",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "秦灭西周公国"
+      ],
       "tags": [
         "制度",
         "战国",
@@ -1583,9 +1903,15 @@
       "place": "邯郸",
       "cause": "异人在赵为质不得志",
       "consequence": "吕不韦掌秦国大权",
-      "question": "奇货可居指的是吕不韦投资谁？",
+      "question": "「商人____资助秦质子异人（子楚）回国继位，自己拜相封侯」——下文空格处的人物是谁？",
+      "answer": "吕不韦",
       "source": "《史记·吕不韦列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "奇货可居"
+      ],
       "tags": [
         "经济",
         "战国",
@@ -1599,7 +1925,7 @@
       "dynasty": "东周",
       "regime": [
         "dongzhou",
-        "yan",
+        "yanguo",
         "qin"
       ],
       "period": "战国",
@@ -1614,21 +1940,27 @@
       "people": [
         "荆轲",
         "太子丹",
-        "嬴政",
+        "秦始皇",
         "秦舞阳"
       ],
       "place": "咸阳",
       "cause": "秦灭韩破赵，燕国危在旦夕",
       "consequence": "行刺失败，秦加速灭燕统一进程",
-      "question": "荆轲刺秦王时献上的地图里藏着什么？",
+      "question": "「荆轲刺秦王」发生的直接原因是什么？",
+      "answer": "秦灭韩破赵，燕国危在旦夕",
       "source": "《史记·刺客列传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "图穷匕见"
+      ],
       "tags": [
         "人物",
         "重要",
         "荆轲",
         "太子丹",
-        "嬴政",
+        "秦始皇",
         "秦舞阳",
         "咸阳"
       ]

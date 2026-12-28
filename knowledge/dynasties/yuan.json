@@ -8,8 +8,8 @@
       "id": "chengjisihan-1206",
       "dynasty": "元",
       "regime": [
-        "mongol",
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1206,
@@ -21,17 +21,27 @@
       "type": "人物",
       "level": "核心",
       "people": [
-        "铁木真"
+        "成吉思汗"
       ],
       "place": "斡难河",
       "cause": "蒙古诸部混战，铁木真逐一收服",
       "consequence": "蒙古帝国建立，西征南伐开启",
-      "question": "这个人物的关键抉择是什么，后人该如何评价？",
+      "question": "铁木真在斡难河畔被推举为汗时称号是什么？",
+      "answer": "成吉思汗",
       "source": "《元史》《蒙古秘史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "蒙古帝国建立",
+        "铁木真称汗",
+        "铁木真建蒙古帝国",
+        "元太祖建蒙古帝国",
+        "斡难河畔称汗"
+      ],
       "tags": [
         "人物",
-        "铁木真",
+        "成吉思汗",
         "斡难河"
       ]
     },
@@ -39,13 +49,13 @@
       "id": "zhongdu-xianluo-1215",
       "dynasty": "元",
       "regime": [
-        "mongol",
         "yuan",
+        "mongol",
         "jin"
       ],
       "period": "蒙古帝国时期",
       "year": 1215,
-      "era_name": "蒙古伐金",
+      "era_name": "无年号",
       "title": "蒙古攻陷金中都",
       "subtitle": "燕京城破",
       "back": "蒙古军攻陷金中都燕京，掠走财物工匠，金朝被迫退守河南，华北归蒙古控制。",
@@ -59,9 +69,15 @@
       "place": "中都燕京",
       "cause": "野狐岭后金军无力守华北",
       "consequence": "蒙古控华北，金势大衰",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
+      "question": "「蒙古攻陷金中都」的直接结果是什么？",
+      "answer": "蒙古控华北，金势大衰",
       "source": "《元史》《蒙古秘史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "燕京城破"
+      ],
       "tags": [
         "战争",
         "成吉思汗",
@@ -73,8 +89,8 @@
       "id": "xizheng-1219",
       "dynasty": "元",
       "regime": [
-        "mongol",
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1219,
@@ -92,9 +108,18 @@
       "place": "撒马尔罕",
       "cause": "花剌子模杀蒙古商队与使者",
       "consequence": "花剌子模亡，蒙古威震欧亚",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
+      "question": "成吉思汗西征花剌子模的起因是什么？",
+      "answer": "花剌子模杀害蒙古商队与使者",
       "source": "《元史》《蒙古秘史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "成吉思汗西征",
+        "铁木真西征花剌子模",
+        "元太祖西征花剌子模",
+        "铁骑踏碎中亚"
+      ],
       "tags": [
         "战争",
         "成吉思汗",
@@ -106,8 +131,8 @@
       "id": "chengjisihan-si-1227",
       "dynasty": "元",
       "regime": [
-        "mongol",
         "yuan",
+        "mongol",
         "xixia"
       ],
       "period": "蒙古帝国时期",
@@ -125,9 +150,18 @@
       "place": "六盘山一带",
       "cause": "年老征战，病逝军中",
       "consequence": "窝阔台继位，灭金计划延续",
-      "question": "这个人物的关键抉择是什么，后人该如何评价？",
+      "question": "成吉思汗病逝于征讨哪一政权途中？",
+      "answer": "西夏",
       "source": "《元史》《蒙古秘史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "成吉思汗之死",
+        "铁木真病逝",
+        "元太祖病逝",
+        "一代天骄落幕"
+      ],
       "tags": [
         "人物",
         "成吉思汗",
@@ -138,12 +172,12 @@
       "id": "wokuotai-1229",
       "dynasty": "元",
       "regime": [
-        "mongol",
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1229,
-      "era_name": "蒙古汗位",
+      "era_name": "无年号",
       "title": "窝阔台即位",
       "subtitle": "帝国第二任大汗",
       "back": "窝阔台在忽里台大会即位，推行税制、建哈拉和林城，蒙古由征服转向治理。",
@@ -157,9 +191,15 @@
       "place": "哈拉和林",
       "cause": "成吉思汗遗命传位窝阔台",
       "consequence": "蒙古制度初建，继续灭金攻宋",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
+      "question": "「窝阔台即位」发生的直接原因是什么？",
+      "answer": "成吉思汗遗命传位窝阔台",
       "source": "《元史》《蒙古秘史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "帝国第二任大汗"
+      ],
       "tags": [
         "制度",
         "窝阔台",
@@ -171,7 +211,8 @@
       "id": "yelv-chucai-1230",
       "dynasty": "元",
       "regime": [
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1230,
@@ -189,9 +230,15 @@
       "place": "哈拉和林",
       "cause": "蒙古灭金在即，中原治理无章法",
       "consequence": "汉法税制确立，中原免于屠戮荒废",
-      "question": "为蒙古制定税制的契丹大臣是谁？",
+      "question": "「____说服窝阔台设十路课税使，按户地征税得银帛粟巨万，蒙古统治由掠夺转向赋税治理」——空格处指的是谁？",
+      "answer": "耶律楚材",
       "source": "《元史·耶律楚材传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "十路课税使"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -204,8 +251,8 @@
       "id": "xulie-wu-1256",
       "dynasty": "元",
       "regime": [
-        "mongol",
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1256,
@@ -222,9 +269,16 @@
       "place": "巴格达",
       "cause": "蒙哥命弟弟经略西亚",
       "consequence": "伊儿汗国建立，阿拉伯帝国终结",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「旭烈兀率军西征，攻陷____灭阿拔斯王朝，建立伊儿汗国，蒙古势力抵地中海」——此事发生在何地？",
+      "answer": "巴格达",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "旭烈兀西征",
+        "巴格达陷落"
+      ],
       "tags": [
         "战争",
         "旭烈兀",
@@ -235,13 +289,13 @@
       "id": "mengge-si-1259",
       "dynasty": "元",
       "regime": [
-        "mongol",
         "yuan",
+        "mongol",
         "nansong"
       ],
       "period": "蒙古帝国时期",
       "year": 1259,
-      "era_name": "蒙古攻宋",
+      "era_name": "无年号",
       "title": "蒙哥之死与汗位之争",
       "subtitle": "钓鱼城下的转折",
       "back": "蒙哥死于钓鱼城下，忽必烈与阿里不哥争位，蒙古扩张暂停，南宋得喘息之机。",
@@ -256,9 +310,18 @@
       "place": "合州钓鱼城",
       "cause": "蒙哥亲征四川，死于钓鱼城军中，死因有受伤、染疫诸说",
       "consequence": "汗位之争，蒙古分裂加剧",
-      "question": "这场动荡的根源是什么，朝廷的处置得当吗？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「____死于钓鱼城下，忽必烈与阿里不哥争位，蒙古扩张暂停，南宋得喘息之机」——空格处指的是谁？",
+      "answer": "蒙哥",
+      "source": "《元史》",
       "disputed": true,
+      "disputed_reason": "蒙哥死因（病死/中箭）有争议",
+      "year_approx": false,
+      "aliases": [
+        "汗位之争",
+        "元宪宗之死与汗位之争",
+        "蒙哥汗之死与汗位之争",
+        "钓鱼城下的转折"
+      ],
       "tags": [
         "灾变",
         "蒙哥",
@@ -271,12 +334,12 @@
       "id": "hubilie-1260",
       "dynasty": "元",
       "regime": [
-        "mongol",
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1260,
-      "era_name": "中统元年",
+      "era_name": "蒙古·中统元年",
       "title": "忽必烈即位",
       "subtitle": "建元中统开新局",
       "back": "忽必烈在开平即位，建元中统，任用汉臣、行汉法，与阿里不哥的战争最终获胜。",
@@ -290,9 +353,18 @@
       "place": "开平府",
       "cause": "蒙哥死后诸王拥立分歧",
       "consequence": "忽必烈胜出，元朝奠基",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「____在开平即位，建元中统，任用汉臣、行汉法，与阿里不哥的战争最终获胜」——空格处指的是谁？",
+      "answer": "忽必烈",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "忽必烈称汗",
+        "元世祖即位",
+        "薛禅汗即位",
+        "建元中统开新局"
+      ],
       "tags": [
         "制度",
         "忽必烈",
@@ -309,7 +381,7 @@
       ],
       "period": "蒙古帝国时期",
       "year": 1260,
-      "era_name": "中统元年",
+      "era_name": "蒙古·中统元年",
       "title": "中统钞发行",
       "subtitle": "纸币统一全国",
       "back": "忽必烈发行中统元宝钞，以银为本、全国通行，纸币制度在元朝达到空前规模。",
@@ -323,9 +395,15 @@
       "place": "开平、大都",
       "cause": "需统一货币治理汉地财政",
       "consequence": "中统钞行用，纸币体系确立",
-      "question": "这一经济举措背后的财政逻辑是什么，效果如何？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「中统钞发行」最终造成了什么局面？",
+      "answer": "中统钞行用，纸币体系确立",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "纸币统一全国"
+      ],
       "tags": [
         "经济",
         "忽必烈",
@@ -337,12 +415,12 @@
       "id": "dingdu-yanjing-1264",
       "dynasty": "元",
       "regime": [
-        "mongol",
-        "yuan"
+        "yuan",
+        "mongol"
       ],
       "period": "蒙古帝国时期",
       "year": 1264,
-      "era_name": "至元元年",
+      "era_name": "蒙古·至元元年",
       "title": "定都燕京",
       "subtitle": "政治中心南移",
       "back": "忽必烈定都燕京改称中都，后营建大都，蒙古政权重心由草原转入中原汉地。",
@@ -355,9 +433,15 @@
       "place": "燕京中都",
       "cause": "需就近治理汉地与攻宋",
       "consequence": "大都兴建，元朝格局成形",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「定都燕京」发生在哪一年？",
+      "answer": "1264年",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "政治中心南移"
+      ],
       "tags": [
         "制度",
         "忽必烈",
@@ -373,7 +457,7 @@
       ],
       "period": "元前期",
       "year": 1271,
-      "era_name": "至元八年",
+      "era_name": "元·至元八年",
       "title": "建国号大元",
       "subtitle": "取易经乾元之义",
       "back": "忽必烈取《易经》大哉乾元之义，建国号大元，蒙古政权正式以中原王朝面貌登场。",
@@ -387,9 +471,17 @@
       "place": "大都",
       "cause": "忽必烈行汉法，需正统国号",
       "consequence": "元朝建立，灭宋进程加速",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "忽必烈建国号大元取自哪部经典的什么说法？",
+      "answer": "《易经》大哉乾元",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "元朝建立",
+        "大元建国",
+        "取易经乾元之义"
+      ],
       "tags": [
         "制度",
         "忽必烈",
@@ -406,7 +498,7 @@
       ],
       "period": "元前期",
       "year": 1275,
-      "era_name": "至元十二年",
+      "era_name": "元·至元十二年",
       "title": "伯颜大举南征",
       "subtitle": "元军顺江东下",
       "back": "伯颜率元军出襄阳顺江东下，连克鄂州、建康，南宋长江防线崩溃，临安危在旦夕。",
@@ -420,9 +512,17 @@
       "place": "鄂州、建康",
       "cause": "襄阳陷落后元军无阻",
       "consequence": "南宋主力溃散，临安将陷",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "伯颜率元军南征时南宋权相贾似道在哪里溃败？",
+      "answer": "丁家洲",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "伯颜南征",
+        "伯颜丞相大举南征",
+        "元军顺江东下"
+      ],
       "tags": [
         "战争",
         "伯颜",
@@ -438,7 +538,7 @@
       ],
       "period": "元前期",
       "year": 1275,
-      "era_name": "至元十二年",
+      "era_name": "元·至元十二年",
       "title": "马可波罗来华",
       "subtitle": "威尼斯商人抵上都，游记传欧洲",
       "back": "威尼斯商人马可波罗随父叔经丝绸之路抵达上都觐见忽必烈，在华十七年，归国后口述游记，激起欧洲对东方的向往。",
@@ -452,9 +552,15 @@
       "place": "上都",
       "cause": "蒙古帝国打通欧亚商路，商人东来",
       "consequence": "《马可波罗游记》促进东西方交流",
-      "question": "来华的威尼斯商人旅行家是谁？",
+      "question": "威尼斯商人抵上都，游记传欧洲——「马可波罗来华」带来了什么结果？",
+      "answer": "《马可波罗游记》促进东西方交流",
       "source": "《马可波罗游记》",
       "disputed": true,
+      "disputed_reason": "马可波罗抵华年份约1275年，游记记载真实性有争议",
+      "year_approx": true,
+      "aliases": [
+        "威尼斯商人抵上都"
+      ],
       "tags": [
         "外交",
         "重要",
@@ -472,7 +578,7 @@
       ],
       "period": "元前期",
       "year": 1277,
-      "era_name": "至元十四年",
+      "era_name": "元·至元十四年",
       "title": "泉州港与蒲寿庚",
       "subtitle": "海上丝路的枢纽",
       "back": "蒲寿庚降元后泉州港贸易大盛，元朝设市舶司，海上丝绸之路进入鼎盛期。",
@@ -486,9 +592,15 @@
       "place": "泉州",
       "cause": "南宋海贸基础与元招徕政策",
       "consequence": "泉州成世界级港口",
-      "question": "这一经济举措背后的财政逻辑是什么，效果如何？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「____降元后泉州港贸易大盛，元朝设市舶司，海上丝绸之路进入鼎盛期」——此人是谁？",
+      "answer": "蒲寿庚",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "海上丝路的枢纽"
+      ],
       "tags": [
         "经济",
         "蒲寿庚",
@@ -504,7 +616,7 @@
       ],
       "period": "元前期",
       "year": 1279,
-      "era_name": "至元十六年",
+      "era_name": "元·至元十六年",
       "title": "四等人制",
       "subtitle": "蒙古色目汉人南人，等级分明",
       "back": "元灭宋后逐渐形成四等人制：蒙古人、色目人、汉人、南人待遇与科举名额各异，并非一次颁布，民族等级激化社会矛盾。",
@@ -517,9 +629,16 @@
       "place": "大都",
       "cause": "蒙古以少数统治多数，需分层笼络压制",
       "consequence": "民族矛盾尖锐，成为元末动乱根源之一",
-      "question": "元朝将人口分为几等？",
+      "question": "元朝四等人制把居民分为哪四等？",
+      "answer": "蒙古人、色目人、汉人、南人",
       "source": "《元史·刑法志》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "四等人制逐渐形成，1279年为标志年",
+      "year_approx": true,
+      "aliases": [
+        "四等民制",
+        "蒙古色目汉人南人"
+      ],
       "tags": [
         "制度",
         "核心",
@@ -535,7 +654,7 @@
       ],
       "period": "元前期",
       "year": 1280,
-      "era_name": "至元十七年",
+      "era_name": "元·至元十七年",
       "title": "授时历颁行",
       "subtitle": "郭守敬的天文成就",
       "back": "郭守敬等编成授时历，精密度领先世界，行用三百余年，元朝科技成就的代表。",
@@ -549,9 +668,15 @@
       "place": "大都",
       "cause": "旧历误差大，需修订历法",
       "consequence": "授时历颁行，影响东亚",
-      "question": "这项成就为何出现在此时，它改变了什么？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "郭守敬的天文成就——「授时历颁行」带来了什么结果？",
+      "answer": "授时历颁行，影响东亚",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "郭守敬的天文成就"
+      ],
       "tags": [
         "科技",
         "郭守敬",
@@ -567,7 +692,7 @@
       ],
       "period": "元前期",
       "year": 1281,
-      "era_name": "至元十八年",
+      "era_name": "元·至元十八年",
       "title": "弘安之役败于日本",
       "subtitle": "神风吞没元军舰队",
       "back": "元军第二次东征日本，遭台风袭击舰队覆没，十万军士葬身海底，日本称之为神风。",
@@ -581,9 +706,18 @@
       "place": "博多湾",
       "cause": "日本拒纳贡，元欲征服之",
       "consequence": "元军惨败，东征计划放弃",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "弘安之役中元军舰队覆没的主要原因是什么？",
+      "answer": "台风袭击（日本称神风）",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "弘安之役",
+        "元日战争",
+        "神风",
+        "神风吞没元军舰队"
+      ],
       "tags": [
         "战争",
         "忽必烈",
@@ -599,7 +733,7 @@
       ],
       "period": "元前期",
       "year": 1281,
-      "era_name": "至元十八年",
+      "era_name": "元·至元十八年",
       "title": "元设澎湖巡检司",
       "subtitle": "台澎地区首设行政机构",
       "back": "元廷在澎湖设巡检司，隶福建同安县，巡逻查缉、兼办盐课，为中央政权在台澎地区最早的行政建制，设治年份有1281与1292两说。",
@@ -612,9 +746,15 @@
       "place": "澎湖",
       "cause": "澎湖汉人聚居日多，海防与盐课需官治",
       "consequence": "澎湖正式纳入版图，明清沿置",
-      "question": "元朝在澎湖设立的机构叫什么？",
+      "question": "「元设澎湖巡检司」因何而起？",
+      "answer": "澎湖汉人聚居日多，海防与盐课需官治",
       "source": "《元史·地理志》",
       "disputed": true,
+      "disputed_reason": "澎湖巡检司设治年份有1281与1292两说",
+      "year_approx": true,
+      "aliases": [
+        "台澎地区首设行政机构"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -630,7 +770,7 @@
       ],
       "period": "元前期",
       "year": 1282,
-      "era_name": "至元十九年",
+      "era_name": "元·至元十九年",
       "title": "阿合马被杀",
       "subtitle": "理财权臣的下场",
       "back": "权臣阿合马专权敛财被王著等刺杀，忽必烈清算其党羽，元朝财政路线一度调整。",
@@ -645,9 +785,15 @@
       "place": "大都",
       "cause": "阿合马专权腐败，民怨沸腾",
       "consequence": "阿合马党被清算，理财政策调整",
-      "question": "这个人物的关键抉择是什么，后人该如何评价？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「权臣阿合马专权敛财被____等刺杀，忽必烈清算其党羽，元朝财政路线一度调整」——下文空格处的人物是谁？",
+      "answer": "王著",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "理财权臣的下场"
+      ],
       "tags": [
         "人物",
         "阿合马",
@@ -664,7 +810,7 @@
       ],
       "period": "元前期",
       "year": 1284,
-      "era_name": "至元二十一年",
+      "era_name": "元·至元二十一年",
       "title": "行省制度定型",
       "subtitle": "省制影响至今",
       "back": "元朝在各地设行中书省，行省成为地方最高行政区划，中国省制由此定型沿用至今。",
@@ -677,9 +823,16 @@
       "place": "大都及各行省",
       "cause": "疆域空前辽阔需分层治理",
       "consequence": "行省制确立，影响深远",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "元朝行省制度中，行省的全称是什么？",
+      "answer": "行中书省",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "行省制",
+        "省制影响至今"
+      ],
       "tags": [
         "制度",
         "忽必烈",
@@ -694,7 +847,7 @@
       ],
       "period": "元前期",
       "year": 1287,
-      "era_name": "至元二十四年",
+      "era_name": "元·至元二十四年",
       "title": "乃颜之乱",
       "subtitle": "宗王叛乱亲征平定",
       "back": "东道宗王乃颜叛乱，忽必烈抱病亲征平定，蒙古宗王势力受挫，中央集权加强。",
@@ -708,9 +861,16 @@
       "place": "辽东",
       "cause": "宗王不满忽必烈汉化集权",
       "consequence": "叛乱平定，东北安定",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「乃颜之乱」的直接结果是什么？",
+      "answer": "叛乱平定，东北安定",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "乃颜叛乱",
+        "宗王叛乱亲征平定"
+      ],
       "tags": [
         "战争",
         "忽必烈",
@@ -726,7 +886,7 @@
       ],
       "period": "元前期",
       "year": 1288,
-      "era_name": "至元二十五年",
+      "era_name": "元·至元二十五年",
       "title": "宣政院设立",
       "subtitle": "统辖西藏政教，中央治藏定制",
       "back": "忽必烈设宣政院，掌全国佛教事务并统辖西藏地区军政，西藏正式纳入中央行政管辖，治藏制度由此定型。",
@@ -740,9 +900,15 @@
       "place": "大都",
       "cause": "元朝统一后需将西藏纳入中央治理",
       "consequence": "中央治藏制度确立，延续后世",
-      "question": "元朝统辖西藏事务的机构叫什么？",
+      "question": "「宣政院设立」最终造成了什么局面？",
+      "answer": "中央治藏制度确立，延续后世",
       "source": "《元史·世祖本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "统辖西藏政教"
+      ],
       "tags": [
         "制度",
         "重要",
@@ -759,7 +925,7 @@
       ],
       "period": "元中期",
       "year": 1294,
-      "era_name": "至元三十一年",
+      "era_name": "元·至元三十一年",
       "title": "成宗守成",
       "subtitle": "元朝相对稳定期",
       "back": "成宗铁穆耳即位，减轻赋役、整顿钞法，元朝进入相对稳定期，然财政亏空渐显。",
@@ -772,9 +938,15 @@
       "place": "大都",
       "cause": "忽必烈崩，皇孙继位",
       "consequence": "政局稳定，财政压力累积",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「成宗____即位，减轻赋役、整顿钞法，元朝进入相对稳定期，然财政亏空渐显」——此人是谁？",
+      "answer": "铁穆耳",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "元朝相对稳定期"
+      ],
       "tags": [
         "制度",
         "铁穆耳",
@@ -789,7 +961,7 @@
       ],
       "period": "元中期",
       "year": 1294,
-      "era_name": "至元三十一年",
+      "era_name": "元·至元三十一年",
       "title": "忽必烈逝世",
       "subtitle": "元世祖的遗产",
       "back": "忽必烈病逝大都，在位三十五年完成统一、建元朝制度，然财政与继承问题留给后人。",
@@ -803,9 +975,17 @@
       "place": "大都",
       "cause": "年老病逝",
       "consequence": "成宗即位，元朝进入守成期",
-      "question": "这个人物的关键抉择是什么，后人该如何评价？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「____病逝大都，在位三十五年完成统一、建元朝制度，然财政与继承问题留给后人」——此人是谁？",
+      "answer": "忽必烈",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "元世祖逝世",
+        "薛禅汗逝世",
+        "元世祖的遗产"
+      ],
       "tags": [
         "人物",
         "忽必烈",
@@ -821,7 +1001,7 @@
       ],
       "period": "元前期",
       "year": 1295,
-      "era_name": "元贞元年",
+      "era_name": "元·元贞元年",
       "title": "黄道婆推广棉纺",
       "subtitle": "崖州学艺归，松江棉纺革新",
       "back": "黄道婆自海南崖州学得黎族棉纺技术，归松江乌泥泾革新纺车织机，松江棉布衣被天下。",
@@ -834,9 +1014,15 @@
       "place": "乌泥泾",
       "cause": "江南棉纺工具落后，产量低下",
       "consequence": "松江成棉纺中心，棉布取代麻布",
-      "question": "革新棉纺技术的元代妇女是谁？",
+      "question": "「黄道婆推广棉纺」之后，局势发生了什么变化？",
+      "answer": "松江成棉纺中心，棉布取代麻布",
       "source": "《南村辍耕录》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "黄道婆归乡推广棉纺年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "崖州学艺归"
+      ],
       "tags": [
         "科技",
         "重要",
@@ -852,7 +1038,7 @@
       ],
       "period": "元中期",
       "year": 1300,
-      "era_name": "大德四年",
+      "era_name": "元·大德四年",
       "title": "关汉卿《窦娥冤》",
       "subtitle": "六月飞雪，元曲悲剧巅峰",
       "back": "关汉卿作杂剧《窦娥冤》，写窦娥蒙冤被斩、六月飞雪三年大旱，揭露吏治黑暗，成中国古典悲剧代表。",
@@ -865,9 +1051,16 @@
       "place": "大都",
       "cause": "元代文人仕进无门，投身杂剧创作",
       "consequence": "元曲与唐诗宋词并称，窦娥冤传世",
-      "question": "《窦娥冤》的作者是谁？",
+      "question": "「____作杂剧《窦娥冤》，写窦娥蒙冤被斩、六月飞雪三年大旱，揭露吏治黑暗，成中国古典悲剧代表」——空格处指的是谁？",
+      "answer": "关汉卿",
       "source": "《录鬼簿》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "《窦娥冤》创作年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "关汉卿窦娥冤",
+        "六月飞雪"
+      ],
       "tags": [
         "文化",
         "重要",
@@ -883,7 +1076,7 @@
       ],
       "period": "元中期",
       "year": 1313,
-      "era_name": "皇庆二年",
+      "era_name": "元·皇庆二年",
       "title": "恢复科举",
       "subtitle": "停废八十年的考试重启",
       "back": "仁宗下诏恢复科举，次年开考，汉族士人重获入仕通道，元朝汉化迈出重要一步。",
@@ -897,9 +1090,16 @@
       "place": "大都",
       "cause": "儒臣推动，元需汉族人才治理",
       "consequence": "科举恢复，士人归心",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "元朝恢复科举是在哪位皇帝在位时？",
+      "answer": "元仁宗爱育黎拔力八达",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "元朝恢复科举",
+        "停废八十年的考试重启"
+      ],
       "tags": [
         "制度",
         "爱育黎拔力八达",
@@ -915,7 +1115,7 @@
       ],
       "period": "元中期",
       "year": 1323,
-      "era_name": "至治三年",
+      "era_name": "元·至治三年",
       "title": "南坡之变",
       "subtitle": "英宗遇弑权臣当道",
       "back": "英宗锐意改革触怒权臣铁失等，在南坡被弑，泰定帝即位，元朝皇位更迭加速。",
@@ -930,9 +1130,16 @@
       "place": "南坡",
       "cause": "英宗改革削权臣势力",
       "consequence": "英宗被弑，政局动荡",
-      "question": "这场动荡的根源是什么，朝廷的处置得当吗？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「南坡之变」发生在哪一年？",
+      "answer": "1323年",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "南坡事变",
+        "英宗遇弑权臣当道"
+      ],
       "tags": [
         "灾变",
         "硕德八剌",
@@ -949,7 +1156,7 @@
       ],
       "period": "元中期",
       "year": 1328,
-      "era_name": "天历元年",
+      "era_name": "元·天历元年",
       "title": "两都之战",
       "subtitle": "大都上都兵戎相见",
       "back": "泰定帝死后，大都派拥立图帖睦尔、上都派拥立阿速吉八，两都交战，大都获胜。",
@@ -964,9 +1171,16 @@
       "place": "大都、上都",
       "cause": "皇位继承无序，权臣操纵",
       "consequence": "文宗即位，权臣燕铁木儿专权",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「泰定帝死后，大都派拥立____、上都派拥立阿速吉八，两都交战，大都获胜」——下文空格处的人物是谁？",
+      "answer": "图帖睦尔",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "两都战役",
+        "大都上都兵戎相见"
+      ],
       "tags": [
         "战争",
         "图帖睦尔",
@@ -983,7 +1197,7 @@
       ],
       "period": "元中期",
       "year": 1340,
-      "era_name": "至元六年",
+      "era_name": "元·至元六年",
       "title": "脱脱更化",
       "subtitle": "平反冤狱恢复科举",
       "back": "脱脱为相，平反伯颜冤狱、恢复科举、编修辽金宋三史，元朝一度出现振作气象。",
@@ -997,9 +1211,16 @@
       "place": "大都",
       "cause": "伯颜专权被逐，朝政待整",
       "consequence": "更化推行，三史修成",
-      "question": "这项制度或政局变动解决了什么问题，又留下了什么隐患？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「脱脱更化」之后，局势发生了什么变化？",
+      "answer": "更化推行，三史修成",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "脱脱丞相更化",
+        "平反冤狱恢复科举"
+      ],
       "tags": [
         "制度",
         "脱脱",
@@ -1015,7 +1236,7 @@
       ],
       "period": "元中期",
       "year": 1344,
-      "era_name": "至正四年",
+      "era_name": "元·至正四年",
       "title": "黄河大决口",
       "subtitle": "灾民成为起义火种",
       "back": "黄河在白茅堤等地决口，山东河南大水，灾民流离，治河征发更激化民怨。",
@@ -1028,9 +1249,16 @@
       "place": "白茅堤",
       "cause": "黄河淤积多年，堤防溃决",
       "consequence": "灾区广阔，民变酝酿",
-      "question": "这场动荡的根源是什么，朝廷的处置得当吗？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "元末黄河大决口后，治河征发引发了什么？",
+      "answer": "民怨激化，红巾军起义的火种",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "黄河决口",
+        "灾民成为起义火种"
+      ],
       "tags": [
         "灾变",
         "妥懽帖睦尔",
@@ -1045,7 +1273,7 @@
       ],
       "period": "元中期",
       "year": 1345,
-      "era_name": "至正五年",
+      "era_name": "元·至正五年",
       "title": "辽金宋三史修成",
       "subtitle": "脱脱主持的史学工程",
       "back": "脱脱主持修成《辽史》《金史》《宋史》，确立三朝正统地位，保存大量史料。",
@@ -1058,9 +1286,15 @@
       "place": "大都",
       "cause": "元需确立前朝正统谱系",
       "consequence": "三史成书，史学遗产丰厚",
-      "question": "这一文化事件为何能在当时出现，它的影响延续到了哪里？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「辽金宋三史修成」发生在哪一年？",
+      "answer": "1345年",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "脱脱主持的史学工程"
+      ],
       "tags": [
         "文化",
         "脱脱",
@@ -1075,7 +1309,7 @@
       ],
       "period": "元后期",
       "year": 1351,
-      "era_name": "至正十一年",
+      "era_name": "元·至正十一年",
       "title": "红巾军起义",
       "subtitle": "石人一只眼天下反",
       "back": "韩山童、刘福通以白莲教聚众起义，红巾军席卷中原，元朝统治开始崩解。",
@@ -1089,9 +1323,16 @@
       "place": "颍州",
       "cause": "黄河决口与治河征发激化民怨",
       "consequence": "红巾军起，元末大乱开启",
-      "question": "这场动荡的根源是什么，朝廷的处置得当吗？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "红巾军起义的口号传说与黄河里挖出的什么有关？",
+      "answer": "独眼石人（石人一只眼，挑动黄河天下反）",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "红巾军起事",
+        "石人一只眼天下反"
+      ],
       "tags": [
         "灾变",
         "韩山童",
@@ -1107,7 +1348,7 @@
       ],
       "period": "元后期",
       "year": 1354,
-      "era_name": "至正十四年",
+      "era_name": "元·至正十四年",
       "title": "张士诚据高邮",
       "subtitle": "盐枭称王江淮",
       "back": "私盐贩张士诚起兵据高邮称诚王，元军围攻不下，脱脱被罢，元朝失去平乱良机。",
@@ -1121,9 +1362,15 @@
       "place": "高邮",
       "cause": "盐政腐败，盐民铤而走险",
       "consequence": "元军无功，群雄并起",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「张士诚据高邮」发生在哪一年？",
+      "answer": "1354年",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "盐枭称王江淮"
+      ],
       "tags": [
         "战争",
         "张士诚",
@@ -1139,7 +1386,7 @@
       ],
       "period": "元后期",
       "year": 1356,
-      "era_name": "至正十六年",
+      "era_name": "元·至正十六年",
       "title": "朱元璋克集庆",
       "subtitle": "南京易主奠基业",
       "back": "朱元璋攻克集庆改名应天，采纳高筑墙广积粮缓称王，江南根据地成形。",
@@ -1153,9 +1400,19 @@
       "place": "集庆应天",
       "cause": "红巾军内部分化，朱元璋南下",
       "consequence": "应天成朱元璋根基",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "朱元璋攻克集庆后改名为什么，作为根据地？",
+      "answer": "应天府",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "克集庆",
+        "攻占南京",
+        "明太祖克集庆",
+        "洪武帝克集庆",
+        "南京易主奠基业"
+      ],
       "tags": [
         "战争",
         "朱元璋",
@@ -1171,7 +1428,7 @@
       ],
       "period": "元后期",
       "year": 1363,
-      "era_name": "至正二十三年",
+      "era_name": "元·至正二十三年",
       "title": "鄱阳湖之战",
       "subtitle": "朱陈决战定江南",
       "back": "朱元璋与陈友谅决战鄱阳湖，陈友谅中箭身亡，江南归朱，元朝已无力回天。",
@@ -1185,9 +1442,17 @@
       "place": "鄱阳湖",
       "cause": "朱陈争江南霸主",
       "consequence": "陈友谅败亡，朱元璋统一南方",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "鄱阳湖之战中朱元璋击败的对手是谁？",
+      "answer": "陈友谅",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "鄱阳湖大战",
+        "鄱阳湖战役",
+        "朱陈决战定江南"
+      ],
       "tags": [
         "战争",
         "朱元璋",
@@ -1203,7 +1468,7 @@
       ],
       "period": "元后期",
       "year": 1368,
-      "era_name": "至正二十八年",
+      "era_name": "元·至正二十八年",
       "title": "元顺帝北逃大都陷",
       "subtitle": "元朝退回草原",
       "back": "朱元璋称帝建明，徐达北伐攻入大都，顺帝北逃上都，元朝在中原统治结束，北元延续。",
@@ -1218,9 +1483,17 @@
       "place": "大都",
       "cause": "群雄割据，元军无力抵抗明军",
       "consequence": "元亡于中原，北元存续",
-      "question": "这一战的胜负由什么决定，又改变了什么格局？",
-      "source": "《元史》《蒙古秘史》",
+      "question": "「朱元璋称帝建明，____北伐攻入大都，顺帝北逃上都，元朝在中原统治结束，北元延续」——此人是谁？",
+      "answer": "徐达",
+      "source": "《元史》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "元朝灭亡",
+        "顺帝北逃",
+        "元朝退回草原"
+      ],
       "tags": [
         "战争",
         "妥懽帖睦尔",

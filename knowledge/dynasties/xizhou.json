@@ -26,9 +26,17 @@
       "place": "镐京",
       "cause": "武王灭商得天下",
       "consequence": "西周建立",
-      "question": "西周的建立者与都城分别是什么？",
+      "question": "「____灭商后定都镐京，封诸侯、建周朝」——空格处指的是谁？",
+      "answer": "周武王（武王）",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "西周建立",
+        "周朝建立",
+        "牧野之后定鼎镐京"
+      ],
       "tags": [
         "制度",
         "西周",
@@ -60,8 +68,14 @@
       "cause": "疆域辽阔难以直接统治",
       "consequence": "周的统治扩展到各地",
       "question": "分封制下诸侯对周王负有什么义务？",
+      "answer": "朝贡、服从征调出兵勤王",
       "source": "《左传·定公四年》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "封邦建国"
+      ],
       "tags": [
         "制度",
         "西周",
@@ -91,9 +105,16 @@
       "place": "镐京",
       "cause": "需明确王位与爵位继承",
       "consequence": "等级秩序与血缘绑定",
-      "question": "宗法制的核心原则是什么？",
+      "question": "宗法制确立的继承原则叫什么？",
+      "answer": "嫡长子继承制",
       "source": "《礼记·大传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "宗法制度",
+        "嫡长子继承"
+      ],
       "tags": [
         "制度",
         "西周",
@@ -122,9 +143,15 @@
       "place": "镐京",
       "cause": "王室需保证赋税与劳役",
       "consequence": "农夫以劳役形式纳税",
-      "question": "井田制中公田与私田如何耕种？",
+      "question": "「井田制」最终造成了什么局面？",
+      "answer": "农夫以劳役形式纳税",
       "source": "《孟子·滕文公上》",
       "disputed": true,
+      "disputed_reason": "井田制的实际实行范围与性质学界有争议，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "公田私田"
+      ],
       "tags": [
         "经济",
         "西周",
@@ -157,9 +184,16 @@
       "place": "朝歌",
       "cause": "周公摄政引发管蔡猜忌",
       "consequence": "周公东征平叛",
-      "question": "三监之乱的参与者有哪些？",
+      "question": "「三监之乱」因何而起？",
+      "answer": "周公摄政引发管蔡猜忌",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "三监叛乱",
+        "武庚联合管蔡叛乱"
+      ],
       "tags": [
         "战争",
         "西周",
@@ -192,9 +226,18 @@
       "place": "洛邑",
       "cause": "三监之乱威胁周统治",
       "consequence": "周的统治稳固，东都建成",
-      "question": "周公东征后营建的东都是哪里？",
+      "question": "「周公东征」发生的直接原因是什么？",
+      "answer": "三监之乱威胁周统治",
       "source": "《尚书·洛诰》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "周公征东",
+        "姬旦东征",
+        "周公旦东征",
+        "三年平叛"
+      ],
       "tags": [
         "战争",
         "西周",
@@ -224,9 +267,16 @@
       "place": "镐京",
       "cause": "需以制度规范等级秩序",
       "consequence": "礼乐文明影响深远",
-      "question": "制礼作乐的主持者是谁？",
+      "question": "西周制礼作乐由谁主持？",
+      "answer": "周公姬旦",
       "source": "《礼记·明堂位》",
       "disputed": true,
+      "disputed_reason": "周公制礼作乐为后世归纳，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "周公制礼作乐",
+        "礼乐制度定秩序"
+      ],
       "tags": [
         "文化",
         "西周",
@@ -256,9 +306,15 @@
       "place": "镐京",
       "cause": "周公辅政奠定制度",
       "consequence": "西周进入鼎盛",
-      "question": "成康之治指哪两位周王在位时期？",
+      "question": "「成康之治」因何而起？",
+      "answer": "周公辅政奠定制度",
       "source": "《史记·周本纪》",
       "disputed": true,
+      "disputed_reason": "刑措四十余年不用为后世传述，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "刑措四十余年不用"
+      ],
       "tags": [
         "制度",
         "西周",
@@ -288,9 +344,15 @@
       "place": "汉水",
       "cause": "周欲控制南方铜矿与楚地",
       "consequence": "周军大败，国势转衰",
-      "question": "周昭王南征死于哪条河流？",
+      "question": "「____多次南征荆楚，最后一次渡汉水时船沉溺亡，周六师尽丧」——下文空格处的人物是谁？",
+      "answer": "周昭王（昭王）",
       "source": "《史记·周本纪》",
-      "disputed": true,
+      "disputed": false,
+      "disputed_reason": "西周早期纪年为推定约数",
+      "year_approx": true,
+      "aliases": [
+        "南征楚国"
+      ],
       "tags": [
         "战争",
         "西周",
@@ -320,9 +382,15 @@
       "place": "犬戎之地",
       "cause": "穆王欲耀武于远方",
       "consequence": "荒服诸侯不再朝贡",
-      "question": "劝谏穆王不要西征犬戎的大臣是谁？",
+      "question": "「____西征犬戎，获四白狼四白鹿」——空格处指的是谁？",
+      "answer": "周穆王（穆王）",
       "source": "《国语·周语上》",
       "disputed": true,
+      "disputed_reason": "穆王会西王母为传说，年代为约数",
+      "year_approx": true,
+      "aliases": [
+        "穆王西征犬戎"
+      ],
       "tags": [
         "外交",
         "西周",
@@ -352,9 +420,15 @@
       "place": "镐京",
       "cause": "王室财政与军力衰退",
       "consequence": "诸侯势力逐渐坐大",
-      "question": "哪位周王曾下堂接见诸侯？",
+      "question": "「懿王以后衰落」之后，局势发生了什么变化？",
+      "answer": "诸侯势力逐渐坐大",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "王室渐衰"
+      ],
       "tags": [
         "制度",
         "西周",
@@ -384,9 +458,15 @@
       "place": "镐京",
       "cause": "厉王贪利且钳制舆论",
       "consequence": "国人怨恨，危机爆发",
-      "question": "厉王派谁监视国人的言论？",
+      "question": "专利山林，监谤止谤——「厉王暴政」带来了什么结果？",
+      "answer": "国人怨恨，危机爆发",
       "source": "《国语·周语上》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "专利山林"
+      ],
       "tags": [
         "灾变",
         "西周",
@@ -417,9 +497,15 @@
       "place": "镐京",
       "cause": "厉王监谤引发不满",
       "consequence": "厉王不听劝谏终被流放",
-      "question": "防民之口甚于防川是谁劝谏谁的话？",
+      "question": "「防民之口」最终造成了什么局面？",
+      "answer": "厉王不听劝谏终被流放",
       "source": "《国语·周语上》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "召公谏厉王"
+      ],
       "tags": [
         "人物",
         "西周",
@@ -450,9 +536,16 @@
       "place": "镐京",
       "cause": "厉王暴政积怨爆发",
       "consequence": "厉王被流放，共和行政",
-      "question": "中国历史有确切纪年始于哪一年？",
+      "question": "国人暴动后周厉王逃到哪里？",
+      "answer": "彘地",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "国人起义",
+        "厉王被流放彘地"
+      ],
       "tags": [
         "灾变",
         "西周",
@@ -472,7 +565,7 @@
       "era_name": "",
       "title": "共和行政",
       "subtitle": "周定公召穆公共同执政",
-      "back": "厉王被流放后，周定公、召穆公共同执政，号共和。共和元年即公元前841年，为确切纪年之始。",
+      "back": "厉王被流放后，朝政由谁主持历来两说：一说周定公、召穆公共同执政，一说共伯和摄政。共和元年即公元前841年，为确切纪年之始。",
       "hook": "没有天子的十四年",
       "type": "制度",
       "level": "核心",
@@ -483,9 +576,16 @@
       "place": "镐京",
       "cause": "厉王流放后无人主政",
       "consequence": "共和行政十四年",
-      "question": "共和行政由哪两位大臣主持？",
+      "question": "共和行政由哪两位大臣共同执政？",
+      "answer": "周定公与召穆公",
       "source": "《史记·周本纪》",
-      "disputed": false,
+      "disputed": true,
+      "disputed_reason": "共和行政主持者有周定公召穆公共同执政与共伯和摄政两说",
+      "year_approx": false,
+      "aliases": [
+        "共和执政",
+        "周定公召穆公共同执政"
+      ],
       "tags": [
         "制度",
         "西周",
@@ -515,9 +615,15 @@
       "place": "镐京",
       "cause": "共和后宣王励精图治",
       "consequence": "周势一度恢复",
-      "question": "宣王中兴后晚年犯了什么错误？",
+      "question": "「____即位后任贤使能，征伐猃狁、荆楚，恢复周势」——空格处指的是谁？",
+      "answer": "周宣王（宣王）",
       "source": "《国语·周语上》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "整顿内政"
+      ],
       "tags": [
         "人物",
         "西周",
@@ -548,9 +654,15 @@
       "place": "镐京",
       "cause": "幽王宠褒姒废嫡立庶",
       "consequence": "申侯与周王室决裂",
-      "question": "周幽王废掉的王后与太子是谁？",
+      "question": "「幽王宠爱____，废申后与太子宜臼，立____子伯服」——下文空格处的人物是谁？",
+      "answer": "褒姒",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "周幽王即位"
+      ],
       "tags": [
         "人物",
         "西周",
@@ -582,9 +694,15 @@
       "place": "骊山",
       "cause": "幽王欲博褒姒一笑",
       "consequence": "诸侯不再信任烽火信号",
-      "question": "烽火戏诸侯的目的是什么？",
+      "question": "「烽火戏诸侯」的直接结果是什么？",
+      "answer": "诸侯不再信任烽火信号",
       "source": "《史记·周本纪》",
       "disputed": true,
+      "disputed_reason": "烽火戏诸侯故事或经后世加工，系年为约数",
+      "year_approx": true,
+      "aliases": [
+        "为博一笑失信诸侯"
+      ],
       "tags": [
         "灾变",
         "西周",
@@ -615,9 +733,17 @@
       "place": "镐京",
       "cause": "废嫡立庶引发申侯叛乱",
       "consequence": "西周灭亡，东周开始",
-      "question": "西周灭亡的直接原因是什么？",
+      "question": "「申侯联合犬戎攻入镐京，____被杀于骊山下，褒姒被掳」——此人是谁？",
+      "answer": "周幽王（幽王）",
       "source": "《史记·周本纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "西周灭亡",
+        "犬戎破镐京",
+        "幽王被杀"
+      ],
       "tags": [
         "战争",
         "西周",

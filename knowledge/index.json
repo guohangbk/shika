@@ -1,5 +1,6 @@
 {
-  "total_cards": 845,
+  "total_cards": 839,
+  "total_people": 353,
   "dynasties": [
     {
       "slug": "xia",
@@ -10,7 +11,8 @@
       "attach_period": null,
       "card_count": 12,
       "file": "dynasties/xia.json",
-      "disputed_count": 12
+      "disputed_count": 12,
+      "year_approx_count": 12
     },
     {
       "slug": "shang",
@@ -21,7 +23,8 @@
       "attach_period": null,
       "card_count": 18,
       "file": "dynasties/shang.json",
-      "disputed_count": 10
+      "disputed_count": 6,
+      "year_approx_count": 11
     },
     {
       "slug": "xizhou",
@@ -32,7 +35,8 @@
       "attach_period": null,
       "card_count": 19,
       "file": "dynasties/xizhou.json",
-      "disputed_count": 6
+      "disputed_count": 6,
+      "year_approx_count": 6
     },
     {
       "slug": "dongzhou",
@@ -43,7 +47,8 @@
       "attach_period": null,
       "card_count": 47,
       "file": "dynasties/dongzhou.json",
-      "disputed_count": 7
+      "disputed_count": 3,
+      "year_approx_count": 7
     },
     {
       "slug": "qin",
@@ -54,7 +59,8 @@
       "attach_period": null,
       "card_count": 25,
       "file": "dynasties/qin.json",
-      "disputed_count": 1
+      "disputed_count": 1,
+      "year_approx_count": 0
     },
     {
       "slug": "xihan",
@@ -65,7 +71,8 @@
       "attach_period": null,
       "card_count": 47,
       "file": "dynasties/xihan.json",
-      "disputed_count": 2
+      "disputed_count": 0,
+      "year_approx_count": 2
     },
     {
       "slug": "xin",
@@ -76,7 +83,8 @@
       "attach_period": null,
       "card_count": 10,
       "file": "dynasties/xin.json",
-      "disputed_count": 0
+      "disputed_count": 0,
+      "year_approx_count": 0
     },
     {
       "slug": "donghan",
@@ -87,7 +95,8 @@
       "attach_period": null,
       "card_count": 43,
       "file": "dynasties/donghan.json",
-      "disputed_count": 6
+      "disputed_count": 1,
+      "year_approx_count": 6
     },
     {
       "slug": "sanguo",
@@ -96,9 +105,10 @@
       "end": 280,
       "mainline": true,
       "attach_period": null,
-      "card_count": 32,
+      "card_count": 31,
       "file": "dynasties/sanguo.json",
-      "disputed_count": 1
+      "disputed_count": 1,
+      "year_approx_count": 0
     },
     {
       "slug": "xijin",
@@ -109,7 +119,8 @@
       "attach_period": null,
       "card_count": 20,
       "file": "dynasties/xijin.json",
-      "disputed_count": 2
+      "disputed_count": 0,
+      "year_approx_count": 2
     },
     {
       "slug": "dongjin",
@@ -120,7 +131,8 @@
       "attach_period": null,
       "card_count": 24,
       "file": "dynasties/dongjin.json",
-      "disputed_count": 1
+      "disputed_count": 0,
+      "year_approx_count": 1
     },
     {
       "slug": "shiliuguo",
@@ -129,9 +141,10 @@
       "end": 439,
       "mainline": false,
       "attach_period": "dongjin",
-      "card_count": 23,
+      "card_count": 22,
       "file": "dynasties/shiliuguo.json",
-      "disputed_count": 0
+      "disputed_count": 0,
+      "year_approx_count": 0
     },
     {
       "slug": "nanbeichao",
@@ -140,9 +153,10 @@
       "end": 589,
       "mainline": true,
       "attach_period": null,
-      "card_count": 38,
+      "card_count": 37,
       "file": "dynasties/nanbeichao.json",
-      "disputed_count": 5
+      "disputed_count": 1,
+      "year_approx_count": 5
     },
     {
       "slug": "sui",
@@ -153,7 +167,8 @@
       "attach_period": null,
       "card_count": 23,
       "file": "dynasties/sui.json",
-      "disputed_count": 3
+      "disputed_count": 2,
+      "year_approx_count": 2
     },
     {
       "slug": "tang",
@@ -164,7 +179,8 @@
       "attach_period": null,
       "card_count": 62,
       "file": "dynasties/tang.json",
-      "disputed_count": 4
+      "disputed_count": 3,
+      "year_approx_count": 1
     },
     {
       "slug": "wudai",
@@ -173,9 +189,10 @@
       "end": 979,
       "mainline": true,
       "attach_period": null,
-      "card_count": 32,
+      "card_count": 30,
       "file": "dynasties/wudai.json",
-      "disputed_count": 1
+      "disputed_count": 1,
+      "year_approx_count": 1
     },
     {
       "slug": "beisong",
@@ -186,7 +203,8 @@
       "attach_period": null,
       "card_count": 40,
       "file": "dynasties/beisong.json",
-      "disputed_count": 3
+      "disputed_count": 1,
+      "year_approx_count": 2
     },
     {
       "slug": "nansong",
@@ -197,7 +215,8 @@
       "attach_period": null,
       "card_count": 36,
       "file": "dynasties/nansong.json",
-      "disputed_count": 1
+      "disputed_count": 1,
+      "year_approx_count": 0
     },
     {
       "slug": "liao",
@@ -206,9 +225,10 @@
       "end": 1125,
       "mainline": false,
       "attach_period": "song",
-      "card_count": 20,
+      "card_count": 19,
       "file": "dynasties/liao.json",
-      "disputed_count": 2
+      "disputed_count": 0,
+      "year_approx_count": 1
     },
     {
       "slug": "xixia",
@@ -219,7 +239,8 @@
       "attach_period": "song",
       "card_count": 16,
       "file": "dynasties/xixia.json",
-      "disputed_count": 0
+      "disputed_count": 0,
+      "year_approx_count": 0
     },
     {
       "slug": "jin",
@@ -230,7 +251,8 @@
       "attach_period": "song",
       "card_count": 20,
       "file": "dynasties/jin.json",
-      "disputed_count": 0
+      "disputed_count": 0,
+      "year_approx_count": 0
     },
     {
       "slug": "dali",
@@ -241,7 +263,8 @@
       "attach_period": "song",
       "card_count": 8,
       "file": "dynasties/dali.json",
-      "disputed_count": 1
+      "disputed_count": 1,
+      "year_approx_count": 0
     },
     {
       "slug": "yuan",
@@ -252,7 +275,8 @@
       "attach_period": null,
       "card_count": 38,
       "file": "dynasties/yuan.json",
-      "disputed_count": 6
+      "disputed_count": 3,
+      "year_approx_count": 5
     },
     {
       "slug": "ming",
@@ -263,7 +287,8 @@
       "attach_period": null,
       "card_count": 51,
       "file": "dynasties/ming.json",
-      "disputed_count": 5
+      "disputed_count": 3,
+      "year_approx_count": 2
     },
     {
       "slug": "nanming",
@@ -274,7 +299,8 @@
       "attach_period": "qing",
       "card_count": 12,
       "file": "dynasties/nanming.json",
-      "disputed_count": 0
+      "disputed_count": 0,
+      "year_approx_count": 0
     },
     {
       "slug": "qing",
@@ -285,7 +311,8 @@
       "attach_period": null,
       "card_count": 60,
       "file": "dynasties/qing.json",
-      "disputed_count": 4
+      "disputed_count": 3,
+      "year_approx_count": 2
     },
     {
       "slug": "taiping",
@@ -296,7 +323,8 @@
       "attach_period": "qing",
       "card_count": 13,
       "file": "dynasties/taiping.json",
-      "disputed_count": 1
+      "disputed_count": 0,
+      "year_approx_count": 0
     },
     {
       "slug": "minguo",
@@ -307,8 +335,525 @@
       "attach_period": null,
       "card_count": 56,
       "file": "dynasties/minguo.json",
-      "disputed_count": 2
+      "disputed_count": 1,
+      "year_approx_count": 0
     }
   ],
+  "subregimes": [
+    {
+      "slug": "qinguo",
+      "name": "秦国",
+      "start": -897,
+      "end": -221,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "qiguo",
+      "name": "齐国",
+      "start": -1046,
+      "end": -221,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "luguo",
+      "name": "鲁国",
+      "start": -1046,
+      "end": -256,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "zhengguo",
+      "name": "郑国",
+      "start": -806,
+      "end": -375,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "chuguo",
+      "name": "楚国",
+      "start": -1030,
+      "end": -223,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "jinguo",
+      "name": "晋国",
+      "start": -1033,
+      "end": -376,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "songguo",
+      "name": "宋国",
+      "start": -1040,
+      "end": -286,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "wuguo",
+      "name": "吴国",
+      "start": -1199,
+      "end": -473,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "yueguo",
+      "name": "越国",
+      "start": -1000,
+      "end": -306,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "hanguo",
+      "name": "韩国",
+      "start": -403,
+      "end": -230,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "zhaoguo",
+      "name": "赵国",
+      "start": -403,
+      "end": -228,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "weiguo",
+      "name": "魏国",
+      "start": -403,
+      "end": -225,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "yanguo",
+      "name": "燕国",
+      "start": -1046,
+      "end": -222,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "zengguo",
+      "name": "曾国",
+      "start": -1046,
+      "end": -400,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "zouguo",
+      "name": "邹国",
+      "start": -1000,
+      "end": -350,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "gushu",
+      "name": "古蜀",
+      "start": -1000,
+      "end": -316,
+      "parent": "dongzhou"
+    },
+    {
+      "slug": "chuhan",
+      "name": "楚汉",
+      "start": -206,
+      "end": -202,
+      "parent": "xihan"
+    },
+    {
+      "slug": "xichu",
+      "name": "西楚",
+      "start": -206,
+      "end": -202,
+      "parent": "xihan"
+    },
+    {
+      "slug": "gengshi",
+      "name": "更始",
+      "start": 23,
+      "end": 25,
+      "parent": "donghan"
+    },
+    {
+      "slug": "caowei",
+      "name": "曹魏",
+      "start": 220,
+      "end": 265,
+      "parent": "sanguo"
+    },
+    {
+      "slug": "shuhan",
+      "name": "蜀汉",
+      "start": 221,
+      "end": 263,
+      "parent": "sanguo"
+    },
+    {
+      "slug": "sunwu",
+      "name": "孙吴",
+      "start": 222,
+      "end": 280,
+      "parent": "sanguo"
+    },
+    {
+      "slug": "chenghan",
+      "name": "成汉",
+      "start": 304,
+      "end": 347,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "qianzhao",
+      "name": "前赵",
+      "start": 304,
+      "end": 329,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "houzhao",
+      "name": "后赵",
+      "start": 319,
+      "end": 351,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "qianliang",
+      "name": "前凉",
+      "start": 320,
+      "end": 376,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "daiguo",
+      "name": "代国",
+      "start": 315,
+      "end": 376,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "qianqin",
+      "name": "前秦",
+      "start": 351,
+      "end": 394,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "qianyan",
+      "name": "前燕",
+      "start": 337,
+      "end": 370,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "houyan",
+      "name": "后燕",
+      "start": 384,
+      "end": 407,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "houqin",
+      "name": "后秦",
+      "start": 384,
+      "end": 417,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "xiqin",
+      "name": "西秦",
+      "start": 385,
+      "end": 431,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "houliang",
+      "name": "后凉",
+      "start": 386,
+      "end": 403,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "nanliang",
+      "name": "南凉",
+      "start": 397,
+      "end": 414,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "nanyan",
+      "name": "南燕",
+      "start": 398,
+      "end": 410,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "xiliang",
+      "name": "西凉",
+      "start": 400,
+      "end": 421,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "beiliang",
+      "name": "北凉",
+      "start": 397,
+      "end": 439,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "beiyan",
+      "name": "北燕",
+      "start": 409,
+      "end": 436,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "ranwei",
+      "name": "冉魏",
+      "start": 350,
+      "end": 352,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "helianxia",
+      "name": "赫连夏",
+      "start": 407,
+      "end": 431,
+      "parent": "shiliuguo"
+    },
+    {
+      "slug": "liusong",
+      "name": "南朝宋",
+      "start": 420,
+      "end": 479,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "nanqi",
+      "name": "南朝齐",
+      "start": 479,
+      "end": 502,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "liangchao",
+      "name": "南朝梁",
+      "start": 502,
+      "end": 557,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "chenchao",
+      "name": "南朝陈",
+      "start": 557,
+      "end": 589,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "beiwei",
+      "name": "北魏",
+      "start": 386,
+      "end": 534,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "dongwei",
+      "name": "东魏",
+      "start": 534,
+      "end": 550,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "xiwei",
+      "name": "西魏",
+      "start": 535,
+      "end": 557,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "beiqi",
+      "name": "北齐",
+      "start": 550,
+      "end": 577,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "beizhou",
+      "name": "北周",
+      "start": 557,
+      "end": 581,
+      "parent": "nanbeichao"
+    },
+    {
+      "slug": "wuzhou",
+      "name": "武周",
+      "start": 690,
+      "end": 705,
+      "parent": "tang"
+    },
+    {
+      "slug": "tubo",
+      "name": "吐蕃",
+      "start": 629,
+      "end": 877,
+      "parent": "tang"
+    },
+    {
+      "slug": "houliangchao",
+      "name": "后梁",
+      "start": 907,
+      "end": 923,
+      "parent": "wudai"
+    },
+    {
+      "slug": "houtangchao",
+      "name": "后唐",
+      "start": 923,
+      "end": 936,
+      "parent": "wudai"
+    },
+    {
+      "slug": "houjinchao",
+      "name": "后晋",
+      "start": 936,
+      "end": 947,
+      "parent": "wudai"
+    },
+    {
+      "slug": "houhanchao",
+      "name": "后汉",
+      "start": 947,
+      "end": 951,
+      "parent": "wudai"
+    },
+    {
+      "slug": "houzhouchao",
+      "name": "后周",
+      "start": 951,
+      "end": 960,
+      "parent": "wudai"
+    },
+    {
+      "slug": "beihan",
+      "name": "北汉",
+      "start": 951,
+      "end": 979,
+      "parent": "wudai"
+    },
+    {
+      "slug": "qianshu",
+      "name": "前蜀",
+      "start": 907,
+      "end": 925,
+      "parent": "wudai"
+    },
+    {
+      "slug": "houshu",
+      "name": "后蜀",
+      "start": 934,
+      "end": 965,
+      "parent": "wudai"
+    },
+    {
+      "slug": "nanhan",
+      "name": "南汉",
+      "start": 917,
+      "end": 971,
+      "parent": "wudai"
+    },
+    {
+      "slug": "nantang",
+      "name": "南唐",
+      "start": 937,
+      "end": 975,
+      "parent": "wudai"
+    },
+    {
+      "slug": "wuyue",
+      "name": "吴越",
+      "start": 907,
+      "end": 978,
+      "parent": "wudai"
+    },
+    {
+      "slug": "wangmin",
+      "name": "闽",
+      "start": 909,
+      "end": 945,
+      "parent": "wudai"
+    },
+    {
+      "slug": "jingnan",
+      "name": "荆南",
+      "start": 924,
+      "end": 963,
+      "parent": "wudai"
+    },
+    {
+      "slug": "machu",
+      "name": "马楚",
+      "start": 907,
+      "end": 963,
+      "parent": "wudai"
+    },
+    {
+      "slug": "yangwu",
+      "name": "杨吴",
+      "start": 902,
+      "end": 937,
+      "parent": "wudai"
+    },
+    {
+      "slug": "dangxiangxia",
+      "name": "党项夏政权",
+      "start": 982,
+      "end": 1038,
+      "parent": "xixia"
+    },
+    {
+      "slug": "mongol",
+      "name": "蒙古",
+      "start": 1206,
+      "end": 1271,
+      "parent": "yuan"
+    },
+    {
+      "slug": "dashun",
+      "name": "大顺",
+      "start": 1644,
+      "end": 1645,
+      "parent": "ming"
+    },
+    {
+      "slug": "daxi",
+      "name": "大西",
+      "start": 1644,
+      "end": 1647,
+      "parent": "ming"
+    },
+    {
+      "slug": "houjin",
+      "name": "后金",
+      "start": 1616,
+      "end": 1636,
+      "parent": "qing"
+    },
+    {
+      "slug": "mingzheng",
+      "name": "明郑",
+      "start": 1662,
+      "end": 1683,
+      "parent": "nanming"
+    },
+    {
+      "slug": "nianjun",
+      "name": "捻军",
+      "start": 1853,
+      "end": 1868,
+      "parent": "taiping"
+    }
+  ],
+  "regime_note": "regime 为关联政权 slug 数组，含主政权（置首）；前端按 regime 展开多家可见。子政权见 subregimes。",
+  "era_note": "era_name 统一「政权·年号」，外朝年号标所属政权；空/无年号/民国纪年除外。",
+  "people_note": "人物生平表正本 knowledge/people.json（name/birth/death/identity/bio/aliases/card_count），lite.json 的 people 数组为其副本；卡 people 用规范名，搜庙号/字号靠 aliases。",
   "note": "JSON 为唯一正本；MD 与 lite.json 为 scripts/build.py 生成物，勿手改。"
 }

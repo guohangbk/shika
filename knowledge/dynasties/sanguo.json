@@ -8,11 +8,12 @@
       "id": "cao-pi-founds-wei-220",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 220,
-      "era_name": "黄初元年",
+      "era_name": "曹魏·黄初元年",
       "title": "曹丕建魏称帝",
       "subtitle": "受禅登基定都洛阳，三国时代开启",
       "back": "公元220年曹丕受汉献帝禅让称帝，国号魏，定都洛阳。曹操打下的基业完成改朝换代，刘备孙权相继称帝称王，三国鼎立格局正式形成。",
@@ -26,9 +27,18 @@
       "place": "洛阳",
       "cause": "曹操去世，曹丕继承魏王之位",
       "consequence": "曹魏建立，汉魏易代完成",
-      "question": "曹魏的开国皇帝是谁，定都哪里？",
+      "question": "曹丕受谁禅让称帝，定都哪里？",
+      "answer": "受汉献帝禅让，定都洛阳",
       "source": "《三国志·文帝纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "曹魏建立",
+        "魏文帝建魏称帝",
+        "曹子桓建魏称帝",
+        "受禅登基定都洛阳"
+      ],
       "tags": [
         "制度",
         "曹丕",
@@ -40,11 +50,12 @@
       "id": "nine-rank-system-220",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 220,
-      "era_name": "黄初元年",
+      "era_name": "曹魏·黄初元年",
       "title": "九品中正制",
       "subtitle": "陈群创制选官法，门阀政治由此发端",
       "back": "公元220年曹丕采纳陈群建议推行九品中正制，各郡设中正官品评士人等级按品授官。初期唯才是举，后被门阀把持，上品无寒门下品无势族，延续近四百年。",
@@ -58,9 +69,16 @@
       "place": "洛阳",
       "cause": "曹操唯才是举后选官需要制度化",
       "consequence": "门阀政治形成，世族垄断仕途",
-      "question": "九品中正制是谁创立的？",
+      "question": "九品中正制由谁创制，把选官权交给了什么人？",
+      "answer": "陈群创制，中正官品评士人",
       "source": "《三国志·陈群传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "九品官人法",
+        "陈群创制选官法"
+      ],
       "tags": [
         "制度",
         "陈群",
@@ -72,12 +90,13 @@
       "id": "cao-cao-death-220",
       "dynasty": "三国",
       "regime": [
-        "wei",
+        "sanguo",
+        "caowei",
         "donghan"
       ],
       "period": "三国鼎立",
       "year": 220,
-      "era_name": "建安二十五年",
+      "era_name": "东汉·建安二十五年",
       "title": "曹操病逝洛阳",
       "subtitle": "一代枭雄谢幕，遗令薄葬分香卖履",
       "back": "公元220年曹操病逝于洛阳，享年六十六岁。他遗令薄葬、不封不树，又分香卖履儿女情长。曹操统一北方奠定曹魏基业，文学上开创建安风骨。",
@@ -91,9 +110,17 @@
       "place": "洛阳",
       "cause": "曹操晚年头风病重，征关羽后病逝",
       "consequence": "曹丕继位，代汉进程加速",
-      "question": "曹操临终遗令中分香卖履说的是什么？",
+      "question": "「____病逝于洛阳，享年六十六岁」——下文空格处的人物是谁？",
+      "answer": "曹操",
       "source": "《三国志·武帝纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "曹孟德病逝洛阳",
+        "魏武帝病逝洛阳",
+        "一代枭雄谢幕"
+      ],
       "tags": [
         "人物",
         "曹操",
@@ -105,11 +132,12 @@
       "id": "liubei-founds-shu-221",
       "dynasty": "三国",
       "regime": [
-        "shu"
+        "sanguo",
+        "shuhan"
       ],
       "period": "三国鼎立",
       "year": 221,
-      "era_name": "章武元年",
+      "era_name": "蜀汉·章武元年",
       "title": "刘备称帝建蜀汉",
       "subtitle": "成都即位续汉统，国号仍称汉",
       "back": "公元221年刘备在成都称帝，国号汉，史称蜀汉。群臣劝进以续汉统，诸葛亮为丞相。刘备称帝后不久即发动夷陵之战为关羽复仇。",
@@ -123,9 +151,19 @@
       "place": "成都",
       "cause": "曹丕代汉，刘备以汉室宗亲自居",
       "consequence": "蜀汉建立，三国鼎立成型",
-      "question": "刘备在哪一年称帝，定都哪里？",
+      "question": "「____在成都称帝，国号汉，史称蜀汉」——空格处指的是谁？",
+      "answer": "刘备",
       "source": "《三国志·先主传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "蜀汉建立",
+        "刘备称帝",
+        "汉昭烈帝称帝建蜀汉",
+        "刘玄德称帝建蜀汉",
+        "成都即位续汉统"
+      ],
       "tags": [
         "制度",
         "刘备",
@@ -137,12 +175,13 @@
       "id": "yiling-battle-222",
       "dynasty": "三国",
       "regime": [
-        "shu",
-        "wu"
+        "sanguo",
+        "shuhan",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 222,
-      "era_name": "章武二年/黄武元年",
+      "era_name": "蜀汉·章武二年/孙吴·黄武元年",
       "title": "夷陵之战",
       "subtitle": "陆逊火烧连营七百里，刘备大败退白帝",
       "back": "公元222年刘备率大军伐吴为关羽复仇，陆逊坚守半年后火烧蜀军连营七百里，蜀军大溃。刘备退守白帝城，蜀汉精锐损失惨重，次年病逝托孤。",
@@ -157,9 +196,18 @@
       "place": "夷陵",
       "cause": "孙权袭荆州杀关羽，刘备兴兵复仇",
       "consequence": "蜀汉元气大伤，吴蜀重新结盟",
-      "question": "夷陵之战中火烧连营的吴军统帅是谁？",
+      "question": "夷陵之战中陆逊用什么战术大破刘备？",
+      "answer": "火烧连营",
       "source": "《三国志·陆逊传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "火烧连营",
+        "猇亭之战",
+        "夷陵战役",
+        "陆逊火烧连营七百里"
+      ],
       "tags": [
         "战争",
         "陆逊",
@@ -172,11 +220,12 @@
       "id": "sun-quan-king-of-wu-222",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 222,
-      "era_name": "黄武元年",
+      "era_name": "孙吴·黄武元年",
       "title": "孙权称吴王",
       "subtitle": "受魏封吴王又叛魏自立，改元黄武",
       "back": "公元222年孙权先受曹丕册封为吴王，随即因曹丕索要质子而叛魏自立，改元黄武。江东政权正式独立，七年后孙权称帝建吴。",
@@ -190,9 +239,17 @@
       "place": "武昌",
       "cause": "孙权为抗刘备暂臣服曹魏，曹丕索质子",
       "consequence": "孙吴独立，三国格局稳固",
-      "question": "孙权称吴王后为什么与曹魏决裂？",
+      "question": "「孙权称吴王」的直接结果是什么？",
+      "answer": "孙吴独立，三国格局稳固",
       "source": "《三国志·吴主传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "吴大帝称吴王",
+        "孙仲谋称吴王",
+        "受魏封吴王又叛魏自立"
+      ],
       "tags": [
         "制度",
         "孙权",
@@ -204,11 +261,12 @@
       "id": "baidicheng-entrust-223",
       "dynasty": "三国",
       "regime": [
-        "shu"
+        "sanguo",
+        "shuhan"
       ],
       "period": "三国鼎立",
       "year": 223,
-      "era_name": "建兴元年",
+      "era_name": "蜀汉·建兴元年",
       "title": "白帝城托孤",
       "subtitle": "刘备临终托孤诸葛亮，君臣相得传千古",
       "back": "公元223年刘备病逝白帝城，临终托孤于诸葛亮，言君才十倍曹丕，若嗣子可辅则辅之，如其不才君可自取。诸葛亮泣拜受命，鞠躬尽瘁辅佐刘禅。",
@@ -223,9 +281,16 @@
       "place": "白帝城",
       "cause": "夷陵大败后刘备病重不起",
       "consequence": "诸葛亮主政蜀汉，开启北伐时代",
-      "question": "刘备临终托孤给了谁？",
+      "question": "白帝城托孤中刘备将太子刘禅托付给谁？",
+      "answer": "诸葛亮",
       "source": "《三国志·诸葛亮传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "刘备托孤",
+        "刘备临终托孤诸葛亮"
+      ],
       "tags": [
         "人物",
         "刘备",
@@ -238,11 +303,12 @@
       "id": "zhuge-liang-nanzheng-225",
       "dynasty": "三国",
       "regime": [
-        "shu"
+        "sanguo",
+        "shuhan"
       ],
       "period": "三国鼎立",
       "year": 225,
-      "era_name": "建兴三年",
+      "era_name": "蜀汉·建兴三年",
       "title": "诸葛亮南征",
       "subtitle": "七擒孟获平南中，攻心为上安后方",
       "back": "公元225年诸葛亮率军南征，平定南中叛乱，七擒七纵孟获使其心服。南中安定为北伐提供兵源财赋，攻心为上攻城为下的名言出于马谡之谏。",
@@ -257,9 +323,18 @@
       "place": "南中",
       "cause": "刘备死后南中豪强叛乱，后方不稳",
       "consequence": "南中平定，北伐后方稳固",
-      "question": "七擒孟获的是谁？",
+      "question": "「诸葛亮率军南征，平定____叛乱，七擒七纵孟获使其心服」——此事发生在何地？",
+      "answer": "南中",
       "source": "《三国志·诸葛亮传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "七擒孟获",
+        "孔明南征",
+        "诸葛孔明南征",
+        "七擒孟获平南中"
+      ],
       "tags": [
         "战争",
         "诸葛亮",
@@ -272,11 +347,12 @@
       "id": "cao-rui-enthroned-226",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 226,
-      "era_name": "黄初七年",
+      "era_name": "曹魏·黄初七年",
       "title": "曹叡即位",
       "subtitle": "明帝继位，曹魏进入守成与奢靡并存期",
       "back": "公元226年曹丕病逝，曹叡即位为魏明帝。他前期勤于政事、托孤曹真陈群，后期大兴宫室奢靡无度，又无子嗣，为司马氏夺权埋下伏笔。",
@@ -290,9 +366,15 @@
       "place": "洛阳",
       "cause": "曹丕在位七年病逝",
       "consequence": "曹魏由扩张转守成",
-      "question": "魏明帝是谁的儿子？",
+      "question": "促成「曹叡即位」的背景是什么？",
+      "answer": "曹丕在位七年病逝",
       "source": "《三国志·明帝纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "明帝继位"
+      ],
       "tags": [
         "人物",
         "曹叡",
@@ -304,15 +386,16 @@
       "id": "zhuge-liang-first-northern-228",
       "dynasty": "三国",
       "regime": [
-        "shu",
-        "wei"
+        "sanguo",
+        "shuhan",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 228,
-      "era_name": "建兴六年/太和二年",
+      "era_name": "蜀汉·建兴六年/曹魏·太和二年",
       "title": "诸葛亮一出祁山",
-      "subtitle": "出师表上表北伐，街亭失守功亏一篑",
-      "back": "公元228年诸葛亮上《出师表》率军北伐，兵出祁山，陇右三郡响应，关中震动。马谡违令屯山失街亭，诸葛亮挥泪斩马谡退回汉中，第一次北伐功败垂成。",
+      "subtitle": "227年上出师表，228年北伐街亭失守",
+      "back": "公元227年诸葛亮上《出师表》，次年率军北伐，兵出祁山，陇右三郡响应，关中震动。马谡违令屯山失街亭，诸葛亮挥泪斩马谡退回汉中，第一次北伐功败垂成。",
       "hook": "出师未捷，挥泪斩谡",
       "type": "战争",
       "level": "核心",
@@ -324,9 +407,20 @@
       "place": "祁山",
       "cause": "诸葛亮欲以攻为守实现兴复汉室",
       "consequence": "街亭失守，北伐转入相持",
-      "question": "诸葛亮第一次北伐因哪一战失利而退兵？",
+      "question": "「____上《出师表》，次年率军北伐，兵出祁山，陇右三郡响应，关中震动」——此人是谁？",
+      "answer": "诸葛亮",
       "source": "《三国志·诸葛亮传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "一出祁山",
+        "街亭之战",
+        "出师表",
+        "孔明一出祁山",
+        "诸葛孔明一出祁山",
+        "227年上出师表"
+      ],
       "tags": [
         "战争",
         "诸葛亮",
@@ -339,11 +433,12 @@
       "id": "sun-quan-emperor-229",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 229,
-      "era_name": "黄龙元年",
+      "era_name": "孙吴·黄龙元年",
       "title": "孙权称帝建吴",
       "subtitle": "武昌称帝，三国鼎立正式完成",
       "back": "公元229年孙权在武昌称帝，国号吴，改元黄龙，随后迁都建业。魏蜀吴三国皇帝并立的局面正式形成，孙权以江东之地周旋于魏蜀之间。",
@@ -356,9 +451,19 @@
       "place": "武昌",
       "cause": "孙权称王七年，吴蜀重新结盟抗魏",
       "consequence": "三国鼎立正式完成",
-      "question": "孙吴的开国皇帝是谁，哪一年称帝？",
+      "question": "孙权称帝建吴时定都哪里？",
+      "answer": "武昌（后迁建业）",
       "source": "《三国志·吴主传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "东吴建立",
+        "孙权称帝",
+        "吴大帝称帝建吴",
+        "孙仲谋称帝建吴",
+        "武昌称帝"
+      ],
       "tags": [
         "制度",
         "孙权",
@@ -369,11 +474,12 @@
       "id": "wei-wen-yizhou-230",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 230,
-      "era_name": "黄龙二年",
+      "era_name": "孙吴·黄龙二年",
       "title": "卫温航海夷洲",
       "subtitle": "吴国船队远航夷洲，中国经略海岛早记录",
       "back": "公元230年孙权遣卫温、诸葛直率甲士万人航海寻找夷洲、亶洲，抵达夷洲后掳数千人而还。夷洲一般认为即今台湾，这是大陆政权经略台湾的早期记载。",
@@ -388,9 +494,15 @@
       "place": "夷洲",
       "cause": "孙权欲扩充人口与疆域，遣船队探海",
       "consequence": "留下大陆与台湾早期交往记录",
-      "question": "孙权派谁航海夷洲，夷洲一般指今天哪里？",
+      "question": "「孙权遣____、诸葛直率甲士万人航海寻找夷洲、亶洲，抵达夷洲后掳数千人而还」——此人是谁？",
+      "answer": "卫温",
       "source": "《三国志·吴主传》",
       "disputed": true,
+      "disputed_reason": "夷洲是否即今台湾，学界有不同看法",
+      "year_approx": false,
+      "aliases": [
+        "吴国船队远航夷洲"
+      ],
       "tags": [
         "外交",
         "卫温",
@@ -403,12 +515,13 @@
       "id": "wuzhangyuan-234",
       "dynasty": "三国",
       "regime": [
-        "shu",
-        "wei"
+        "sanguo",
+        "shuhan",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 234,
-      "era_name": "建兴十二年/青龙二年",
+      "era_name": "蜀汉·建兴十二年/曹魏·青龙二年",
       "title": "五丈原诸葛亮病逝",
       "subtitle": "星落秋风五丈原，蜀汉北伐时代终结",
       "back": "公元234年诸葛亮第五次北伐与司马懿相持于五丈原，积劳成疾病逝军中，年五十四。蜀军退回汉中，姜维继承遗志继续北伐，蜀汉由盛转衰。",
@@ -423,9 +536,19 @@
       "place": "五丈原",
       "cause": "诸葛亮连年北伐操劳过度",
       "consequence": "蜀汉失去主心骨，国势转衰",
-      "question": "诸葛亮病逝于何处，享年多少？",
+      "question": "诸葛亮病逝于哪里，时年多少？",
+      "answer": "五丈原，时年五十四岁",
       "source": "《三国志·诸葛亮传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "诸葛亮病逝",
+        "星落五丈原",
+        "五丈原孔明病逝",
+        "五丈原诸葛孔明病逝",
+        "星落秋风五丈原"
+      ],
       "tags": [
         "人物",
         "诸葛亮",
@@ -438,11 +561,12 @@
       "id": "sima-yi-liaodong-238",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 238,
-      "era_name": "景初二年",
+      "era_name": "曹魏·景初二年",
       "title": "司马懿平辽东",
       "subtitle": "千里奔袭灭公孙渊，东北归魏",
       "back": "公元238年司马懿率军千里奔袭辽东，围襄平数月，公孙渊突围被杀。割据辽东四代的公孙氏覆灭，东北地区归入曹魏，司马懿威望大增。",
@@ -456,9 +580,17 @@
       "place": "襄平",
       "cause": "公孙渊称燕王叛魏，勾结孙吴",
       "consequence": "辽东平定，司马懿功高震主",
-      "question": "司马懿平定辽东灭掉的是哪个割据政权？",
+      "question": "千里奔袭灭公孙渊，东北归魏——「司马懿平辽东」带来了什么结果？",
+      "answer": "辽东平定，司马懿功高震主",
       "source": "《三国志·公孙渊传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "晋宣帝平辽东",
+        "司马仲达平辽东",
+        "千里奔袭灭公孙渊"
+      ],
       "tags": [
         "战争",
         "司马懿",
@@ -470,11 +602,12 @@
       "id": "cao-rui-death-regency-239",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 239,
-      "era_name": "景初三年",
+      "era_name": "曹魏·景初三年",
       "title": "曹叡崩曹爽司马懿辅政",
       "subtitle": "幼主曹芳即位，曹爽与司马懿争权开启",
       "back": "公元239年魏明帝曹叡病逝，八岁曹芳即位，曹爽与司马懿共同辅政。曹爽排挤司马懿独揽大权，司马懿称病韬光养晦，十年后发动高平陵之变。",
@@ -490,9 +623,18 @@
       "place": "洛阳",
       "cause": "曹叡无子，立养子曹芳为帝",
       "consequence": "曹爽司马懿争权，魏室衰微",
-      "question": "魏明帝临终托孤的两人是谁？",
+      "question": "「曹叡崩曹爽司马懿辅政」的直接结果是什么？",
+      "answer": "曹爽司马懿争权，魏室衰微",
       "source": "《三国志·明帝纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "曹叡崩曹昭伯司马懿辅政",
+        "曹叡崩曹爽晋宣帝辅政",
+        "曹叡崩曹爽司马仲达辅政",
+        "幼主曹芳即位"
+      ],
       "tags": [
         "制度",
         "曹叡",
@@ -506,12 +648,13 @@
       "id": "jiang-wei-northern-campaigns-247",
       "dynasty": "三国",
       "regime": [
-        "shu",
-        "wei"
+        "sanguo",
+        "shuhan",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 247,
-      "era_name": "延熙十年",
+      "era_name": "蜀汉·延熙十年",
       "title": "姜维北伐",
       "subtitle": "姜维继承诸葛亮遗志，连年出兵陇右",
       "back": "公元247年起姜维多次率军北伐陇右，九伐中原，与邓艾、陈泰交锋互有胜负。连年征战耗损蜀汉国力，朝中黄皓弄权，姜维避祸屯田沓中，蜀汉危局已成。",
@@ -525,9 +668,16 @@
       "place": "陇右",
       "cause": "姜维欲继承诸葛亮北伐遗志",
       "consequence": "蜀汉国力耗损，防御空虚",
-      "question": "继承诸葛亮遗志多次北伐的蜀汉将领是谁？",
+      "question": "「____多次率军北伐陇右，九伐中原，与邓艾、陈泰交锋互有胜负」——空格处指的是谁？",
+      "answer": "姜维",
       "source": "《三国志·姜维传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "姜伯约北伐",
+        "姜维继承诸葛亮遗志"
+      ],
       "tags": [
         "战争",
         "姜维",
@@ -539,11 +689,12 @@
       "id": "gaopingling-coup-249",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 249,
-      "era_name": "嘉平元年",
+      "era_name": "曹魏·嘉平元年",
       "title": "高平陵之变",
       "subtitle": "司马懿乘曹爽陪祭陵墓，一举夺权",
       "back": "公元249年曹爽兄弟陪幼帝曹芳祭扫高平陵，司马懿乘机发动政变控制洛阳，迫曹爽交出兵权，随后以谋反罪族诛曹爽、何晏等。曹魏大权落入司马氏之手。",
@@ -558,9 +709,17 @@
       "place": "洛阳",
       "cause": "曹爽专权排挤司马懿，司马懿称病待机",
       "consequence": "司马氏掌权，魏晋易代进入倒计时",
-      "question": "高平陵之变中发动政变的是谁？",
+      "question": "高平陵之变中司马懿乘谁陪幼帝祭陵之机发动政变？",
+      "answer": "曹爽兄弟",
       "source": "《三国志·曹爽传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "司马懿夺权",
+        "高平陵事变",
+        "司马懿乘曹爽陪祭陵墓"
+      ],
       "tags": [
         "制度",
         "司马懿",
@@ -573,11 +732,12 @@
       "id": "sun-quan-death-252",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 252,
-      "era_name": "神凤元年",
+      "era_name": "孙吴·神凤元年",
       "title": "孙权病逝诸葛恪辅政",
       "subtitle": "吴大帝谢幕，幼主孙亮即位政局动荡",
       "back": "公元252年孙权病逝，享年七十一岁，在位称帝二十三年。幼子孙亮即位，诸葛恪辅政。孙权晚年二宫之争耗损吴国元气，身后吴国陷入权臣更迭。",
@@ -592,9 +752,17 @@
       "place": "建业",
       "cause": "孙权晚年二宫之争，太子废立反复",
       "consequence": "孙吴进入权臣专政时期",
-      "question": "孙权病逝后辅政的权臣是谁？",
+      "question": "「____病逝，享年七十一岁，在位称帝二十三年」——此人是谁？",
+      "answer": "孙权",
       "source": "《三国志·吴主传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "吴大帝病逝诸葛恪辅政",
+        "孙仲谋病逝诸葛恪辅政",
+        "吴大帝谢幕"
+      ],
       "tags": [
         "人物",
         "孙权",
@@ -607,12 +775,13 @@
       "id": "hefei-new-city-253",
       "dynasty": "三国",
       "regime": [
-        "wu",
-        "wei"
+        "sanguo",
+        "sunwu",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 253,
-      "era_name": "建兴二年/嘉平五年",
+      "era_name": "孙吴·建兴二年/曹魏·嘉平五年",
       "title": "合肥新城之战",
       "subtitle": "诸葛恪围攻合肥新城大败，身死族灭",
       "back": "公元253年诸葛恪率二十万吴军围攻魏合肥新城，久攻不下又遇疫病，大败而归。诸葛恪回建业后被孙峻设宴刺杀，夷灭三族，吴国元气大伤。",
@@ -627,9 +796,16 @@
       "place": "合肥新城",
       "cause": "诸葛恪欲立威固权，大举伐魏",
       "consequence": "吴军大败，诸葛恪被杀",
-      "question": "诸葛恪伐魏在哪座城下大败？",
+      "question": "「合肥新城之战」之后，局势发生了什么变化？",
+      "answer": "吴军大败，诸葛恪被杀",
       "source": "《三国志·诸葛恪传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "合肥新城战役",
+        "诸葛恪围攻合肥新城大败"
+      ],
       "tags": [
         "战争",
         "诸葛恪",
@@ -642,11 +818,12 @@
       "id": "sima-shi-deposes-cao-fang-254",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 254,
-      "era_name": "正元元年",
+      "era_name": "曹魏·正元元年",
       "title": "司马师废曹芳",
       "subtitle": "魏帝被废为齐王，司马氏废立皇帝",
       "back": "公元254年司马师以曹芳荒淫无道为由将其废为齐王，改立高贵乡公曹髦。司马氏废立皇帝如儿戏，曹魏皇权名存实亡，淮南将领随即起兵反司马。",
@@ -661,9 +838,17 @@
       "place": "洛阳",
       "cause": "曹芳与李丰等谋夺司马师兵权失败",
       "consequence": "皇权旁落，淮南三叛接连爆发",
-      "question": "司马师废掉的魏帝是谁？",
+      "question": "「____以曹芳荒淫无道为由将其废为齐王，改立高贵乡公曹髦」——下文空格处的人物是谁？",
+      "answer": "司马师",
       "source": "《三国志·三少帝纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "司马师废魏齐王",
+        "司马师废曹兰卿",
+        "魏帝被废为齐王"
+      ],
       "tags": [
         "制度",
         "司马师",
@@ -676,14 +861,15 @@
       "id": "huainan-rebellion-255",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 255,
-      "era_name": "正元二年",
+      "era_name": "曹魏·正元二年",
       "title": "毌丘俭文钦淮南叛乱",
       "subtitle": "淮南起兵讨司马师，兵败身死",
-      "back": "公元255年镇东将军毌丘俭与扬州刺史文钦在淮南起兵，声讨司马师废帝专权。司马师亲征，毌丘俭兵败被杀，文钦逃奔吴国，司马师亦因眼疾复发病死军中。",
+      "back": "公元255年镇东将军毌丘俭与扬州刺史文钦在淮南起兵，声讨司马师废帝专权，此为淮南三叛的第二叛（首叛为251年王凌）。司马师亲征，毌丘俭兵败被杀，文钦逃奔吴国。",
       "hook": "淮南起兵，讨司马氏",
       "type": "战争",
       "level": "了解",
@@ -695,9 +881,16 @@
       "place": "寿春",
       "cause": "司马师废曹芳，淮南将领不满专权",
       "consequence": "叛乱平定，司马昭继掌大权",
-      "question": "淮南三叛中第一次起兵的将领是谁？",
+      "question": "「镇东将军____与扬州刺史文钦在淮南起兵，声讨司马师废帝专权，此为淮南三叛的第二叛（首叛为王凌）」——空格处指的是谁？",
+      "answer": "毌丘俭",
       "source": "《三国志·毌丘俭传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "淮南二叛",
+        "淮南起兵讨司马师"
+      ],
       "tags": [
         "战争",
         "毌丘俭",
@@ -710,12 +903,13 @@
       "id": "zhuge-dan-rebellion-257",
       "dynasty": "三国",
       "regime": [
-        "wei",
-        "wu"
+        "sanguo",
+        "caowei",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 257,
-      "era_name": "甘露二年/太平二年",
+      "era_name": "曹魏·甘露二年/孙吴·太平二年",
       "title": "诸葛诞寿春叛乱",
       "subtitle": "诸葛诞据寿春联吴抗魏，城破身死",
       "back": "公元257年征东大将军诸葛诞在寿春起兵反司马昭，遣子入吴求援，吴军入城助守。司马昭围城近一年，寿春粮尽城破，诸葛诞被杀，淮南反司马势力终结。",
@@ -730,9 +924,16 @@
       "place": "寿春",
       "cause": "司马昭专权，诸葛诞惧祸先发",
       "consequence": "淮南平定，司马氏再无内患",
-      "question": "淮南三叛中最后一次叛乱的主角是谁？",
+      "question": "「征东大将军____在寿春起兵反司马昭，遣子入吴求援，吴军入城助守」——下文空格处的人物是谁？",
+      "answer": "诸葛诞",
       "source": "《三国志·诸葛诞传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "淮南三叛",
+        "诸葛诞据寿春联吴抗魏"
+      ],
       "tags": [
         "战争",
         "诸葛诞",
@@ -745,11 +946,12 @@
       "id": "sun-chen-deposes-sun-liang-258",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 258,
-      "era_name": "永安元年",
+      "era_name": "孙吴·永安元年",
       "title": "孙綝废孙亮立孙休",
       "subtitle": "权臣孙綝废帝，孙休即位后反杀孙綝",
       "back": "公元258年权臣孙綝废少帝孙亮为会稽王，迎立孙休为帝。孙休即位后设计诛杀孙綝，夷其三族，吴国政局暂时稳定，孙休重用陆凯等整顿朝政。",
@@ -764,9 +966,15 @@
       "place": "建业",
       "cause": "孙亮成年欲除孙綝，谋泄被废",
       "consequence": "孙綝被诛，吴国政局暂稳",
-      "question": "废掉吴少帝孙亮的权臣是谁？",
+      "question": "「孙綝废孙亮立孙休」发生在哪一年？",
+      "answer": "258年",
       "source": "《三国志·孙亮传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "权臣孙綝废帝"
+      ],
       "tags": [
         "人物",
         "孙綝",
@@ -779,11 +987,12 @@
       "id": "cao-mao-killed-260",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 260,
-      "era_name": "甘露五年",
+      "era_name": "曹魏·甘露五年",
       "title": "曹髦被杀",
       "subtitle": "魏帝率宿卫讨司马昭，死于街头",
       "back": "公元260年魏帝曹髦不堪司马昭专权，率宫中宿卫数百人出宫讨伐，言司马昭之心路人皆知。贾充指使成济刺杀曹髦于街头，弑君之举震惊天下。",
@@ -799,9 +1008,18 @@
       "place": "洛阳",
       "cause": "司马昭专权逼迫，曹髦欲夺回皇权",
       "consequence": "皇帝被弑，司马昭篡位再无阻拦",
-      "question": "司马昭之心路人皆知出自哪位皇帝之口？",
+      "question": "「魏帝____不堪司马昭专权，率宫中宿卫数百人出宫讨伐，言司马昭之心路人皆知」——空格处指的是谁？",
+      "answer": "曹髦",
       "source": "《三国志·三少帝纪》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "曹髦讨司马昭",
+        "高贵乡公被杀",
+        "曹彦士被杀",
+        "魏帝率宿卫讨司马昭"
+      ],
       "tags": [
         "灾变",
         "曹髦",
@@ -815,11 +1033,12 @@
       "id": "ji-kang-executed-262",
       "dynasty": "三国",
       "regime": [
-        "wei"
+        "sanguo",
+        "caowei"
       ],
       "period": "三国鼎立",
       "year": 262,
-      "era_name": "景元三年",
+      "era_name": "曹魏·景元三年",
       "title": "嵇康被杀",
       "subtitle": "竹林七贤之首临刑抚琴，广陵散绝响",
       "back": "公元262年嵇康因得罪钟会、卷入吕安案被司马昭处死，临刑前从容弹奏《广陵散》，叹此曲今绝矣。竹林七贤的精神领袖陨落，魏晋风度留下悲壮一页。",
@@ -834,9 +1053,15 @@
       "place": "洛阳",
       "cause": "嵇康拒与司马氏合作，钟会进谗",
       "consequence": "名士凋零，魏晋玄学转向避世",
-      "question": "嵇康临刑前弹奏的曲子叫什么？",
+      "question": "「____因得罪钟会、卷入吕安案被司马昭处死，临刑前从容弹奏《广陵散》，叹此曲今绝矣」——此人是谁？",
+      "answer": "嵇康",
       "source": "《晋书·嵇康传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "竹林七贤之首临刑抚琴"
+      ],
       "tags": [
         "文化",
         "嵇康",
@@ -849,12 +1074,13 @@
       "id": "conquest-of-shu-263",
       "dynasty": "三国",
       "regime": [
-        "wei",
-        "shu"
+        "sanguo",
+        "caowei",
+        "shuhan"
       ],
       "period": "三国鼎立",
       "year": 263,
-      "era_name": "炎兴元年/景元四年",
+      "era_name": "蜀汉·炎兴元年/曹魏·景元四年",
       "title": "钟会邓艾灭蜀",
       "subtitle": "邓艾偷渡阴平，刘禅出降蜀汉亡",
       "back": "公元263年司马昭遣钟会、邓艾伐蜀，姜维剑阁拒钟会，邓艾偷渡阴平小道直抵成都，刘禅出降，蜀汉灭亡。姜维诈降钟会图谋复国未成，与钟会同死乱军。",
@@ -870,9 +1096,19 @@
       "place": "成都",
       "cause": "司马昭欲灭蜀立威以图篡魏",
       "consequence": "蜀汉灭亡，三国去其一",
-      "question": "偷渡阴平直抵成都的魏将是谁？",
+      "question": "邓艾灭蜀时偷渡的是哪条险道？",
+      "answer": "阴平小道",
       "source": "《三国志·邓艾传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "邓艾灭蜀",
+        "蜀汉灭亡",
+        "钟会邓士载灭蜀",
+        "钟士季邓艾灭蜀",
+        "邓艾偷渡阴平"
+      ],
       "tags": [
         "战争",
         "邓艾",
@@ -886,12 +1122,13 @@
       "id": "jiang-wei-death-264",
       "dynasty": "三国",
       "regime": [
-        "wei",
-        "shu"
+        "sanguo",
+        "caowei",
+        "shuhan"
       ],
       "period": "三国鼎立",
       "year": 264,
-      "era_name": "咸熙元年",
+      "era_name": "曹魏·咸熙元年",
       "title": "姜维钟会之乱",
       "subtitle": "姜维诈降图复蜀，事泄与钟会同死成都",
       "back": "公元264年姜维诈降钟会，劝其据蜀自立以图复兴汉室。钟会囚禁魏将欲反，事泄后乱军杀死钟会与姜维，蜀汉复国希望彻底破灭，邓艾亦被冤杀。",
@@ -906,9 +1143,18 @@
       "place": "成都",
       "cause": "蜀汉已亡，姜维欲借钟会之力复国",
       "consequence": "复国图谋破灭，蜀地归魏",
-      "question": "姜维诈降后劝谁据蜀自立？",
+      "question": "促成「姜维钟会之乱」的背景是什么？",
+      "answer": "蜀汉已亡，姜维欲借钟会之力复国",
       "source": "《三国志·姜维传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "姜伯约钟会之乱",
+        "姜维钟士季之乱",
+        "姜维钟会叛乱",
+        "姜维诈降图复蜀"
+      ],
       "tags": [
         "人物",
         "姜维",
@@ -918,47 +1164,15 @@
       ]
     },
     {
-      "id": "sima-yan-founds-jin-265",
-      "dynasty": "三国",
-      "regime": [
-        "wei",
-        "jin"
-      ],
-      "period": "三国鼎立",
-      "year": 265,
-      "era_name": "泰始元年",
-      "title": "司马炎建晋",
-      "subtitle": "受魏禅称帝，西晋建立吴国独存",
-      "back": "公元265年司马炎受魏元帝禅让称帝，国号晋，定都洛阳。曹魏历时四十六年灭亡，天下只剩孙吴偏安江东，晋灭吴统一全国进入倒计时。",
-      "hook": "晋武受禅，魏亡吴存",
-      "type": "制度",
-      "level": "核心",
-      "people": [
-        "司马炎",
-        "曹奂"
-      ],
-      "place": "洛阳",
-      "cause": "司马昭去世，司马炎继承晋王之位",
-      "consequence": "西晋建立，三国去其二",
-      "question": "西晋的开国皇帝是谁？",
-      "source": "《晋书·武帝纪》",
-      "disputed": false,
-      "tags": [
-        "制度",
-        "司马炎",
-        "曹奂",
-        "洛阳"
-      ]
-    },
-    {
       "id": "sun-hao-tyranny-266",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 266,
-      "era_name": "宝鼎元年",
+      "era_name": "孙吴·宝鼎元年",
       "title": "孙皓迁都暴政",
       "subtitle": "吴末帝迁都武昌，暴虐奢侈民不聊生",
       "back": "公元266年吴主孙皓迁都武昌，大兴土木，次年被迫迁回建业。他暴虐好杀、奢侈无度，诛杀忠臣陆凯家族，吴国上下离心，亡国之象已显。",
@@ -971,9 +1185,17 @@
       "place": "武昌",
       "cause": "孙皓即位后猜忌宗室，欲迁都立威",
       "consequence": "吴国人心离散，国力衰竭",
-      "question": "吴国最后一位皇帝是谁？",
+      "question": "「孙皓迁都暴政」最终造成了什么局面？",
+      "answer": "吴国人心离散，国力衰竭",
       "source": "《三国志·孙皓传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "吴末帝迁都暴政",
+        "孙元宗迁都暴政",
+        "吴末帝迁都武昌"
+      ],
       "tags": [
         "人物",
         "孙皓",
@@ -984,12 +1206,13 @@
       "id": "yang-hu-xiangyang-269",
       "dynasty": "三国",
       "regime": [
-        "jin",
-        "wu"
+        "sanguo",
+        "xijin",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 269,
-      "era_name": "泰始五年",
+      "era_name": "西晋·泰始五年",
       "title": "羊祜镇襄阳",
       "subtitle": "羊祜屯田怀柔，为灭吴做战略准备",
       "back": "公元269年晋将羊祜都督荆州诸军事，镇守襄阳，屯田积谷、怀柔吴人，与吴将陆抗惺惺相惜。他上疏陈灭吴之策，为十年后晋军伐吴奠定基础。",
@@ -1004,9 +1227,15 @@
       "place": "襄阳",
       "cause": "晋欲灭吴统一，先经营荆州前线",
       "consequence": "灭吴战略与物资准备就绪",
-      "question": "为晋灭吴做准备镇守襄阳的大将是谁？",
+      "question": "「晋将____都督荆州诸军事，镇守襄阳，屯田积谷、怀柔吴人，与吴将陆抗惺惺相惜」——下文空格处的人物是谁？",
+      "answer": "羊祜",
       "source": "《晋书·羊祜传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "羊祜屯田怀柔"
+      ],
       "tags": [
         "战争",
         "羊祜",
@@ -1019,12 +1248,13 @@
       "id": "xiling-battle-272",
       "dynasty": "三国",
       "regime": [
-        "wu",
-        "jin"
+        "sanguo",
+        "sunwu",
+        "xijin"
       ],
       "period": "三国鼎立",
       "year": 272,
-      "era_name": "凤凰元年/泰始八年",
+      "era_name": "孙吴·凤凰元年/西晋·泰始八年",
       "title": "西陵之战",
       "subtitle": "陆抗围攻西陵破晋援军，吴国最后名将",
       "back": "公元272年吴将陆抗围攻叛吴降晋的步阐据守的西陵，击退晋将羊祜、杨肇援军，攻破西陵。陆抗是吴国最后的名将，他死后吴国长江防线再无良将支撑。",
@@ -1039,9 +1269,16 @@
       "place": "西陵",
       "cause": "西陵守将步阐叛吴降晋",
       "consequence": "吴收复西陵，延缓晋军东进",
-      "question": "西陵之战的吴军统帅是谁？",
+      "question": "「西陵之战」最终造成了什么局面？",
+      "answer": "吴收复西陵，延缓晋军东进",
       "source": "《三国志·陆抗传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "西陵战役",
+        "陆抗围攻西陵破晋援军"
+      ],
       "tags": [
         "战争",
         "陆抗",
@@ -1054,11 +1291,12 @@
       "id": "lu-kang-death-274",
       "dynasty": "三国",
       "regime": [
-        "wu"
+        "sanguo",
+        "sunwu"
       ],
       "period": "三国鼎立",
       "year": 274,
-      "era_name": "凤凰三年",
+      "era_name": "孙吴·凤凰三年",
       "title": "陆抗病逝",
       "subtitle": "吴国长城倒塌，上疏陈防晋之策未被采纳",
       "back": "公元274年大司马陆抗病逝，他临终上疏孙皓陈述长江防务要害，孙皓不纳。陆抗一死，吴国再无能臣良将，六年后晋军顺流而下，吴国灭亡。",
@@ -1072,9 +1310,16 @@
       "place": "建业",
       "cause": "陆抗积劳成疾病逝",
       "consequence": "吴国防务崩坏，亡国在即",
-      "question": "陆抗临终上疏的对象是哪位吴主？",
+      "question": "「大司马陆抗病逝，他临终上疏____陈述长江防务要害，____不纳」——下文空格处的人物是谁？",
+      "answer": "孙皓",
       "source": "《三国志·陆抗传》",
       "disputed": false,
+      "disputed_reason": "",
+      "year_approx": false,
+      "aliases": [
+        "陆幼节病逝",
+        "吴国长城倒塌"
+      ],
       "tags": [
         "人物",
         "陆抗",

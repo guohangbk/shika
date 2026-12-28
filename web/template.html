@@ -5,47 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ecdfc0">
-<link rel="icon" href="data:,">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 66 74'%3E%3Crect x='9' y='5' width='48' height='64' rx='8' fill='%23dfe9dc' stroke='rgba(43,33,24,.35)' transform='rotate(-13 33 37)'/%3E%3Crect x='9' y='5' width='48' height='64' rx='8' fill='%23f3e3c2' stroke='rgba(43,33,24,.35)' transform='rotate(10 33 37)'/%3E%3Crect x='9' y='5' width='48' height='64' rx='8' fill='%23f9f1dc' stroke='rgba(43,33,24,.45)'/%3E%3Ctext x='33' y='48' text-anchor='middle' font-family='serif' font-size='26' font-weight='700' fill='%23b03a2a'%3E%E5%8F%B2%3C/text%3E%3C/svg%3E">
 <title>史卡</title>
 <style>
   :root{
-    --paper:#ecdfc0; --surface:#f9f1dc; --ink:#2b2118; --ink-2:#5c4c38; --ink-3:#8a775c;
+    --paper:#ecdfc0; --surface:#f9f1dc; --ink:#2b2118; --ink-2:#5c4c38; --ink-3:#6f5c44;
     --seal:#b03a2a; --seal-dark:#8e2c20; --line:rgba(43,33,24,.16);
     --shadow:0 8px 24px rgba(43,33,24,.12);
-    --serif:"Noto Serif SC","Songti SC","STSong","Noto Serif CJK SC","SimSun",serif;
-    --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",-apple-system,sans-serif;
-    --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.40 0 0 0 0 0.30 0 0 0 0 0.14 0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E");
-    --fiber:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.42' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.45 0 0 0 0 0.34 0 0 0 0 0.16 0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='360' height='360' filter='url(%23f)'/%3E%3C/svg%3E");
-    --tone:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.011' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.52 0 0 0 0 0.40 0 0 0 0 0.18 0 0 0 0.07 0'/%3E%3C/filter%3E%3Crect width='640' height='640' filter='url(%23t)'/%3E%3C/svg%3E");
+    --serif:"Songti SC","STSong","SimSun","NSimSun","Noto Serif CJK SC","Source Han Serif SC",serif;
+    --sans:-apple-system,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC",sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth;background:var(--paper)}
   body{font-family:var(--sans);color:var(--ink);line-height:1.6;background-color:var(--paper);
-    background-image:var(--grain),var(--fiber),var(--tone);
-    background-size:300px 300px,360px 360px,640px 640px;
     font-variant-numeric:tabular-nums;line-break:strict;
     padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-  button,input{min-height:36px}
+  button,input{min-height:40px}
+  [hidden]{display:none !important}
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
-    .flip-inner{transition:none}
+    .flip-inner,.wall-flip-inner{transition:none}
   }
   .wrap{max-width:1040px;margin:0 auto;padding:0 24px 64px}
   button{font-family:inherit;color:inherit}
   button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
 
-  header{padding:48px 0 8px}
-  .brand{display:flex;align-items:center;gap:16px}
-  .brand-seal{width:52px;height:52px;background:var(--seal);color:#fdf3e3;border-radius:8px;flex:none;
-    font-family:var(--serif);font-size:28px;font-weight:700;display:flex;align-items:center;justify-content:center}
-  h1{font-family:var(--serif);font-size:44px;font-weight:700;line-height:1.1}
-  .tagline{color:var(--ink-2);font-size:16px;margin-top:12px}
-  nav{display:flex;gap:24px;flex-wrap:wrap;margin-top:28px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-  nav a{color:var(--ink-2);text-decoration:none;font-size:14px;padding:8px 0}
-  nav a:hover{color:var(--seal-dark)}
+  header{padding:28px 0 0}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand-seal{width:44px;height:44px;background:var(--seal);color:#fdf3e3;border-radius:8px;flex:none;
+    font-family:var(--serif);font-size:24px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  h1{font-family:var(--serif);font-size:36px;font-weight:700;line-height:1.1}
+  .tagline{color:var(--ink-2);font-size:15px;margin-top:10px}
+  .entry-tabs{display:flex;gap:28px;margin-top:24px;border-bottom:1px solid var(--line)}
+  .entry-tab{cursor:pointer;border:none;border-bottom:2px solid transparent;background:none;
+    padding:10px 2px;margin-bottom:-1px;min-height:44px;
+    font-family:var(--serif);font-size:17px;color:var(--ink-2);
+    transition:color .15s ease-out,border-color .15s ease-out}
+  .entry-tab:hover{color:var(--ink)}
+  .entry-tab.on{border-bottom-color:var(--seal);color:var(--seal-dark);font-weight:700}
+  .entry-panel{padding:24px 0 28px;border-bottom:1px solid var(--line)}
+  .entry-panel h2{font-size:20px;margin-bottom:18px}
 
   section{margin-top:64px;scroll-margin-top:16px}
   h2{font-family:var(--serif);font-size:24px;font-weight:700;margin-bottom:24px;text-wrap:balance}
@@ -57,8 +56,7 @@
   /* 表单 */
   .query-form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
   .query-form input{font-family:var(--serif);font-size:20px;padding:8px 12px;
-    border:1px solid var(--line);border-radius:8px;background-color:var(--surface);
-    background-image:var(--grain);background-size:300px 300px;color:var(--ink)}
+    border:1px solid var(--line);border-radius:8px;background-color:var(--surface);color:var(--ink)}
   .year-input{width:140px;text-align:center}
   .search-input{width:min(320px,100%)}
   .btn{font-size:15px;padding:10px 20px;border:none;border-radius:8px;cursor:pointer;
@@ -66,7 +64,7 @@
   .btn:hover{background:var(--seal-dark)}
   .btn.ghost{background:transparent;color:var(--seal-dark);border:1px solid var(--line)}
   .btn.ghost:hover{border-color:var(--seal)}
-  .chip{font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:8px;background:transparent;
+  .chip{font-size:13px;padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:transparent;
     cursor:pointer;color:var(--ink-2)}
   .chip:hover{border-color:var(--seal);color:var(--seal-dark)}
   .chip.on{border-color:var(--seal);color:var(--seal-dark);font-weight:700;background:rgba(176,58,42,.08)}
@@ -74,7 +72,7 @@
   /* 年份结果 */
   .result{margin-top:24px}
   .regimes{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-  .regime{text-align:left;background-color:var(--surface);background-image:var(--grain);background-size:300px 300px;
+  .regime{text-align:left;background-color:var(--surface);
     border:1px solid var(--line);border-radius:12px;padding:20px;cursor:pointer;min-width:0;
     transition:border-color .15s ease-out}
   .regime:hover{border-color:var(--seal)}
@@ -98,7 +96,7 @@
   /* 朝代墙 */
   .dyn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
   .dyn-tile{display:flex;align-items:center;gap:12px;text-align:left;cursor:pointer;min-width:0;
-    background-color:var(--surface);background-image:var(--grain);background-size:300px 300px;
+    background-color:var(--surface);
     border:1px solid var(--line);border-radius:12px;padding:14px;transition:border-color .15s ease-out}
   .dyn-tile:hover{border-color:var(--seal)}
   .dyn-tile.on{border-color:var(--seal);box-shadow:inset 0 0 0 1px var(--seal)}
@@ -131,12 +129,12 @@
   .flip{display:block;width:100%;max-width:340px;margin:0 auto;min-width:0;perspective:1200px;
     aspect-ratio:4/5;cursor:pointer;background:none;border:none;padding:0;text-align:left}
   .flip-inner{display:block;position:relative;width:100%;height:100%;
-    transition:transform .55s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+    transition:transform .3s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
   .flip.flipped .flip-inner{transform:rotateY(180deg)}
   .face{position:absolute;inset:0;border-radius:16px;padding:24px;backface-visibility:hidden;
     -webkit-backface-visibility:hidden;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--shadow)}
   .face.back{transform:rotateY(180deg)}
-  .face{transition:visibility 0s linear .28s}
+  .face{transition:visibility 0s linear .15s}
   .flip:not(.flipped) .face.back{visibility:hidden}
   .flip.flipped .face.front{visibility:hidden}
   @media (prefers-reduced-motion:reduce){ .face{transition:none} }
@@ -149,19 +147,23 @@
   .card-era{font-size:14px;opacity:.75;margin-top:4px}
   .card-title{font-family:var(--serif);font-size:29px;font-weight:700;margin-top:16px;line-height:1.3;text-wrap:balance}
   .card-sub{font-size:15px;margin-top:12px;opacity:.88}
-  .tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
-  .tag{font-family:inherit;font-size:12.5px;line-height:1;padding:7px 11px;min-height:0;
+  .tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px 8px;flex:none;overflow:hidden;
+    padding:16px 3px 9px;margin-left:-3px;margin-right:-3px;margin-bottom:-9px}
+  .tag{position:relative;font-family:inherit;font-size:11.5px;line-height:1.35;padding:4px 9px;min-height:0;
+    display:inline-flex;align-items:center;
     border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 42%,transparent);
     border-radius:6px;background:transparent;
     background:color-mix(in srgb,currentColor 7%,transparent);
     color:inherit;cursor:pointer;white-space:nowrap;
     transition:background .15s ease-out,border-color .15s ease-out}
   .tag::before{content:"#";opacity:.5;margin-right:2px}
+  .tag::after{content:"";position:absolute;inset:-9px -3px}
   .tag:hover{border-color:color-mix(in srgb,currentColor 75%,transparent);
     background:color-mix(in srgb,currentColor 15%,transparent)}
   .tag:focus-visible,.flip:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
   .back h4{font-family:var(--serif);font-size:21px;font-weight:700;margin:14px 0 10px}
-  .back-body{overflow-y:auto;min-height:0;scrollbar-width:thin}
+  .back-body{overflow-y:auto;min-height:0;scrollbar-width:none}
+  .back-body::-webkit-scrollbar,.focus-panel::-webkit-scrollbar{display:none}
   .back p{font-size:14.5px;line-height:1.65}
   .back .src{margin-top:12px;font-size:12px;opacity:.7}
   .hook{margin-top:14px;padding-left:12px;border-left:2px solid currentColor;
@@ -170,7 +172,7 @@
   .cause-line b{font-family:var(--serif);margin-right:8px}
   .person-events{display:flex;flex-direction:column;gap:2px}
   .person-event{display:flex;gap:10px;align-items:baseline;background:none;border:none;cursor:pointer;
-    color:inherit;text-align:left;padding:6px 0;font-size:14px;min-height:0}
+    color:inherit;text-align:left;padding:8px 0;font-size:14px;min-height:40px}
   .person-event .py{font-family:var(--serif);opacity:.75;flex:none}
   .person-event:hover{text-decoration:underline}
 
@@ -183,7 +185,7 @@
   .controls{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;margin-bottom:28px}
   .dim-btns{display:flex;flex-wrap:wrap}
   .dim-btn{cursor:pointer;border:none;border-bottom:2px solid var(--line);
-    background:none;padding:8px 14px;font-family:var(--serif);font-size:17px;color:var(--ink-2);
+    background:none;padding:10px 14px;min-height:44px;font-family:var(--serif);font-size:17px;color:var(--ink-2);
     transition:color .15s ease-out,border-color .15s ease-out}
   .dim-btn:hover{color:var(--ink)}
   .dim-btn.on{border-bottom-color:var(--seal);color:var(--seal-dark);font-weight:700}
@@ -200,24 +202,92 @@
   .wall h3{font-family:var(--serif);font-size:20px;font-weight:700}
   .wall-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
   .wall-card{position:relative;aspect-ratio:4/5;border:none;border-radius:12px;cursor:pointer;text-align:left;
-    padding:16px;display:flex;flex-direction:column;overflow:hidden;min-width:0;
-    box-shadow:0 4px 14px rgba(43,33,24,.10);transition:box-shadow .15s ease-out}
-  .wall-card .frame{position:absolute;inset:7px;border:1px solid currentColor;opacity:.3;border-radius:8px;pointer-events:none}
-  .wall-card:hover{box-shadow:0 6px 20px rgba(43,33,24,.18)}
-  .wall-card.on{box-shadow:0 0 0 2px var(--seal),0 6px 20px rgba(43,33,24,.18)}
+    min-width:0;perspective:900px;background:none;padding:0}
+  .wall-flip-inner{display:block;position:relative;width:100%;height:100%;
+    transition:transform .55s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+  .wall-card.flipped .wall-flip-inner{transform:rotateY(180deg)}
+  .wall-face{position:absolute;inset:0;border-radius:12px;padding:16px;display:flex;flex-direction:column;
+    overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+    box-shadow:0 4px 14px rgba(43,33,24,.10);
+    transition:visibility 0s linear .28s,box-shadow .15s ease-out}
+  .wall-face.back{transform:rotateY(180deg)}
+  .wall-card:not(.flipped) .wall-face.back{visibility:hidden}
+  .wall-card.flipped .wall-face.front{visibility:hidden}
+  @media (prefers-reduced-motion:reduce){ .wall-face{transition:none} }
+  .wall-face .frame{position:absolute;inset:7px;border:1px solid currentColor;opacity:.3;border-radius:8px;pointer-events:none}
+  .wall-card:hover .wall-face{box-shadow:0 6px 20px rgba(43,33,24,.18)}
+  .wall-card.on .wall-face{box-shadow:0 0 0 2px var(--seal),0 6px 20px rgba(43,33,24,.18)}
+  .wall-card:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+  .wall-back-title{font-family:var(--serif);font-size:16px;font-weight:700;margin:10px 0 8px;line-height:1.35}
+  .wall-card .back p{font-size:12.5px;line-height:1.6}
+  .wall-card .back .src{margin-top:8px;font-size:10.5px}
+  .wall-card .hook{margin-top:10px;padding-left:9px;font-size:12.5px;line-height:1.55}
+  .wall-card .cause-line{margin-bottom:8px}
+  .wall-card .person-event{font-size:12.5px;padding:4px 0}
+  .wall-card .tags{gap:9px 6px;padding-top:10px;flex:none}
+  .wall-card .tag{font-size:11px;padding:2px 7px}
   .wall-top{display:flex;justify-content:space-between;align-items:flex-start}
   .wall-dyn{font-family:var(--serif);font-size:13px}
   .wall-seal{width:28px;height:28px;border-radius:5px;display:flex;align-items:center;justify-content:center;
     font-family:var(--serif);font-size:15px;font-weight:700;flex:none}
-  .wall-year{font-family:var(--serif);font-size:19px;font-weight:700;margin-top:22px;line-height:1.2}
+  .wall-year{font-family:var(--serif);font-size:19px;font-weight:700;margin-top:18px;line-height:1.2}
   .wall-era{font-size:11.5px;opacity:.75;margin-top:2px}
   .wall-title{font-family:var(--serif);font-size:18px;font-weight:700;margin-top:8px;line-height:1.3}
+  .wall-title.long{font-size:15.5px;line-height:1.45}
   .wall-sub{font-size:12.5px;margin-top:6px;opacity:.88;line-height:1.5}
-  .wall-tags{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px;padding-top:10px}
-  .wall-tag{font-size:11px;line-height:1;padding:5px 8px;border-radius:5px;
-    border:1px solid currentColor;border-color:color-mix(in srgb,currentColor 42%,transparent);
-    background:color-mix(in srgb,currentColor 7%,transparent);white-space:nowrap}
-  .wall-tag::before{content:"#";opacity:.5;margin-right:2px}
+
+
+  .flip{position:relative;outline-offset:4px}
+  .tag.mark{cursor:default}
+  .answer-line{margin-bottom:12px}
+  .answer-line b{font-family:var(--serif);margin-right:8px}
+  #cardpage{margin-top:32px}
+  .today-bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;
+    justify-content:space-between;margin-bottom:20px}
+  .today-line{border:none;background:none;cursor:pointer;padding:6px 0;min-height:36px;
+    font-size:13px;color:var(--ink-3);text-align:left}
+  .today-line:hover{color:var(--seal-dark)}
+  .today-actions{display:flex;gap:20px;align-items:center}
+  .text-btn{border:none;background:none;cursor:pointer;padding:6px 0;min-height:36px;
+    font-family:var(--serif);font-size:15px;color:var(--ink-2)}
+  .text-btn:hover{color:var(--seal-dark)}
+  .deck-entry{display:flex;align-items:center;gap:18px;margin:36px auto 0;cursor:pointer;
+    border:none;background:none;padding:8px 12px;text-align:left}
+  .deck-stack{position:relative;width:58px;height:74px;flex:none}
+  .deck-stack i{position:absolute;inset:0;border-radius:8px;border:1px solid var(--line);
+    background:var(--surface)}
+  .deck-stack i:nth-child(1){transform:rotate(-11deg) translateX(-11px);background:#dfe9dc}
+  .deck-stack i:nth-child(2){transform:rotate(8deg) translateX(9px);background:#f3e3c2}
+  .deck-stack i:nth-child(3){display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-style:normal;font-size:22px;font-weight:700;color:var(--seal);
+    box-shadow:0 4px 14px rgba(43,33,24,.12)}
+  .deck-text b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;color:var(--ink)}
+  .deck-text span{display:block;font-size:13px;color:var(--ink-3);margin-top:2px}
+  .deck-entry:hover .deck-text b{color:var(--seal-dark)}
+  /* 大卡右上角分享箭头与小菜单 */
+  .stage-wrap{position:relative;width:min(340px,100%);margin:0 auto}
+  .share-wrap{position:absolute;top:26px;right:72px;z-index:5}
+  .share-btn{width:36px;height:36px;min-height:36px;border-radius:50%;cursor:pointer;
+    border:1px solid rgba(43,33,24,.14);background:rgba(249,241,220,.92);color:var(--ink-2);
+    display:flex;align-items:center;justify-content:center;
+    transition:color .15s ease-out,border-color .15s ease-out}
+  .share-btn:hover{color:var(--seal-dark);border-color:var(--seal)}
+  .share-btn svg{width:17px;height:17px;display:block}
+  .share-menu{position:absolute;top:44px;right:0;width:152px;padding:6px;
+    background:var(--surface);border:1px solid var(--line);border-radius:10px;
+    box-shadow:0 10px 28px rgba(43,33,24,.16)}
+  .share-menu button{display:block;width:100%;text-align:left;border:none;background:none;cursor:pointer;
+    font-size:14px;color:var(--ink);padding:10px 12px;min-height:40px;border-radius:6px}
+  .share-menu button:hover{background:rgba(176,58,42,.07)}
+  .action-feedback{display:block;text-align:center;font-size:13px;color:var(--seal-dark);
+    min-height:20px;margin-top:12px}
+  /* Logo 备选 */
+  .logo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+  .logo-opt{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+    padding:24px 16px 16px;text-align:center}
+  .logo-mark{height:88px;display:flex;align-items:center;justify-content:center}
+  .logo-word{font-family:var(--serif);font-size:24px;font-weight:700;margin-top:14px}
+  .logo-name{font-size:12px;color:var(--ink-3);margin-top:6px}
 
   footer{margin-top:72px;border-top:1px solid var(--line);padding-top:20px;
     display:flex;align-items:center;gap:12px;color:var(--ink-3);font-size:12px}
@@ -227,17 +297,119 @@
 
   @media (max-width:820px){
     .wrap{padding:0 16px 48px}
-    h1{font-size:36px}
     section{margin-top:48px}
     .mini-grid{grid-template-columns:1fr}
     .wall-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .dyn-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
     .lane,.axis{grid-template-columns:48px 1fr}
     .stage{grid-template-columns:40px minmax(0,1fr) 40px}
-    .nav-btn{width:38px;height:38px}
+    .nav-btn{width:44px;height:44px}
     .card-title{font-size:26px}
     .wall-title{font-size:16px}
-    .wall-year{font-size:17px;margin-top:14px}
+    .wall-title.long{font-size:14px}
+    .wall-year{font-size:17px;margin-top:10px}
+    .wall-face{padding:12px}
+    .wall-seal{width:24px;height:24px;font-size:13px}
+    .wall-back-title{font-size:15px;margin:7px 0 5px}
+    .wall-card .back p{font-size:11.5px;line-height:1.52}
+    .wall-card .back .src{margin-top:5px;font-size:10px}
+    .wall-card .hook{margin-top:7px;padding-left:7px;font-size:11.5px;line-height:1.45}
+    .wall-card .tags{gap:8px 5px;padding-top:7px}
+    .wall-card .tag{font-size:10.5px;padding:2px 6px}
+    .logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    h1{font-size:32px}
+  }
+
+  /* ===== 统一手势：小卡放大 / 大卡翻面切换 / 背景收回 ===== */
+  :root{--ease:cubic-bezier(.2,.7,.2,1)}
+  body.locked{overflow:hidden}
+  .brand{border:none;background:none;cursor:pointer;padding:0;text-align:left}
+  .brand-logo{width:46px;height:51px;flex:none;display:block}
+  .brand:hover h1{color:var(--seal-dark)}
+  footer .brand-logo{width:28px;height:31px}
+
+  /* 首页：今日一卡小卡 + 核心牌堆 */
+  .home{display:grid;grid-template-columns:248px minmax(0,1fr);gap:48px;align-items:start}
+  .home-label{font-size:13px;color:var(--ink-3);margin-bottom:12px}
+  .home-label b{font-family:var(--serif);font-size:17px;color:var(--ink);margin-right:10px}
+  .today-card{width:248px;max-width:100%}
+  .home-side{padding-top:32px}
+  .deck-entry{margin:0;padding:8px 0;align-items:center;gap:24px}
+  .deck-stack{width:92px;height:118px}
+  .deck-stack i{border-radius:10px}
+  .deck-stack i:nth-child(3){font-size:34px}
+  .deck-text b{font-size:22px}
+  .deck-text span{font-size:14px;margin-top:4px}
+  .home-actions{display:flex;gap:24px;margin-top:28px}
+
+  /* 卡墙头 */
+  .wall-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+  .wall-head .ctx{margin-bottom:0}
+  .wall-tools{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+
+  /* 小卡只放大，不翻面 */
+  .wall-card .wall-face{transition:box-shadow .2s var(--ease)}
+  .wall-card:active .wall-face{box-shadow:0 2px 8px rgba(43,33,24,.14)}
+  .tag.mark{cursor:default}
+  .tag.mark:hover{background:color-mix(in srgb,currentColor 7%,transparent);
+    border-color:color-mix(in srgb,currentColor 42%,transparent)}
+
+  /* 大卡浮层 */
+  .focus-overlay{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;
+    padding:20px 16px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .focus-backdrop{position:absolute;inset:0;background:rgba(30,22,16,.64);opacity:0;
+    transition:opacity .28s var(--ease)}
+  .focus-overlay.open .focus-backdrop{opacity:1}
+  .focus-panel{position:relative;width:min(560px,100%);max-height:100%;overflow-y:auto;scrollbar-width:none;
+    padding:4px 4px 8px}
+  .focus-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:8px}
+  .focus-ctx{font-family:var(--serif);font-size:16px;color:#f9f1dc;min-width:0}
+  .focus-ctx .pos-inline{font-family:var(--sans);font-size:13px;color:rgba(249,241,220,.75);margin-left:12px}
+  .close-btn{width:40px;height:40px;min-height:40px;border-radius:50%;border:none;background:transparent;
+    color:#f9f1dc;font-size:24px;line-height:1;cursor:pointer;flex:none;
+    transition:background .15s var(--ease)}
+  .close-btn:hover{background:rgba(249,241,220,.16)}
+  .focus-panel .dim-btns{justify-content:center;margin-bottom:20px}
+  .focus-panel .dim-btn{color:rgba(249,241,220,.72);border-bottom-color:rgba(249,241,220,.25)}
+  .focus-panel .dim-btn:hover{color:#f9f1dc}
+  .focus-panel .dim-btn.on{color:#f9f1dc;border-bottom-color:#e0785f}
+  .stage{grid-template-columns:44px minmax(0,1fr) 44px;max-width:520px}
+  .stage-wrap{width:min(360px,100%)}
+  .nav-btn{border-color:rgba(249,241,220,.4);color:#f9f1dc}
+  .nav-btn:hover{border-color:#f9f1dc;color:#f9f1dc}
+  .focus-hint{text-align:center;font-size:13px;color:rgba(249,241,220,.7);margin-top:16px}
+  .focus-panel .action-feedback{color:#f3c9a8;margin-top:8px}
+  @keyframes slideNext{from{transform:translateX(28px);opacity:0}to{transform:none;opacity:1}}
+  @keyframes slidePrev{from{transform:translateX(-28px);opacity:0}to{transform:none;opacity:1}}
+  @keyframes fadeCard{from{opacity:0}to{opacity:1}}
+  .flip.slide-next{animation:slideNext .24s var(--ease)}
+  .flip.slide-prev{animation:slidePrev .24s var(--ease)}
+  .flip.fade-in{animation:fadeCard .24s var(--ease)}
+  @media (prefers-reduced-motion:reduce){
+    .flip.slide-next,.flip.slide-prev,.flip.fade-in{animation:none}
+    .focus-backdrop{transition:none}
+  }
+
+  /* 分享：只在背面，卡面右上角透明箭头，跟着卡翻过去 */
+  .card-top-right{display:flex;align-items:flex-start;gap:2px}
+  .share-btn{width:40px;height:40px;min-height:40px;border:none;background:transparent;color:inherit;
+    opacity:.65;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;
+    transition:opacity .15s var(--ease)}
+  .share-btn:hover,.share-btn:focus-visible{opacity:1}
+  .share-btn svg{width:20px;height:20px;display:block}
+  .share-menu{top:76px;right:16px;z-index:6}
+
+  @media (max-width:820px){
+    .home{grid-template-columns:1fr;gap:36px;justify-items:center}
+    .home-side{padding-top:0;text-align:left}
+    .today-card{width:min(248px,78vw)}
+    .stage{grid-template-columns:40px minmax(0,1fr) 40px;gap:2px}
+    .face{padding:20px}
+    .back h4{font-size:19px;margin:10px 0 8px}
+    .back p{font-size:13.5px;line-height:1.6}
+    .hook{font-size:14px;margin-top:10px}
+    .face .tags{flex:none;gap:8px 6px;padding-top:10px}
+    .focus-panel .dim-btn{padding:10px 11px;font-size:16px}
   }
 </style>
 </head>
@@ -245,14 +417,15 @@
 <div class="wrap">
 
 <header>
-  <div class="brand"><div class="brand-seal">史</div><h1>史卡</h1></div>
+  <button class="brand" type="button" id="brandBtn" aria-label="回到首页"><svg class="brand-logo" viewBox="0 0 66 74" aria-hidden="true"><rect x="9" y="5" width="48" height="64" rx="8" fill="#dfe9dc" stroke="rgba(43,33,24,.4)" transform="rotate(-13 33 37)"/><rect x="9" y="5" width="48" height="64" rx="8" fill="#f3e3c2" stroke="rgba(43,33,24,.4)" transform="rotate(10 33 37)"/><rect x="9" y="5" width="48" height="64" rx="8" fill="#f9f1dc" stroke="rgba(43,33,24,.5)"/><text x="33" y="48" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-size="26" font-weight="700" fill="#b03a2a">史</text></svg><h1>史卡</h1></button>
   <p class="tagline">一张卡，一个大节点。夏到民国 <span id="totalCards"></span> 张卡。</p>
-  <nav>
-    <a href="#year">年份</a><a href="#dynasty">朝代</a><a href="#search">搜索</a><a href="#cardpage">卡片</a>
-  </nav>
-</header>
-
-<section id="year">
+  <div class="entry-tabs" role="tablist" aria-label="找卡入口">
+    <button class="entry-tab" type="button" role="tab" data-entry="year" aria-expanded="false" aria-controls="pane-year">年份</button>
+    <button class="entry-tab" type="button" role="tab" data-entry="dynasty" aria-expanded="false" aria-controls="pane-dynasty">朝代</button>
+    <button class="entry-tab" type="button" role="tab" data-entry="search" aria-expanded="false" aria-controls="pane-search">搜索</button>
+  </div>
+  <div class="entry-panel" id="entryPanel" hidden>
+    <div class="entry-pane" id="pane-year" hidden>
   <h2>这一年是谁的天下</h2>
   <form class="query-form" id="yearForm">
     <input class="year-input" id="yearInput" type="text" inputmode="numeric" value="1100" aria-label="年份">
@@ -264,15 +437,13 @@
     <button class="chip" type="button" data-year-chip="-221">前221</button>
   </form>
   <div class="result" id="yearResult"></div>
-</section>
-
-<section id="dynasty">
+    </div>
+    <div class="entry-pane" id="pane-dynasty" hidden>
   <h2>朝代墙</h2>
   <div id="dynWall"></div>
   <div class="lanes" id="lanes"></div>
-</section>
-
-<section id="search">
+    </div>
+    <div class="entry-pane" id="pane-search" hidden>
   <h2>搜索</h2>
   <form class="query-form" id="searchForm">
     <input class="search-input" id="searchInput" type="search" placeholder="事件、人物、地点、年份" aria-label="搜索">
@@ -283,14 +454,53 @@
     <button class="chip" type="button" data-search-chip="1449">1449</button>
   </form>
   <div class="result" id="searchResult"></div>
-</section>
+    </div>
+  </div>
+</header>
 
 <section id="cardpage">
-  <div class="ctx">
-    <div class="ctx-entry" id="ctxEntry"></div>
-    <div class="ctx-title" id="ctxTitle"></div>
+  <div class="home" id="homeBlock">
+    <div>
+      <div class="home-label"><b>今日一卡</b><span id="todayDate"></span></div>
+      <div id="todayCardSlot"></div>
+    </div>
+    <div class="home-side">
+      <button class="deck-entry" type="button" id="deckBtn">
+        <span class="deck-stack" aria-hidden="true"><i></i><i></i><i>史</i></span>
+        <span class="deck-text"><b>核心卡牌堆</b><span id="deckSub"></span></span>
+      </button>
+      <div class="home-actions">
+        <button class="text-btn" type="button" id="randomBtn">随机一张</button>
+        <button class="text-btn" type="button" id="continueBtn" hidden>继续上次</button>
+      </div>
+    </div>
   </div>
-  <div class="controls">
+  <div class="wall" id="wallSection" hidden>
+    <div class="wall-head">
+      <div class="ctx" id="ctxBox"><div class="ctx-title" id="ctxTitle"></div></div>
+      <div class="wall-tools">
+        <div class="level-btns" id="levelBtns">
+          <button class="chip on" data-level="全部">全部</button>
+          <button class="chip" data-level="核心">核心</button>
+          <button class="chip" data-level="重要">重要</button>
+          <button class="chip" data-level="了解">了解</button>
+        </div>
+        <button class="text-btn" type="button" id="homeBtn">回到首页</button>
+      </div>
+    </div>
+    <h3 id="wallTitle" hidden></h3>
+    <div class="wall-grid" id="wallGrid"></div>
+    <div class="more-row" id="wallMore"></div>
+  </div>
+</section>
+
+<div class="focus-overlay" id="focusOverlay" hidden role="dialog" aria-modal="true" aria-label="卡片">
+  <div class="focus-backdrop" id="focusBackdrop"></div>
+  <div class="focus-panel" id="focusPanel">
+    <div class="focus-top">
+      <div class="focus-ctx"><span id="focusCtx"></span><span class="pos-inline" id="posLine"></span></div>
+      <button class="close-btn" type="button" id="closeBtn" aria-label="收回卡片">×</button>
+    </div>
     <div class="dim-btns" id="dimBtns">
       <button class="dim-btn on" data-dim="event">大事记</button>
       <button class="dim-btn" data-dim="year">年份</button>
@@ -298,28 +508,30 @@
       <button class="dim-btn" data-dim="person">人物</button>
       <button class="dim-btn" data-dim="cause">因果</button>
     </div>
-    <div class="level-btns" id="levelBtns">
-      <button class="chip on" data-level="全部">全部</button>
-      <button class="chip" data-level="核心">核心</button>
-      <button class="chip" data-level="重要">重要</button>
-      <button class="chip" data-level="了解">了解</button>
+    <div class="stage">
+      <button class="nav-btn" id="prevBtn" aria-label="上一张">‹</button>
+      <div class="stage-wrap" id="stageWrap">
+        <div id="stageCard"></div>
+        <div class="share-menu" id="shareMenu" role="menu" hidden>
+          <button type="button" id="copyLinkBtn" role="menuitem">复制链接</button>
+          <button type="button" id="saveImgBtn" role="menuitem">保存图片</button>
+        </div>
+      </div>
+      <button class="nav-btn" id="nextBtn" aria-label="下一张">›</button>
     </div>
+    <div class="focus-hint">点卡翻面 · 左右切换 · 点背景收回</div>
+    <span class="action-feedback" id="actionFeedback" aria-live="polite"></span>
   </div>
-  <div class="stage">
-    <button class="nav-btn" id="prevBtn" aria-label="上一张">‹</button>
-    <div id="stageCard"></div>
-    <button class="nav-btn" id="nextBtn" aria-label="下一张">›</button>
-  </div>
-  <div class="pos" id="posLine"></div>
-  <div class="wall">
-    <h3 id="wallTitle"></h3>
-    <div class="wall-grid" id="wallGrid"></div>
-    <div class="more-row" id="wallMore"></div>
-  </div>
-</section>
+</div>
+
+
+
+
+
+
 
 <footer>
-  <span class="f-seal">史</span>
+  <svg class="brand-logo" viewBox="0 0 66 74" aria-hidden="true"><rect x="9" y="5" width="48" height="64" rx="8" fill="#dfe9dc" stroke="rgba(43,33,24,.4)" transform="rotate(-13 33 37)"/><rect x="9" y="5" width="48" height="64" rx="8" fill="#f3e3c2" stroke="rgba(43,33,24,.4)" transform="rotate(10 33 37)"/><rect x="9" y="5" width="48" height="64" rx="8" fill="#f9f1dc" stroke="rgba(43,33,24,.5)"/><text x="33" y="48" text-anchor="middle" font-family="Songti SC,STSong,SimSun,serif" font-size="26" font-weight="700" fill="#b03a2a">史</text></svg>
   <span>史卡　界面方法参考 <a href="https://github.com/heydamir/unslop">unslop</a> by Damir Sokolovsky，CC BY 4.0</span>
 </footer>
 
@@ -329,6 +541,7 @@
 /* 数据由 web/build.py 从 knowledge/ 正本注入，勿手改 */
 var REGIMES = /*__REGIMES__*/[];
 var ROWS = /*__ROWS__*/[];
+var PEOPLE = /*__PEOPLE__*/[];
 
 /* 朝代主题色：[卡面底, 卡面字, 印章底, 印章字, 印章字形] */
 var THEMES = {
@@ -358,34 +571,61 @@ var THEMES = {
   ming:     ["#8e2c20","#f7e8c8","#f7e8c8","#8e2c20","明"],
   nanming:  ["#a34a38","#f9ecdc","#f9ecdc","#a34a38","明"],
   qing:     ["#2f4a5e","#e4ecf2","#c9a227","#16222a","清"],
-  taiping:  ["#b07a2a","#fdf3da","#8e2c20","#fdf3e3","平"],
+  taiping:  ["#96631f","#fdf3da","#8e2c20","#fdf3e3","平"],
   minguo:   ["#e6ddc8","#3a3226","#b03a2a","#fdf3e3","民"]
 };
+var DIM_LABELS = {event: "大事记", year: "年份", quiz: "考题", person: "人物", cause: "因果"};
 var FIELDS = ["id","dynasty","regime","period","year","era_name","title","subtitle","back","hook",
-  "type","level","people","place","cause","consequence","question","source","disputed","tags","shard"];
+  "type","level","people","place","cause","consequence","question","source","disputed","tags",
+  "answer","disputed_reason","year_approx","aliases","shard"];
 var CARDS = ROWS.map(function(row){
   var c = {};
   FIELDS.forEach(function(f,i){ c[f] = row[i]; });
+  /* 新字段容错：数据未就绪时不崩 */
+  if (!Array.isArray(c.regime)) c.regime = c.regime ? [c.regime] : [];
+  if (!Array.isArray(c.people)) c.people = [];
+  if (!Array.isArray(c.tags)) c.tags = [];
+  if (!Array.isArray(c.aliases)) c.aliases = [];
+  c.answer = c.answer || "";
+  c.disputed_reason = c.disputed_reason || "";
+  c.year_approx = !!c.year_approx;
   return c;
 });
-var cardById = {}, regimeBySlug = {}, cardsByShard = {}, cardsByPerson = {};
-REGIMES.forEach(function(r){ regimeBySlug[r.slug] = r; cardsByShard[r.slug] = []; });
+var cardById = {}, regimeBySlug = {}, cardsByRegime = {}, cardsByPerson = {};
+REGIMES.forEach(function(r){ regimeBySlug[r.slug] = r; cardsByRegime[r.slug] = []; });
+/* 人物表：name/birth/death/identity/bio/aliases，未就绪时为空数组 */
+var peopleByName = {}, personAliasToName = {};
+(PEOPLE || []).forEach(function(p){
+  if (!p || !p.name) return;
+  if (!Array.isArray(p.aliases)) p.aliases = [];
+  peopleByName[p.name] = p;
+  personAliasToName[p.name] = p.name;
+  p.aliases.forEach(function(a){ if (a) personAliasToName[a] = p.name; });
+});
 CARDS.forEach(function(c){
   cardById[c.id] = c;
-  if (cardsByShard[c.shard]) cardsByShard[c.shard].push(c);
+  /* 按 regime 展开：一卡多家，每家墙里都可见（澶渊之盟进辽墙） */
+  var slugs = c.regime.filter(function(s){ return regimeBySlug[s]; });
+  if (!slugs.length) slugs = [c.shard];
+  c.regimeSlugs = slugs;
+  slugs.forEach(function(s){ if (cardsByRegime[s]) cardsByRegime[s].push(c); });
   c.people.forEach(function(p){
     (cardsByPerson[p] = cardsByPerson[p] || []).push(c);
   });
-  c.search = [c.title, c.subtitle, c.dynasty, c.period, c.era_name, c.place, c.type, c.level,
-    String(c.year), c.people.join(" "), c.tags.join(" ")].join(" ");
+  c.personText = c.people.map(function(name){
+    var info = peopleByName[name];
+    return info ? [info.identity, info.aliases.join(" ")].join(" ") : "";
+  }).join(" ");
 });
-Object.keys(cardsByShard).forEach(function(k){
-  cardsByShard[k].sort(function(a,b){ return a.year - b.year; });
+Object.keys(cardsByRegime).forEach(function(k){
+  cardsByRegime[k].sort(function(a,b){ return a.year - b.year; });
 });
 Object.keys(cardsByPerson).forEach(function(k){
   cardsByPerson[k].sort(function(a,b){ return a.year - b.year; });
 });
 var cardsByYear = CARDS.slice().sort(function(a,b){ return a.year - b.year; });
+var coreCards = CARDS.filter(function(c){ return c.level === "核心"; })
+  .sort(function(a,b){ return a.year - b.year || (a.id < b.id ? -1 : 1); });
 
 function $(id){ return document.getElementById(id); }
 function el(tag, cls, text){
@@ -396,12 +636,29 @@ function el(tag, cls, text){
 }
 function yearLabel(y){ return y < 0 ? "前" + (-y) + "年" : y + "年"; }
 function yearShort(y){ return y < 0 ? "前" + (-y) : String(y); }
+function cardYearLabel(c){ return (c.year_approx ? "约" : "") + yearLabel(c.year); }
 function spanLabel(r){ return yearShort(r.start) + "–" + yearShort(r.end); }
 function eraLabel(c){
   if (c.era_name && c.era_name !== "无年号") return c.era_name;
   return c.period && c.period !== c.dynasty ? c.period : "";
 }
-function theme(c){ return THEMES[c.shard] || THEMES.minguo; }
+function srcLine(c){
+  var s = c.source || "";
+  if (c.disputed) s += "　存疑" + (c.disputed_reason ? "：" + c.disputed_reason : "");
+  else if (c.year_approx) s += "　年份为约数";
+  return s;
+}
+function lifeLabel(info){
+  function fmt(v){
+    if (v === "" || v == null) return "";
+    var n = Number(v);
+    if (!isNaN(n) && String(v).trim() !== "") return n < 0 ? "前" + (-n) : String(n);
+    return String(v);
+  }
+  var b = fmt(info.birth), d = fmt(info.death);
+  if (!b && !d) return "";
+  return (b || "？") + "–" + (d || "？");
+}
 function reduceMotion(){ return window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
 function scrollToCard(){
   $("cardpage").scrollIntoView({behavior: reduceMotion() ? "auto" : "smooth", block: "start"});
@@ -411,12 +668,12 @@ function scrollToCard(){
 var state = {
   list: [], listLabel: "", entry: "", ctxMain: "", ctxEra: "", ctxYear: "",
   currentId: null, dim: "event", level: "全部", person: null,
-  wallShown: 24, selectedRegime: "beisong", year: 1100, flipped: false
+  wallShown: 24, selectedRegime: "beisong", year: 1100, flipped: false,
+  from: "today", contextRegime: null, wall: false, view: "home", focus: false
 };
 function filteredList(){
-  var ids = state.level === "全部" ? state.list
+  return state.level === "全部" ? state.list
     : state.list.filter(function(id){ return cardById[id].level === state.level; });
-  return ids;
 }
 function currentCard(){
   var ids = filteredList();
@@ -424,18 +681,179 @@ function currentCard(){
   if (ids.indexOf(state.currentId) < 0) state.currentId = ids[0];
   return cardById[state.currentId];
 }
-
-/* ---------- 通用卡片页 ---------- */
-function makeTag(text){
-  var b = el("button", "tag", text);
-  b.type = "button";
-  b.setAttribute("data-tag", text);
-  b.setAttribute("aria-label", "按标签「" + text + "」查看");
-  return b;
+/* 在某政权墙里看跨政权卡时，卡面按该政权主题与名称呈现 */
+function themeSlug(c){
+  if (state.contextRegime && c.regimeSlugs.indexOf(state.contextRegime) >= 0)
+    return state.contextRegime;
+  return c.shard;
 }
+function theme(c){ return THEMES[themeSlug(c)] || THEMES.minguo; }
+function dynLabel(c){
+  var s = themeSlug(c);
+  return s !== c.shard && regimeBySlug[s] ? regimeBySlug[s].name : c.dynasty;
+}
+
+/* ---------- 继续上次（只记位置，不记自评） ---------- */
+var LS_LAST = "shika.last.v1";
+try { localStorage.removeItem("shika.progress.v1"); } catch (e) {}
+function todayCard(){
+  var d = new Date();
+  var key = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+  var h = 0;
+  for (var i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
+  return coreCards[h % coreCards.length];
+}
+var continueHash = null;
+function updateContinue(){
+  $("continueBtn").hidden = !continueHash || continueHash === location.hash;
+}
+
+
+/* #/card/<id>?dim=<维度>&from=<上下文>[&person=][&level=][&flip=1] */
+var lastRouteHash = "";
+function routeHash(){
+  var c = currentCard();
+  if (!c) return location.hash;
+  var h = "#/card/" + encodeURIComponent(c.id) +
+    "?dim=" + state.dim + "&from=" + encodeURIComponent(state.from);
+  if (state.dim === "person" && state.person)
+    h += "&person=" + encodeURIComponent(state.person);
+  if (state.level !== "全部") h += "&level=" + encodeURIComponent(state.level);
+  if (state.flipped) h += "&flip=1";
+  if (!state.focus) h += "&view=wall";
+  return h;
+}
+function syncRoute(mode){
+  var h = routeHash();
+  if (location.hash !== h){
+    if (mode === "push") history.pushState(null, "", h);
+    else history.replaceState(null, "", h);
+  }
+  lastRouteHash = h;
+  try { localStorage.setItem(LS_LAST, h); } catch (e) {}
+}
+function parseRoute(hash){
+  if (!hash || hash.indexOf("#/card/") !== 0) return null;
+  var rest = hash.slice("#/card/".length);
+  var q = rest.indexOf("?");
+  var id = decodeURIComponent(q >= 0 ? rest.slice(0, q) : rest);
+  var params = new URLSearchParams(q >= 0 ? rest.slice(q + 1) : "");
+  return {id: id, dim: params.get("dim") || "event",
+          from: params.get("from") || "today",
+          person: params.get("person") || null,
+          level: params.get("level") || "全部",
+          flipped: params.get("flip") === "1",
+          focus: params.get("view") !== "wall"};
+}
+function restoreRoute(route, scroll){
+  var c = cardById[route.id];
+  if (!c) return false;
+  var ctx = contextFromDescriptor(route.from, c);
+  if (ctx.list.indexOf(route.id) < 0){
+    ctx = regimeContext(c.shard, "朝代");
+    ctx.from = "regime:" + c.shard;
+  }
+  var dim = DIM_LABELS[route.dim] ? route.dim : "event";
+  setContext({
+    list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+    currentId: route.id, dim: dim,
+    person: route.person || ctx.person || null,
+    level: route.level, flipped: route.flipped,
+    from: ctx.from, regime: ctx.regime || null, wall: ctx.wall,
+    focus: route.focus,
+    ctxMain: ctx.ctxMain, ctxEra: ctx.ctxEra, ctxYear: ctx.ctxYear,
+    scroll: scroll, push: false
+  });
+  lastRouteHash = location.hash;
+  return true;
+}
+function onRouteChange(){
+  if (location.hash === lastRouteHash) return;
+  var route = parseRoute(location.hash);
+  if (route) restoreRoute(route, true);
+}
+window.addEventListener("popstate", onRouteChange);
+window.addEventListener("hashchange", onRouteChange);
+
+/* ---------- 上下文构造（UI 入口与路由还原共用） ---------- */
+function regimeContext(slug, entry){
+  var r = regimeBySlug[slug];
+  var list = (cardsByRegime[slug] || []).map(function(c){ return c.id; });
+  return {list: list, listLabel: r.name, entry: entry || "朝代", regime: slug,
+          ctxMain: r.name, ctxEra: spanLabel(r), ctxYear: list.length + " 张"};
+}
+function tagList(tag){
+  return CARDS.filter(function(c){
+    return c.tags.indexOf(tag) >= 0 || c.people.indexOf(tag) >= 0 ||
+      c.aliases.indexOf(tag) >= 0 || c.place === tag || c.type === tag ||
+      c.level === tag || c.dynasty === tag;
+  }).sort(function(a,b){ return a.year - b.year; });
+}
+function personCanonical(q){
+  if (personAliasToName[q]) return personAliasToName[q];
+  if (cardsByPerson[q]) return q;
+  return null;
+}
+function contextFromDescriptor(from, c){
+  var idx = from.indexOf(":");
+  var kind = idx >= 0 ? from.slice(0, idx) : from;
+  var arg = idx >= 0 ? from.slice(idx + 1) : "";
+  var ctx;
+  if (kind === "regime" && regimeBySlug[arg]){
+    ctx = regimeContext(arg, "朝代");
+  } else if (kind === "year"){
+    var parts = arg.split(":");
+    var y = parseInt(parts[0], 10);
+    if (parts[1] && regimeBySlug[parts[1]]){
+      ctx = regimeContext(parts[1], "年份 " + yearShort(y));
+      var near = nearestInRegime(parts[1], y);
+      ctx.ctxEra = near ? eraLabel(near) : "";
+      ctx.ctxYear = yearShort(y);
+    } else {
+      var nb = yearNeighborCards(y);
+      ctx = {list: nb.all.map(function(x){ return x.id; }),
+             listLabel: yearLabel(y) + "前后", entry: "年份 " + yearShort(y)};
+    }
+  } else if (kind === "search" && arg){
+    var results = searchCards(arg);
+    var canon = personCanonical(arg);
+    ctx = {list: results.map(function(x){ return x.id; }),
+           listLabel: "搜索「" + arg + "」", entry: "搜索「" + arg + "」",
+           person: canon};
+  } else if (kind === "tag" && arg){
+    var list = tagList(arg);
+    ctx = {list: list.map(function(x){ return x.id; }),
+           listLabel: "标签「" + arg + "」", entry: "标签「" + arg + "」",
+           person: cardsByPerson[arg] ? arg : null,
+           ctxMain: arg, ctxEra: "", ctxYear: list.length + " 张"};
+  } else if (kind === "person" && arg){
+    var evs = cardsByPerson[arg] || [];
+    ctx = {list: evs.map(function(x){ return x.id; }), listLabel: arg,
+           entry: "人物「" + arg + "」", person: arg,
+           ctxMain: arg, ctxEra: "", ctxYear: evs.length + " 张"};
+  } else if (kind === "random"){
+    ctx = {list: cardsByYear.map(function(x){ return x.id; }),
+           listLabel: "全部卡", entry: "随机一张", wall: false,
+           ctxMain: "", ctxEra: "", ctxYear: ""};
+  } else if (kind === "core"){
+    ctx = {list: coreCards.map(function(x){ return x.id; }),
+           listLabel: "核心卡", entry: "核心卡牌堆", wall: false,
+           ctxMain: "", ctxEra: "", ctxYear: ""};
+  } else { /* today 与未知来源都落到今日一卡的核心卡池 */
+    ctx = {list: coreCards.map(function(x){ return x.id; }), listLabel: "核心卡",
+           entry: "今日一卡", wall: false,
+           ctxMain: "", ctxEra: "", ctxYear: ""};
+    from = "today";
+  }
+  ctx.from = from;
+  if (!ctx.list.length) ctx.list = [c.id];
+  return ctx;
+}
+
+/* ---------- 卡面内容 ---------- */
 function cardFace(c, dim, person){
   var t = theme(c);
-  var front = {top: yearLabel(c.year), era: eraLabel(c), title: c.title, sub: c.subtitle};
+  var front = {top: cardYearLabel(c), era: eraLabel(c), title: c.title, sub: c.subtitle};
   var backTitle = c.title, backNodes = [];
   function p(text){ return el("p", null, text); }
   if (dim === "year"){
@@ -443,8 +861,17 @@ function cardFace(c, dim, person){
     front.sub = "";
     backNodes.push(p(c.back));
   } else if (dim === "quiz"){
+    /* 考题正面不露年份年号，免得答案印在正面 */
+    front.top = "考题";
+    front.era = "";
     front.title = c.question;
     front.sub = "";
+    if (c.answer){
+      var ans = el("p", "answer-line");
+      ans.appendChild(el("b", null, "答案"));
+      ans.appendChild(document.createTextNode(c.answer));
+      backNodes.push(ans);
+    }
     backNodes.push(p(c.back));
   } else if (dim === "cause"){
     front.title = "为什么会发生「" + c.title + "」？";
@@ -455,11 +882,14 @@ function cardFace(c, dim, person){
   } else if (dim === "person"){
     var name = person || c.people[0];
     var events = cardsByPerson[name] || [c];
+    var info = peopleByName[name];
     front.top = name;
-    front.era = c.dynasty;
-    front.title = "出现在 " + events.length + " 张卡里";
-    front.sub = c.title + "，" + yearLabel(c.year);
+    front.era = info && lifeLabel(info) ? lifeLabel(info) : c.dynasty;
+    front.title = info && info.identity ? info.identity : "出现在 " + events.length + " 张卡里";
+    front.sub = info && info.aliases.length ? info.aliases.join("、")
+      : (info && info.identity ? "出现在 " + events.length + " 张卡里" : c.dynasty);
     backTitle = name;
+    if (info && info.bio) backNodes.push(p(info.bio));
     var list = el("div", "person-events");
     events.forEach(function(ev){
       var b = el("button", "person-event");
@@ -476,7 +906,33 @@ function cardFace(c, dim, person){
   }
   return {t: t, front: front, backTitle: backTitle, backNodes: backNodes};
 }
-function renderCard(){
+function makeTag(text){
+  var b = el("button", "tag", text);
+  b.type = "button";
+  b.setAttribute("data-tag", text);
+  b.setAttribute("aria-label", "按标签「" + text + "」查看");
+  return b;
+}
+function frontTags(c){
+  var tags = el("span", "tags");
+  tags.appendChild(el("span", "tag mark", c.type));
+  tags.appendChild(el("span", "tag mark", c.level));
+  if (c.disputed) tags.appendChild(el("span", "tag mark", "存疑"));
+  return tags;
+}
+function backTags(c){
+  var tags = el("span", "tags");
+  c.people.forEach(function(name){ tags.appendChild(makeTag(name)); });
+  if (c.place) tags.appendChild(makeTag(c.place));
+  return tags;
+}
+function setFaceHidden(face, hidden){
+  face.setAttribute("aria-hidden", hidden ? "true" : "false");
+  if ("inert" in face) face.inert = hidden;
+}
+
+/* ---------- 大卡 ---------- */
+function renderCard(anim){
   var c = currentCard();
   var stage = $("stageCard");
   stage.innerHTML = "";
@@ -484,27 +940,45 @@ function renderCard(){
   if (!c){
     stage.appendChild(el("div", "stage-empty", "这一组里没有" + state.level + "级的卡。"));
     $("posLine").textContent = "";
+    document.title = "史卡";
+    updateStageActions(null);
     return;
   }
   var v = cardFace(c, state.dim, state.person);
-  var flip = el("div", "flip" + (state.flipped ? " flipped" : ""));
+  var flip = el("div", "flip" + (state.flipped ? " flipped" : "") +
+    (anim ? " " + anim : ""));
   flip.tabIndex = 0;
   flip.setAttribute("role", "button");
   flip.setAttribute("aria-pressed", state.flipped ? "true" : "false");
-  flip.setAttribute("aria-label", c.title);
+  flip.setAttribute("aria-label",
+    (state.flipped ? "翻回正面：" : "翻到背面：") + c.title);
   var inner = el("span", "flip-inner");
 
   function face(isBack){
-    var f = el("span", "face" + (isBack ? " back" : ""));
+    var f = el("span", "face " + (isBack ? "back" : "front"));
     f.style.background = v.t[0];
     f.style.color = v.t[1];
     f.appendChild(el("span", "frame"));
     var top = el("span", "card-top");
-    top.appendChild(el("span", "card-dyn", c.dynasty));
+    top.appendChild(el("span", "card-dyn", dynLabel(c)));
     var seal = el("span", "seal", v.t[4]);
     seal.style.background = v.t[2];
     seal.style.color = v.t[3];
-    top.appendChild(seal);
+    if (isBack){
+      var right = el("span", "card-top-right");
+      var share = el("button", "share-btn");
+      share.type = "button";
+      share.id = "shareBtn";
+      share.setAttribute("aria-label", "分享这张卡");
+      share.setAttribute("aria-haspopup", "menu");
+      share.setAttribute("aria-expanded", "false");
+      share.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="M7.5 8L12 3.5L16.5 8"/><path d="M5 13v6.5h14V13"/></svg>';
+      right.appendChild(share);
+      right.appendChild(seal);
+      top.appendChild(right);
+    } else {
+      top.appendChild(seal);
+    }
     f.appendChild(top);
     return f;
   }
@@ -513,34 +987,39 @@ function renderCard(){
   if (v.front.era) front.appendChild(el("span", "card-era", v.front.era));
   front.appendChild(el("span", "card-title", v.front.title));
   if (v.front.sub) front.appendChild(el("span", "card-sub", v.front.sub));
-  var ftags = el("span", "tags");
-  ftags.appendChild(makeTag(c.type));
-  ftags.appendChild(makeTag(c.level));
-  front.appendChild(ftags);
+  front.appendChild(frontTags(c));
 
   var back = face(true);
   back.appendChild(el("h4", null, v.backTitle));
   var body = el("div", "back-body");
   v.backNodes.forEach(function(n){ body.appendChild(n); });
   if (c.hook) body.appendChild(el("span", "hook", c.hook));
-  var src = c.source + (c.disputed ? "　存疑" : "");
-  body.appendChild(el("p", "src", src));
+  body.appendChild(el("p", "src", srcLine(c)));
   back.appendChild(body);
-  var btags = el("span", "tags");
-  c.people.forEach(function(name){ btags.appendChild(makeTag(name)); });
-  if (c.place) btags.appendChild(makeTag(c.place));
-  back.appendChild(btags);
+  back.appendChild(backTags(c));
 
+  setFaceHidden(front, state.flipped);
+  setFaceHidden(back, !state.flipped);
   inner.appendChild(front);
   inner.appendChild(back);
   flip.appendChild(inner);
+
+
   function toggle(){
     state.flipped = !state.flipped;
     flip.classList.toggle("flipped", state.flipped);
     flip.setAttribute("aria-pressed", state.flipped ? "true" : "false");
+    flip.setAttribute("aria-label",
+      (state.flipped ? "翻回正面：" : "翻到背面：") + c.title);
+    setFaceHidden(front, state.flipped);
+    setFaceHidden(back, !state.flipped);
+    closeShareMenu();
+    updateStageActions(c);
+    syncRoute("replace");
   }
   flip.addEventListener("click", function(e){
-    if (e.target.closest(".tag") || e.target.closest(".person-event")) return;
+    if (e.target.closest(".tag") || e.target.closest(".person-event") ||
+        e.target.closest(".share-btn")) return;
     toggle();
   });
   flip.addEventListener("keydown", function(e){
@@ -549,9 +1028,28 @@ function renderCard(){
   });
   stage.appendChild(flip);
   $("posLine").textContent = (ids.indexOf(c.id) + 1) + " / " + ids.length;
+  $("focusCtx").textContent = state.listLabel;
+  document.title = c.title + (state.dim !== "event" ? " " + DIM_LABELS[state.dim] : "") + " 史卡";
+  updateStageActions(c);
+}
+var feedbackTimer = null;
+function showFeedback(text){
+  var f = $("actionFeedback");
+  f.textContent = text;
+  if (feedbackTimer) clearTimeout(feedbackTimer);
+  feedbackTimer = setTimeout(function(){ f.textContent = ""; }, 2200);
+}
+function updateStageActions(c){
+  var canShare = !!c && state.flipped;
+  $("copyLinkBtn").disabled = !canShare;
+  $("saveImgBtn").disabled = !canShare;
+  if (!canShare) closeShareMenu();
 }
 function renderCtx(){
-  $("ctxEntry").textContent = state.entry;
+  var d = new Date();
+  $("todayDate").textContent = (d.getMonth() + 1) + "月" + d.getDate() + "日";
+  $("homeBlock").hidden = state.view !== "home";
+  $("wallSection").hidden = state.view !== "wall";
   var title = $("ctxTitle");
   title.innerHTML = "";
   title.appendChild(document.createTextNode(state.ctxMain));
@@ -563,42 +1061,101 @@ function renderCtx(){
   document.querySelectorAll("#levelBtns .chip").forEach(function(b){
     b.classList.toggle("on", b.getAttribute("data-level") === state.level);
   });
+  renderHome();
 }
+function renderHome(){
+  if (state.view !== "home") return;
+  var slot = $("todayCardSlot");
+  var c = todayCard(), t = THEMES[c.shard] || THEMES.minguo;
+  if (slot.dataset.cardId === c.id && slot.firstChild) return;
+  slot.dataset.cardId = c.id;
+  slot.innerHTML = "";
+  var savedRegime = state.contextRegime;
+  state.contextRegime = null;
+  var v = cardFace(c, "event", null);
+  state.contextRegime = savedRegime;
+  var b = el("div", "wall-card today-card");
+  b.tabIndex = 0;
+  b.setAttribute("role", "button");
+  b.setAttribute("aria-label", "放大查看今日一卡：" + c.title);
+  var f = el("span", "wall-face front");
+  f.style.background = t[0];
+  f.style.color = t[1];
+  f.appendChild(el("span", "frame"));
+  var top = el("span", "wall-top");
+  top.appendChild(el("span", "wall-dyn", c.dynasty));
+  var seal = el("span", "wall-seal", t[4]);
+  seal.style.background = t[2];
+  seal.style.color = t[3];
+  top.appendChild(seal);
+  f.appendChild(top);
+  f.appendChild(el("span", "wall-year", v.front.top));
+  if (v.front.era) f.appendChild(el("span", "wall-era", v.front.era));
+  f.appendChild(el("span", "wall-title" + (v.front.title.length > 12 ? " long" : ""), v.front.title));
+  if (v.front.sub) f.appendChild(el("span", "wall-sub", v.front.sub));
+  f.appendChild(frontTags(c));
+  b.appendChild(f);
+  function openToday(){
+    var ctx = contextFromDescriptor("today", c);
+    setContext({list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+      currentId: c.id, from: "today", wall: false, focus: true, origin: b,
+      ctxMain: "", ctxEra: "", ctxYear: ""});
+  }
+  b.addEventListener("click", openToday);
+  b.addEventListener("keydown", function(e){
+    if (e.key === "Enter" || e.key === " "){ e.preventDefault(); openToday(); }
+  });
+  slot.appendChild(b);
+}
+
+/* ---------- 卡片墙（小卡只放大） ---------- */
 function renderWall(){
+  if (state.view !== "wall") return;
   var ids = filteredList();
   $("wallTitle").textContent = state.listLabel + " " + ids.length + " 张";
   var grid = $("wallGrid");
   grid.innerHTML = "";
   ids.slice(0, state.wallShown).forEach(function(id){
     var c = cardById[id], t = theme(c);
-    var b = el("button", "wall-card" + (id === state.currentId ? " on" : ""));
-    b.type = "button";
-    b.style.background = t[0];
-    b.style.color = t[1];
-    b.setAttribute("aria-label", c.title);
-    b.appendChild(el("span", "frame"));
+    var person = c.people.indexOf(state.person) >= 0 ? state.person : c.people[0];
+    var v = cardFace(c, state.dim, person);
+    var b = el("div", "wall-card" + (id === state.currentId ? " on" : ""));
+    b.setAttribute("data-wall-id", id);
+    b.tabIndex = 0;
+    b.setAttribute("role", "button");
+    b.setAttribute("aria-label", "放大查看：" + c.title);
+    var f = el("span", "wall-face front");
+    f.style.background = t[0];
+    f.style.color = t[1];
+    f.appendChild(el("span", "frame"));
     var top = el("span", "wall-top");
-    top.appendChild(el("span", "wall-dyn", c.dynasty));
+    top.appendChild(el("span", "wall-dyn", dynLabel(c)));
     var seal = el("span", "wall-seal", t[4]);
     seal.style.background = t[2];
     seal.style.color = t[3];
     top.appendChild(seal);
-    b.appendChild(top);
-    b.appendChild(el("span", "wall-year", yearLabel(c.year)));
-    if (eraLabel(c)) b.appendChild(el("span", "wall-era", eraLabel(c)));
-    b.appendChild(el("span", "wall-title", c.title));
-    b.appendChild(el("span", "wall-sub", c.subtitle));
-    var tags = el("span", "wall-tags");
-    tags.appendChild(el("span", "wall-tag", c.type));
-    tags.appendChild(el("span", "wall-tag", c.level));
-    b.appendChild(tags);
-    b.addEventListener("click", function(){
+    f.appendChild(top);
+    f.appendChild(el("span", "wall-year", v.front.top));
+    if (v.front.era) f.appendChild(el("span", "wall-era", v.front.era));
+    f.appendChild(el("span",
+      "wall-title" + (v.front.title.length > 12 ? " long" : ""), v.front.title));
+    if (v.front.sub) f.appendChild(el("span", "wall-sub", v.front.sub));
+    f.appendChild(frontTags(c));
+    b.appendChild(f);
+    function open(){
       state.currentId = id;
       state.flipped = false;
-      if (state.dim === "person" && c.people.indexOf(state.person) < 0) state.person = c.people[0];
+      if (state.dim === "person") state.person = person;
+      grid.querySelectorAll(".wall-card").forEach(function(n){
+        n.classList.toggle("on", n.getAttribute("data-wall-id") === id);
+      });
       renderCard();
-      renderWall();
-      scrollToCard();
+      openFocus(b);
+      syncRoute("push");
+    }
+    b.addEventListener("click", open);
+    b.addEventListener("keydown", function(e){
+      if (e.key === "Enter" || e.key === " "){ e.preventDefault(); open(); }
     });
     grid.appendChild(b);
   });
@@ -626,27 +1183,144 @@ function setContext(opts){
   state.currentId = opts.currentId || opts.list[0];
   state.dim = opts.dim || "event";
   state.person = opts.person || null;
-  state.level = "全部";
+  state.level = opts.level || "全部";
+  state.from = opts.from || "today";
+  state.contextRegime = opts.regime || null;
+  state.view = opts.view || (opts.wall === false ? "home" : "wall");
+  state.wall = state.view === "wall";
   state.wallShown = 24;
-  state.flipped = false;
+  state.flipped = !!opts.flipped;
   var c = cardById[state.currentId];
-  state.ctxMain = opts.ctxMain || (c ? c.dynasty : "");
-  state.ctxEra = opts.ctxEra != null ? opts.ctxEra : (c ? eraLabel(c) : "");
-  state.ctxYear = opts.ctxYear != null ? opts.ctxYear : (c ? yearShort(c.year) : "");
+  state.ctxMain = opts.ctxMain != null ? opts.ctxMain : opts.listLabel;
+  state.ctxEra = opts.ctxEra != null ? opts.ctxEra : "";
+  state.ctxYear = opts.ctxYear != null ? opts.ctxYear
+    : (state.view === "wall" ? opts.list.length + " 张" : "");
+  var wasFocus = state.focus;
   renderCardPage();
-  if (opts.scroll !== false) scrollToCard();
+  if (opts.focus){
+    if (wasFocus){ renderCard("fade-in"); }
+    else openFocus(opts.origin || null);
+  } else if (wasFocus){
+    closeFocusInstant();
+  }
+  syncRoute(opts.push === false ? "replace" : "push");
+  closeEntryPanel();
+  if (!opts.focus && opts.scroll !== false) scrollToCard();
 }
 function step(dir){
+  if (!state.focus) return;
   var ids = filteredList();
   if (!ids.length) return;
   var i = ids.indexOf(state.currentId);
   i = (i + dir + ids.length) % ids.length;
   state.currentId = ids[i];
   state.flipped = false;
+  closeShareMenu();
   var c = cardById[state.currentId];
   if (state.dim === "person" && c.people.indexOf(state.person) < 0) state.person = c.people[0];
-  renderCard();
-  renderWall();
+  renderCard(dir > 0 ? "slide-next" : "slide-prev");
+  document.querySelectorAll(".wall-card[data-wall-id]").forEach(function(n){
+    n.classList.toggle("on", n.getAttribute("data-wall-id") === state.currentId);
+  });
+  syncRoute("push");
+}
+
+
+/* ---------- 抽牌放大 / 收回 ---------- */
+var lastOrigin = null, focusClosing = false;
+function openFocus(origin){
+  state.focus = true;
+  focusClosing = false;
+  lastOrigin = origin || null;
+  var ov = $("focusOverlay");
+  ov.hidden = false;
+  document.body.classList.add("locked");
+  var wrap = $("stageWrap");
+  wrap.style.transition = "none";
+  wrap.style.transform = "";
+  void ov.offsetWidth;
+  ov.classList.add("open");
+  if (origin && !reduceMotion()){
+    var o = origin.getBoundingClientRect();
+    var t = wrap.getBoundingClientRect();
+    if (o.width && t.width){
+      var scale = o.width / t.width;
+      wrap.style.transformOrigin = "top left";
+      wrap.style.transform = "translate(" + (o.left - t.left) + "px," +
+        (o.top - t.top) + "px) scale(" + scale + ")";
+      void wrap.offsetWidth;
+      wrap.style.transition = "transform .28s cubic-bezier(.2,.7,.2,1)";
+      wrap.style.transform = "";
+      setTimeout(function(){ wrap.style.transition = ""; wrap.style.transformOrigin = ""; }, 320);
+    }
+  } else if (!reduceMotion()){
+    var flip = wrap.querySelector(".flip");
+    if (flip) flip.classList.add("fade-in");
+  }
+  var card = wrap.querySelector(".flip");
+  if (card) card.focus({preventScroll: true});
+}
+function focusOriginEl(){
+  if (state.view === "wall"){
+    var ids = filteredList();
+    var idx = ids.indexOf(state.currentId);
+    if (idx >= state.wallShown){
+      state.wallShown = idx + 12;
+      renderWall();
+    }
+    return document.querySelector('.wall-card[data-wall-id="' + state.currentId + '"]');
+  }
+  if (state.from === "core") return $("deckBtn").querySelector(".deck-stack");
+  if (state.from === "today") return document.querySelector(".today-card");
+  return null;
+}
+function closeFocusInstant(){
+  state.focus = false;
+  var ov = $("focusOverlay");
+  ov.classList.remove("open");
+  ov.hidden = true;
+  document.body.classList.remove("locked");
+  closeShareMenu();
+}
+function closeFocus(){
+  if (!state.focus || focusClosing) return;
+  focusClosing = true;
+  closeShareMenu();
+  var ov = $("focusOverlay");
+  var wrap = $("stageWrap");
+  var origin = focusOriginEl();
+  state.focus = false;
+  state.flipped = false;
+  function done(){
+    ov.classList.remove("open");
+    ov.hidden = true;
+    document.body.classList.remove("locked");
+    wrap.style.transition = "";
+    wrap.style.transform = "";
+    wrap.style.transformOrigin = "";
+    focusClosing = false;
+    renderCard();
+    if (origin){
+      origin.scrollIntoView({block: "nearest", behavior: reduceMotion() ? "auto" : "smooth"});
+      origin.focus({preventScroll: true});
+    }
+  }
+  syncRoute("replace");
+  if (origin && !reduceMotion()){
+    var o = origin.getBoundingClientRect();
+    var t = wrap.getBoundingClientRect();
+    var inView = o.bottom > 0 && o.top < window.innerHeight;
+    if (o.width && t.width && inView){
+      ov.classList.remove("open");
+      wrap.style.transformOrigin = "top left";
+      wrap.style.transition = "transform .28s cubic-bezier(.2,.7,.2,1)";
+      wrap.style.transform = "translate(" + (o.left - t.left) + "px," +
+        (o.top - t.top) + "px) scale(" + (o.width / t.width) + ")";
+      setTimeout(done, 290);
+      return;
+    }
+  }
+  done();
 }
 
 /* ---------- 年份入口 ---------- */
@@ -662,7 +1336,7 @@ function parseYear(raw){
   return y;
 }
 function nearestInRegime(slug, y){
-  var list = cardsByShard[slug] || [];
+  var list = cardsByRegime[slug] || [];
   var best = null;
   list.forEach(function(c){
     if (!best || Math.abs(c.year - y) < Math.abs(best.year - y)) best = c;
@@ -699,12 +1373,12 @@ function renderYear(y){
     var grid = el("div", "regimes");
     regimes.forEach(function(r){
       var near = nearestInRegime(r.slug, y);
-      var exact = (cardsByShard[r.slug] || []).filter(function(c){ return c.year === y; })[0];
+      var exact = (cardsByRegime[r.slug] || []).filter(function(c){ return c.year === y; })[0];
       var b = el("button", "regime" + (r.mainline ? " main" : ""));
       b.type = "button";
       b.appendChild(el("span", "r-tag", r.mainline ? "主线" : "并立政权"));
       b.appendChild(el("h4", null, r.name));
-      var line = spanLabel(r) + "，" + r.card_count + " 张卡";
+      var line = spanLabel(r) + "，" + (cardsByRegime[r.slug] || []).length + " 张卡";
       if (exact && eraLabel(exact)) line = eraLabel(exact) + "。" + line;
       b.appendChild(el("p", null, line));
       if (near) b.appendChild(el("p", "r-near",
@@ -713,11 +1387,11 @@ function renderYear(y){
         state.selectedRegime = r.slug;
         renderDynWall();
         renderLanes();
+        var ctx = regimeContext(r.slug, "年份 " + yearShort(y));
         setContext({
-          list: cardsByShard[r.slug].map(function(c){ return c.id; }),
-          listLabel: r.name,
-          entry: "年份 " + yearShort(y),
-          currentId: near ? near.id : null,
+          list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+          currentId: near ? near.id : null, regime: r.slug,
+          from: "year:" + y + ":" + r.slug,
           ctxMain: r.name,
           ctxEra: near ? eraLabel(near) : "",
           ctxYear: yearShort(y)
@@ -738,7 +1412,8 @@ function renderYear(y){
         list: nb.all.map(function(x){ return x.id; }),
         listLabel: yearLabel(y) + "前后",
         entry: "年份 " + yearShort(y),
-        currentId: c.id
+        currentId: c.id,
+        from: "year:" + y
       });
     }));
   });
@@ -757,7 +1432,8 @@ function dynTile(r){
   b.appendChild(seal);
   var meta = el("span", "dyn-meta");
   meta.appendChild(el("span", "dyn-name", r.name));
-  meta.appendChild(el("span", "dyn-sub", spanLabel(r) + "，" + r.card_count + " 张"));
+  meta.appendChild(el("span", "dyn-sub",
+    spanLabel(r) + "，" + (cardsByRegime[r.slug] || []).length + " 张"));
   b.appendChild(meta);
   b.addEventListener("click", function(){ openRegime(r.slug, "朝代"); });
   return b;
@@ -778,7 +1454,8 @@ function renderLanes(){
   var box = $("lanes");
   box.innerHTML = "";
   var h = el("h3", null, sel.name);
-  h.appendChild(el("span", "span", spanLabel(sel) + "，" + sel.card_count + " 张卡"));
+  h.appendChild(el("span", "span",
+    spanLabel(sel) + "，" + (cardsByRegime[sel.slug] || []).length + " 张卡"));
   box.appendChild(h);
   var overlapping = REGIMES.filter(function(r){
     return r.start <= sel.end && sel.start <= r.end;
@@ -827,32 +1504,48 @@ function renderLanes(){
   box.appendChild(axis);
 }
 function openRegime(slug, entry){
-  var r = regimeBySlug[slug];
   state.selectedRegime = slug;
   renderDynWall();
   renderLanes();
+  var ctx = regimeContext(slug, entry);
   setContext({
-    list: cardsByShard[slug].map(function(c){ return c.id; }),
-    listLabel: r.name,
-    entry: entry,
-    ctxMain: r.name,
-    ctxEra: spanLabel(r),
-    ctxYear: r.card_count + " 张"
+    list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+    regime: slug, from: "regime:" + slug,
+    ctxMain: ctx.ctxMain, ctxEra: ctx.ctxEra, ctxYear: ctx.ctxYear
   });
 }
 
 /* ---------- 搜索与标签 ---------- */
+function tokenScore(c, q){
+  var canon = personAliasToName[q];
+  if (canon && c.people.indexOf(canon) >= 0) return 100;
+  if (c.title === q || c.people.indexOf(q) >= 0 || c.aliases.indexOf(q) >= 0 ||
+      c.tags.indexOf(q) >= 0) return 100;
+  if (String(c.year) === q || yearShort(c.year) === q) return 90;
+  if (c.title.indexOf(q) >= 0) return 70;
+  if (c.people.join(" ").indexOf(q) >= 0 || c.aliases.join(" ").indexOf(q) >= 0) return 65;
+  if (c.place.indexOf(q) >= 0 || c.type === q || c.level === q ||
+      c.dynasty.indexOf(q) >= 0 || c.tags.join(" ").indexOf(q) >= 0) return 50;
+  if (c.subtitle.indexOf(q) >= 0 || c.era_name.indexOf(q) >= 0 ||
+      c.period.indexOf(q) >= 0) return 40;
+  if (c.hook.indexOf(q) >= 0) return 35;
+  if (c.personText.indexOf(q) >= 0) return 30;
+  if (c.question.indexOf(q) >= 0 || c.answer.indexOf(q) >= 0) return 25;
+  if (c.back.indexOf(q) >= 0 || c.cause.indexOf(q) >= 0 ||
+      c.consequence.indexOf(q) >= 0) return 20;
+  return 0;
+}
 function searchCards(q){
+  var tokens = q.split(/\s+/).filter(Boolean);
+  if (!tokens.length) return [];
   var scored = [];
   CARDS.forEach(function(c){
     var score = 0;
-    if (c.title === q || c.people.indexOf(q) >= 0 || c.tags.indexOf(q) >= 0) score = 100;
-    else if (String(c.year) === q || yearShort(c.year) === q) score = 90;
-    else if (c.title.indexOf(q) >= 0) score = 60;
-    else if (c.people.join(" ").indexOf(q) >= 0) score = 55;
-    else if (c.place.indexOf(q) >= 0 || c.type === q || c.level === q ||
-             c.dynasty.indexOf(q) >= 0 || c.tags.join(" ").indexOf(q) >= 0) score = 40;
-    else if (c.search.indexOf(q) >= 0) score = 25;
+    for (var i = 0; i < tokens.length; i++){
+      var s = tokenScore(c, tokens[i]);
+      if (!s){ score = 0; break; }
+      score += s;
+    }
     if (score) scored.push({c: c, score: score});
   });
   scored.sort(function(a, b){ return b.score - a.score || a.c.year - b.c.year; });
@@ -872,14 +1565,16 @@ function renderSearch(q){
   var mg = el("div", "mini-grid");
   results.slice(0, searchShown).forEach(function(c){
     mg.appendChild(miniCard(c, function(){
-      var isPerson = c.people.indexOf(q) >= 0;
+      var canon = personCanonical(q);
+      var isPerson = canon && c.people.indexOf(canon) >= 0;
       setContext({
         list: results.map(function(x){ return x.id; }),
         listLabel: "搜索「" + q + "」",
         entry: "搜索「" + q + "」",
         currentId: c.id,
         dim: isPerson ? "person" : "event",
-        person: isPerson ? q : null
+        person: isPerson ? canon : null,
+        from: "search:" + q
       });
     }));
   });
@@ -897,12 +1592,10 @@ function renderSearch(q){
   }
 }
 function openTag(tag){
-  var list = CARDS.filter(function(c){
-    return c.tags.indexOf(tag) >= 0 || c.people.indexOf(tag) >= 0 ||
-      c.place === tag || c.type === tag || c.level === tag || c.dynasty === tag;
-  }).sort(function(a, b){ return a.year - b.year; });
+  var list = tagList(tag);
   if (!list.length) return;
-  var isPerson = !!cardsByPerson[tag];
+  var canon = personCanonical(tag);
+  var isPerson = !!canon;
   var keep = list.some(function(c){ return c.id === state.currentId; });
   setContext({
     list: list.map(function(c){ return c.id; }),
@@ -910,11 +1603,299 @@ function openTag(tag){
     entry: "标签「" + tag + "」",
     currentId: keep ? state.currentId : list[0].id,
     dim: isPerson ? "person" : "event",
-    person: isPerson ? tag : null,
+    person: isPerson ? canon : null,
+    from: "tag:" + tag,
     ctxMain: tag,
     ctxEra: "",
     ctxYear: list.length + " 张"
   });
+}
+
+/* ---------- 分享：复制链接 ---------- */
+function shareUrl(){
+  /* 在哪个 host 打开就拼哪个 host 的链接，不写死域名 */
+  var hash = routeHash();
+  if (location.protocol === "file:")
+    return "file://" + location.pathname + hash;
+  return location.origin + location.pathname + hash;
+}
+function copyLink(){
+  syncRoute("replace");
+  var url = shareUrl();
+  var internal = location.protocol === "file:" || !location.origin ||
+    location.origin === "null" ||
+    /(^|\.)(local|internal)$/.test(location.hostname) ||
+    location.hostname.indexOf("internal") >= 0;
+  function done(){
+    showFeedback(internal
+      ? "链接已复制。当前是内部地址，对外分享请在正式域名打开后再复制"
+      : "链接已复制");
+  }
+  function fallback(){
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); done(); }
+    catch (e) { showFeedback("复制失败，链接在地址栏"); }
+    document.body.removeChild(ta);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(done, fallback);
+  } else fallback();
+}
+
+/* ---------- 保存图片：纯前端 canvas 手绘 ---------- */
+var SERIF_STACK = '"Songti SC","STSong","SimSun","Noto Serif CJK SC",serif';
+var SANS_STACK = '"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif';
+function roundRectPath(ctx, x, y, w, h, r){
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+function wrapLines(ctx, text, maxW){
+  var lines = [];
+  String(text || "").split("\n").forEach(function(para){
+    if (!para){ lines.push(""); return; }
+    var cur = "";
+    for (var i = 0; i < para.length; i++){
+      var ch = para.charAt(i);
+      if (cur && ctx.measureText(cur + ch).width > maxW){
+        lines.push(cur);
+        cur = ch;
+      } else cur += ch;
+    }
+    if (cur) lines.push(cur);
+  });
+  return lines;
+}
+function backSegments(c, dim, person){
+  var segs = [];
+  if (dim === "quiz"){
+    if (c.answer) segs.push({text: "答案　" + c.answer, kind: "answer"});
+    segs.push({text: c.back, kind: "body"});
+  } else if (dim === "cause"){
+    segs.push({text: "因　" + c.cause, kind: "body"});
+    segs.push({text: "果　" + c.consequence, kind: "body"});
+  } else if (dim === "person"){
+    var name = person || c.people[0];
+    var info = peopleByName[name];
+    if (info && info.bio) segs.push({text: info.bio, kind: "body"});
+    var events = cardsByPerson[name] || [c];
+    segs.push({text: events.map(function(ev){
+      return yearShort(ev.year) + "　" + ev.title;
+    }).join("\n"), kind: "events"});
+  } else {
+    segs.push({text: c.back, kind: "body"});
+  }
+  if (c.hook) segs.push({text: c.hook, kind: "hook"});
+  segs.push({text: srcLine(c), kind: "src"});
+  return segs;
+}
+function drawCardImage(c){
+  var W = 1080, H = 1350;
+  var canvas = document.createElement("canvas");
+  canvas.width = W;
+  canvas.height = H;
+  var ctx = canvas.getContext("2d");
+  var t = theme(c);
+  var v = cardFace(c, state.dim, state.person);
+  /* 纸面底 */
+  ctx.fillStyle = "#ecdfc0";
+  ctx.fillRect(0, 0, W, H);
+  /* 卡面 4:5 */
+  var cx = 60, cy = 48, cw = 960, ch = 1200, pad = 72;
+  ctx.save();
+  ctx.shadowColor = "rgba(43,33,24,.25)";
+  ctx.shadowBlur = 36;
+  ctx.shadowOffsetY = 12;
+  roundRectPath(ctx, cx, cy, cw, ch, 36);
+  ctx.fillStyle = t[0];
+  ctx.fill();
+  ctx.restore();
+  ctx.strokeStyle = t[1];
+  ctx.globalAlpha = 0.35;
+  ctx.lineWidth = 2;
+  roundRectPath(ctx, cx + 24, cy + 24, cw - 48, ch - 48, 24);
+  ctx.stroke();
+  ctx.globalAlpha = 1;
+  ctx.fillStyle = t[1];
+  ctx.textBaseline = "top";
+  var x = cx + pad, maxW = cw - pad * 2;
+  /* 顶部：朝代与印章 */
+  ctx.font = "40px " + SERIF_STACK;
+  ctx.textAlign = "left";
+  ctx.fillText(dynLabel(c), x, cy + 56);
+  var sealSize = 88, sealX = cx + cw - pad - sealSize, sealY = cy + 48;
+  roundRectPath(ctx, sealX, sealY, sealSize, sealSize, 14);
+  ctx.fillStyle = t[2];
+  ctx.fill();
+  ctx.fillStyle = t[3];
+  ctx.font = "700 52px " + SERIF_STACK;
+  ctx.textAlign = "center";
+  ctx.fillText(t[4], sealX + sealSize / 2, sealY + 16);
+  ctx.textAlign = "left";
+  ctx.fillStyle = t[1];
+
+  function drawTags(tags, bottomY){
+    ctx.font = "30px " + SANS_STACK;
+    var tx = x, ty = bottomY;
+    tags.forEach(function(tag){
+      var w = ctx.measureText("#" + tag).width + 36;
+      if (tx + w > x + maxW){ tx = x; ty -= 68; }
+      ctx.globalAlpha = 0.12;
+      roundRectPath(ctx, tx, ty, w, 52, 12);
+      ctx.fillStyle = t[1];
+      ctx.fill();
+      ctx.globalAlpha = 0.55;
+      ctx.strokeStyle = t[1];
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = t[1];
+      ctx.fillText("#" + tag, tx + 18, ty + 9);
+      tx += w + 16;
+    });
+  }
+
+  if (!state.flipped){
+    var y = cy + 240;
+    ctx.font = "700 84px " + SERIF_STACK;
+    wrapLines(ctx, v.front.top, maxW).forEach(function(line){
+      ctx.fillText(line, x, y);
+      y += 104;
+    });
+    if (v.front.era){
+      ctx.globalAlpha = 0.78;
+      ctx.font = "36px " + SANS_STACK;
+      ctx.fillText(v.front.era, x, y + 6);
+      ctx.globalAlpha = 1;
+      y += 66;
+    }
+    y += 36;
+    var titleSize = v.front.title.length <= 10 ? 68
+      : v.front.title.length <= 20 ? 56 : 48;
+    ctx.font = "700 " + titleSize + "px " + SERIF_STACK;
+    wrapLines(ctx, v.front.title, maxW).forEach(function(line){
+      ctx.fillText(line, x, y);
+      y += titleSize * 1.35;
+    });
+    if (v.front.sub){
+      y += 22;
+      ctx.globalAlpha = 0.9;
+      ctx.font = "38px " + SANS_STACK;
+      wrapLines(ctx, v.front.sub, maxW).forEach(function(line){
+        ctx.fillText(line, x, y);
+        y += 58;
+      });
+      ctx.globalAlpha = 1;
+    }
+    var ftags = [c.type, c.level];
+    if (c.disputed) ftags.push("存疑");
+    drawTags(ftags, cy + ch - pad - 52);
+  } else {
+    var by = cy + 190;
+    ctx.font = "700 56px " + SERIF_STACK;
+    wrapLines(ctx, v.backTitle, maxW).forEach(function(line){
+      ctx.fillText(line, x, by);
+      by += 76;
+    });
+    by += 18;
+    var segs = backSegments(c, state.dim, state.person);
+    var avail = cy + ch - pad - 110 - by;
+    /* 字号自适应，保证正文完整放下 */
+    var size = 38, plan = null;
+    while (size >= 26){
+      var total = 0;
+      plan = segs.map(function(seg){
+        var s = seg.kind === "src" ? Math.max(size - 8, 22)
+          : seg.kind === "hook" ? size + 2 : size;
+        ctx.font = (seg.kind === "hook" || seg.kind === "answer" ? "700 " : "") +
+          s + "px " + (seg.kind === "hook" ? SERIF_STACK : SANS_STACK);
+        var lines = wrapLines(ctx, seg.text, seg.kind === "hook" ? maxW - 36 : maxW);
+        var h = lines.length * s * 1.62 + 30;
+        total += h;
+        return {seg: seg, size: s, lines: lines, h: h};
+      });
+      if (total <= avail) break;
+      size -= 3;
+    }
+    plan.forEach(function(item){
+      var seg = item.seg;
+      ctx.font = (seg.kind === "hook" || seg.kind === "answer" ? "700 " : "") +
+        item.size + "px " + (seg.kind === "hook" ? SERIF_STACK : SANS_STACK);
+      if (seg.kind === "src") ctx.globalAlpha = 0.75;
+      var tx = x;
+      if (seg.kind === "hook"){
+        ctx.fillRect(x, by + 6, 5, item.lines.length * item.size * 1.62 - 12);
+        tx = x + 36;
+      }
+      item.lines.forEach(function(line){
+        ctx.fillText(line, tx, by);
+        by += item.size * 1.62;
+      });
+      ctx.globalAlpha = 1;
+      by += 30;
+    });
+    var btags = c.people.slice();
+    if (c.place) btags.push(c.place);
+    drawTags(btags, cy + ch - pad - 52);
+  }
+
+  /* 底部史卡标识 */
+  var brandY = cy + ch + 22;
+  [["#dfe9dc", -0.19], ["#f3e3c2", 0.14], ["#f9f1dc", 0]].forEach(function(pair, i){
+    ctx.save();
+    ctx.translate(cx + 24, brandY + 32);
+    ctx.rotate(pair[1]);
+    roundRectPath(ctx, -22, -30, 44, 60, 7);
+    ctx.fillStyle = pair[0];
+    ctx.fill();
+    ctx.strokeStyle = "rgba(43,33,24,.4)";
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    if (i === 2){
+      ctx.fillStyle = "#b03a2a";
+      ctx.font = "700 30px " + SERIF_STACK;
+      ctx.textAlign = "center";
+      ctx.fillText("史", 0, -15);
+    }
+    ctx.restore();
+  });
+  ctx.textAlign = "left";
+  ctx.fillStyle = "#2b2118";
+  ctx.font = "700 40px " + SERIF_STACK;
+  ctx.fillText("史卡", cx + 64, brandY + 12);
+  ctx.font = "30px " + SANS_STACK;
+  ctx.fillStyle = "#5c4c38";
+  var meta = DIM_LABELS[state.dim] + " 背面";
+  ctx.textAlign = "right";
+  ctx.fillText(meta, cx + cw, brandY + 12);
+  ctx.textAlign = "left";
+  return canvas;
+}
+function saveCardImage(){
+  var c = currentCard();
+  if (!c || !state.flipped) return;
+  var canvas = drawCardImage(c);
+  var name = ("史卡-" + c.title + "-" + DIM_LABELS[state.dim] + "-背面.png")
+    .replace(/[\\/:*?"<>|]/g, "");
+  function trigger(url){
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    showFeedback("图片已保存");
+  }
+  trigger(canvas.toDataURL("image/png"));
 }
 
 /* ---------- 事件绑定 ---------- */
@@ -954,12 +1935,15 @@ document.querySelectorAll(".dim-btn").forEach(function(b){
   b.addEventListener("click", function(){
     state.dim = b.getAttribute("data-dim");
     state.flipped = false;
+    closeShareMenu();
     if (state.dim === "person"){
       var c = currentCard();
       if (c && c.people.indexOf(state.person) < 0) state.person = c.people[0];
     }
     renderCtx();
-    renderCard();
+    renderCard("fade-in");
+    renderWall();
+    syncRoute("push");
   });
 });
 document.querySelectorAll("#levelBtns .chip").forEach(function(b){
@@ -968,54 +1952,160 @@ document.querySelectorAll("#levelBtns .chip").forEach(function(b){
     state.flipped = false;
     state.wallShown = 24;
     renderCardPage();
+    syncRoute("push");
   });
 });
 $("prevBtn").addEventListener("click", function(){ step(-1); });
 $("nextBtn").addEventListener("click", function(){ step(1); });
+var touchX = null;
+$("stageCard").addEventListener("touchstart", function(e){
+  touchX = e.changedTouches[0].clientX;
+}, {passive: true});
+$("stageCard").addEventListener("touchend", function(e){
+  if (touchX === null) return;
+  var dx = e.changedTouches[0].clientX - touchX;
+  touchX = null;
+  if (Math.abs(dx) > 48) step(dx < 0 ? 1 : -1);
+}, {passive: true});
 document.addEventListener("keydown", function(e){
   var tag = document.activeElement && document.activeElement.tagName;
   if (tag === "INPUT" || tag === "TEXTAREA") return;
+  if (!state.focus) return;
   if (e.key === "ArrowLeft") step(-1);
-  if (e.key === "ArrowRight") step(1);
+  else if (e.key === "ArrowRight") step(1);
+  else if (e.key === "Escape"){
+    if (!$("shareMenu").hidden) closeShareMenu();
+    else closeFocus();
+  } else if (e.key === "Tab"){
+    var focusables = Array.prototype.filter.call(
+      $("focusOverlay").querySelectorAll("button, [tabindex='0']"),
+      function(n){ return !n.disabled && n.offsetParent !== null; });
+    if (!focusables.length) return;
+    var first = focusables[0], last = focusables[focusables.length - 1];
+    if (e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
+  }
 });
 document.addEventListener("click", function(e){
   var pe = e.target.closest(".person-event");
   if (pe){
     var id = pe.getAttribute("data-person-event");
     var name = pe.getAttribute("data-person-name");
+    var evs = cardsByPerson[name] || [];
     setContext({
-      list: (cardsByPerson[name] || []).map(function(c){ return c.id; }),
+      list: evs.map(function(c){ return c.id; }),
       listLabel: name,
       entry: "人物「" + name + "」",
       currentId: id,
       dim: "person",
       person: name,
+      from: "person:" + name,
       ctxMain: name,
       ctxEra: "",
-      ctxYear: (cardsByPerson[name] || []).length + " 张"
+      ctxYear: evs.length + " 张",
+      focus: true
     });
     return;
   }
-  var tagBtn = e.target.closest(".tag");
+  var tagBtn = e.target.closest(".tag[data-tag]");
   if (tagBtn) openTag(tagBtn.getAttribute("data-tag"));
 });
+/* 年份/朝代/搜索：顶部 tab 展开面板，原地切换，不整页跳 */
+var openEntry = null;
+function closeEntryPanel(){
+  openEntry = null;
+  $("entryPanel").hidden = true;
+  document.querySelectorAll(".entry-tab").forEach(function(t){
+    t.classList.remove("on");
+    t.setAttribute("aria-expanded", "false");
+  });
+  document.querySelectorAll(".entry-pane").forEach(function(pn){ pn.hidden = true; });
+}
+document.querySelectorAll(".entry-tab").forEach(function(t){
+  t.addEventListener("click", function(){
+    var name = t.getAttribute("data-entry");
+    if (openEntry === name){ closeEntryPanel(); return; }
+    openEntry = name;
+    $("entryPanel").hidden = false;
+    document.querySelectorAll(".entry-tab").forEach(function(x){
+      var on = x === t;
+      x.classList.toggle("on", on);
+      x.setAttribute("aria-expanded", on ? "true" : "false");
+    });
+    document.querySelectorAll(".entry-pane").forEach(function(pn){
+      pn.hidden = pn.id !== "pane-" + name;
+    });
+  });
+});
+function goHome(){
+  var c = todayCard();
+  var ctx = contextFromDescriptor("today", c);
+  setContext({list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+    currentId: c.id, from: "today", wall: false, focus: false,
+    ctxMain: "", ctxEra: "", ctxYear: ""});
+}
+$("brandBtn").addEventListener("click", goHome);
+$("homeBtn").addEventListener("click", goHome);
+$("randomBtn").addEventListener("click", function(){
+  var c = CARDS[Math.floor(Math.random() * CARDS.length)];
+  if (CARDS.length > 1 && c.id === state.currentId)
+    c = CARDS[(CARDS.indexOf(c) + 1) % CARDS.length];
+  var ctx = contextFromDescriptor("random", c);
+  setContext({list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+    currentId: c.id, from: "random", wall: false, focus: true,
+    ctxMain: "", ctxEra: "", ctxYear: ""});
+});
+$("deckBtn").addEventListener("click", function(){
+  var ctx = contextFromDescriptor("core", coreCards[0]);
+  setContext({list: ctx.list, listLabel: ctx.listLabel, entry: ctx.entry,
+    currentId: coreCards[0].id, from: "core", wall: false, focus: true,
+    origin: $("deckBtn").querySelector(".deck-stack"),
+    ctxMain: "", ctxEra: "", ctxYear: ""});
+});
+$("continueBtn").addEventListener("click", function(){
+  var route = parseRoute(continueHash || "");
+  if (route && restoreRoute(route, true)) syncRoute("push");
+});
+function closeShareMenu(){
+  var menu = $("shareMenu");
+  if (menu) menu.hidden = true;
+  var btn = document.querySelector(".share-btn");
+  if (btn) btn.setAttribute("aria-expanded", "false");
+}
+document.addEventListener("click", function(e){
+  var shareBtn = e.target.closest(".share-btn");
+  if (shareBtn){
+    e.stopPropagation();
+    var menu = $("shareMenu");
+    menu.hidden = !menu.hidden;
+    shareBtn.setAttribute("aria-expanded", menu.hidden ? "false" : "true");
+    return;
+  }
+  if (!$("shareMenu").hidden && !e.target.closest(".share-menu")) closeShareMenu();
+});
+$("closeBtn").addEventListener("click", closeFocus);
+$("focusOverlay").addEventListener("click", function(e){
+  if (!e.target.closest(".flip, button, .dim-btns, .share-menu")) closeFocus();
+});
+$("copyLinkBtn").addEventListener("click", function(){ closeShareMenu(); copyLink(); });
+$("saveImgBtn").addEventListener("click", function(){ closeShareMenu(); saveCardImage(); });
 
-/* ---------- 初始状态：1100 年，北宋，宋徽宗即位 ---------- */
+/* ---------- 初始状态：分享链接直达优先，否则今日一卡 ---------- */
+try { continueHash = localStorage.getItem(LS_LAST); } catch (e) {}
 $("totalCards").textContent = CARDS.length;
+$("deckSub").textContent = "核心 " + coreCards.length + " 张，逐张刷";
 renderYear(1100);
 renderDynWall();
 renderLanes();
-var huizong = CARDS.filter(function(c){ return c.year === 1100; })[0];
-setContext({
-  list: cardsByShard.beisong.map(function(c){ return c.id; }),
-  listLabel: "北宋",
-  entry: "年份 1100",
-  currentId: huizong ? huizong.id : null,
-  ctxMain: "北宋",
-  ctxEra: huizong ? eraLabel(huizong) : "",
-  ctxYear: "1100",
-  scroll: false
-});
+var initialRoute = parseRoute(location.hash);
+if (!initialRoute || !restoreRoute(initialRoute, true)){
+  var tc = todayCard();
+  var tctx = contextFromDescriptor("today", tc);
+  setContext({list: tctx.list, listLabel: tctx.listLabel, entry: tctx.entry,
+    currentId: tc.id, from: "today", wall: false, focus: false,
+    ctxMain: "", ctxEra: "", ctxYear: "", scroll: false, push: false});
+}
+updateContinue();
 </script>
 </body>
 </html>
