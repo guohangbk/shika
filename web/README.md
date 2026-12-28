@@ -4,11 +4,13 @@
 - `build.py`：从 `../knowledge/index.json`、`../knowledge/dynasties/*.json` 与 `../knowledge/people.json`（存在时）读取正本数据，注入模板生成 `index.html`。改卡只改 knowledge 里的 JSON，然后跑构建，不要手改生成物里的数据。
 - `index.html`：生成物，单文件静态站，卡数据内嵌，无后端、无外部字体请求（系统字体栈）。
 
-构建并同步到 Muse 空间：
+构建本地单文件页面：
 
 ```sh
-python3 web/build.py ~/workspace/ts-spaces/shi-qia/index.html
+python3 web/build.py
 ```
+
+需要同时输出到其他位置时，在命令后追加目标路径即可：`python3 web/build.py <目标index.html>`。
 
 数据口径（前端已按此适配，字段缺失时容错不崩）：
 
@@ -17,12 +19,14 @@ python3 web/build.py ~/workspace/ts-spaces/shi-qia/index.html
 - `knowledge/people.json` 人物表：`name/birth/death/identity/bio/aliases`，接受数组、`{"people": [...]}` 或以姓名为键的对象。人物维度正面显示身份与生卒、背面显示 bio 与事件列表；aliases 让「宋太祖」「孔明」这类称呼能搜到本人卡。
 - `era_name` 已统一标注所属政权，前端原样显示。
 
-前端行为：
+前端行为（v2 三页结构）：
 
-- URL hash 路由 `#/card/<id>?dim=<维度>&from=<上下文>[&person=][&level=][&flip=1]`，分享链接直达某卡某维度，刷新还原，后退可用，`document.title` 随卡更新。`from` 取值：`today`、`random`、`review`、`regime:<slug>`、`year:<年>[:<slug>]`、`search:<词>`、`tag:<标签>`、`person:<姓名>`。
-- 大卡旁「复制链接」复制当前卡链接；「保存图片」纯前端 canvas 手绘 1080×1350 PNG（当前维度正/背面、朝代主题色、史卡标识），文件名含卡名。
-- 首屏大卡：今日一卡（日期种子选核心卡）/随机一卡/继续上次；翻面后「记住了/还不熟」自评存 localStorage（`shika.progress.v1`），还不熟次日到期、记住按 3/7/21/60 天间隔，复习队列与核心卡进度在首屏学习条。
+- 固定页面只有“今日 / 卡库 / 进度”：今日直接展示日期种子核心卡；卡库用一个搜索框统一接住关键词和年份，并保留按朝代浏览；进度展示本机学习记录与复习队列。
+- URL hash 路由 `#/learn`、`#/explore`、`#/progress`、`#/card/<id>?dim=<维度>&from=<上下文>[&person=][&level=][&flip=1]`。卡片链接直达当前卡、维度与正反面，刷新和前进后退都能还原。
+- 卡片阅读页下方有一排当前上下文的缩略卡滑轨：点击跳卡、拖动或横向滚动浏览，当前卡自动居中；正面的类型与等级标签可直接筛选当前卡组。
+- 卡片页面常驻「分享」按钮：点击后以遮罩展示当前卡面预览，底部提供「保存」和「分享链接」。保存使用纯前端 canvas 生成 1080×1350 PNG（当前维度与正反面、朝代主题色、史卡标识）。
+- 翻面后出现「还没记住 / 记住了」；记录存 localStorage `shika.learning.v2`。还没记住次日复习，记住了按 3/7/21/60 天递进，进度页汇总到期卡。
 - 搜索加权检索标题/人物/别名/标签/地点/副标题/钩子/考题/答案/详情/因果，多词需全命中。
-- 卡片墙点击原地翻面并同步大卡；翻面是独立按钮，标签按钮不嵌套在可点击卡面里，隐藏面 inert。
+- 卡库结果是纯入口，点击进入完整卡片页；翻面与自评只在卡片页进行，避免“点了小卡却在屏幕外翻面”的双重交互。
 
 构建校验：卡 id 重复直接失败；卡数与 index 不一致、1100 年政权命中等只打印 WARNING 不阻断（数据组并行改库时 index 可能暂时对不上，以 dynasties 文件为准）。
