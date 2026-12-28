@@ -1196,9 +1196,14 @@ function routeHash(){
   var c = currentCard();
   if (!c) return location.hash;
   if (state.routeMode === "learn"){
-    var learnHash = "#/learn?dim=" + state.dim + "&id=" + encodeURIComponent(c.id);
-    if (state.from && state.from !== "today")
+    var learnHash = "#/learn?dim=" + state.dim;
+    var daily = state.from === "today" && c.id === todayCard().id;
+    if (state.from && state.from !== "today"){
       learnHash += "&from=" + encodeURIComponent(state.from);
+      learnHash += "&id=" + encodeURIComponent(c.id);
+    } else if (!daily){
+      learnHash += "&id=" + encodeURIComponent(c.id);
+    }
     if (state.dim === "person" && state.person)
       learnHash += "&person=" + encodeURIComponent(state.person);
     if (state.level !== "全部") learnHash += "&level=" + encodeURIComponent(state.level);
