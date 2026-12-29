@@ -1175,12 +1175,19 @@ var learning = loadLearning();
 function saveLearning(){
   try { localStorage.setItem(LS_LEARNING, JSON.stringify(learning)); } catch (e) {}
 }
+var _todayCard = null;
 function todayCard(){
-  var d = new Date();
-  var key = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
-  var h = 0;
-  for (var i = 0; i < key.length; i++) h = (h * 31 + key.charCodeAt(i)) >>> 0;
-  return coreCards[h % coreCards.length];
+  if (_todayCard) return _todayCard;
+  var idx;
+  if (window.crypto && crypto.getRandomValues){
+    var buf = new Uint32Array(1);
+    crypto.getRandomValues(buf);
+    idx = buf[0] % coreCards.length;
+  } else {
+    idx = Math.floor(Math.random() * coreCards.length);
+  }
+  _todayCard = coreCards[idx];
+  return _todayCard;
 }
 var continueHash = null;
 function updateContinue(){
